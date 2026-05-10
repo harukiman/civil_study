@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">湧水処理の概念図</text>
+
+  <!-- 基礎岩盤 -->
+  <rect x="20" y="100" width="240" height="80" fill="#d1d5db" stroke="#6b7280" stroke-width="1" rx="3"/>
+  <text x="140" y="195" text-anchor="middle" font-size="10" fill="#6b7280">基礎岩盤</text>
+
+  <!-- 岩盤の表現（丸石） -->
+  <circle cx="50" cy="145" r="8" fill="none" stroke="#9ca3af" stroke-width="0.5"/>
+  <circle cx="80" cy="155" r="10" fill="none" stroke="#9ca3af" stroke-width="0.5"/>
+  <circle cx="120" cy="140" r="7" fill="none" stroke="#9ca3af" stroke-width="0.5"/>
+  <circle cx="160" cy="150" r="9" fill="none" stroke="#9ca3af" stroke-width="0.5"/>
+  <circle cx="200" cy="145" r="8" fill="none" stroke="#9ca3af" stroke-width="0.5"/>
+  <circle cx="230" cy="155" r="6" fill="none" stroke="#9ca3af" stroke-width="0.5"/>
+
+  <!-- 掘削面 -->
+  <line x1="40" y1="100" x2="240" y2="100" stroke="#333" stroke-width="2"/>
+  <text x="260" y="103" font-size="7" fill="#333">掘削面</text>
+
+  <!-- 排水管 -->
+  <rect x="80" y="70" width="6" height="50" fill="#2563eb" opacity="0.5" stroke="#2563eb" stroke-width="1"/>
+  <text x="70" y="65" text-anchor="middle" font-size="8" fill="#2563eb">排水管</text>
+
+  <!-- 注入管 -->
+  <rect x="190" y="70" width="6" height="50" fill="#dc2626" opacity="0.5" stroke="#dc2626" stroke-width="1"/>
+  <text x="210" y="65" text-anchor="middle" font-size="8" fill="#dc2626">注入管</text>
+
+  <!-- 湧水の矢印 -->
+  <defs>
+    <marker id="arrowB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <path d="M83,120 L83,75" stroke="#2563eb" stroke-width="1" marker-end="url(#arrowB)"/>
+  <text x="60" y="95" font-size="7" fill="#2563eb">排水</text>
+
+  <!-- 注入材料 -->
+  <path d="M193,75 L193,115" stroke="#dc2626" stroke-width="1" marker-end="url(#arrowG)"/>
+  <defs>
+    <marker id="arrowG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <text x="215" y="95" font-size="7" fill="#dc2626">注入</text>
+
+  <!-- モルタル・グラウト -->
+  <ellipse cx="193" cy="135" rx="20" ry="12" fill="#dc2626" opacity="0.15" stroke="#dc2626" stroke-width="0.5"/>
+  <text x="193" y="138" text-anchor="middle" font-size="7" fill="#dc2626">モルタル</text>
+
+  <!-- プラグコンクリート -->
+  <rect x="120" y="105" width="30" height="25" fill="#f59e0b" opacity="0.3" stroke="#f59e0b" stroke-width="1"/>
+  <text x="135" y="120" text-anchor="middle" font-size="7" fill="#333">プラグ</text>
+  <text x="135" y="128" text-anchor="middle" font-size="7" fill="#333">コンクリート</text>
+
+  <!-- ヒューム管 -->
+  <rect x="125" y="130" width="20" height="45" fill="#f59e0b" opacity="0.2" stroke="#f59e0b" stroke-width="0.5"/>
+  <text x="135" y="170" text-anchor="middle" font-size="6" fill="#f59e0b">ヒューム管</text>
+
+  <!-- 説明 -->
+  <rect x="20" y="30" width="240" height="25" rx="3" fill="#fff7ed" stroke="#f59e0b" stroke-width="0.5"/>
+  <text x="140" y="42" text-anchor="middle" font-size="8" fill="#333">圧力が大きい場合：プラグコンクリート打設</text>
+  <text x="140" y="52" text-anchor="middle" font-size="8" fill="#333">圧力が小さい場合：排水管で排水処理</text>
+</svg>

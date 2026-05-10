@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 190" font-family="sans-serif" font-size="10">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">タイヤローラ</text>
+
+  <!-- Machine body -->
+  <rect x="50" y="45" width="180" height="45" rx="5" fill="#059669" stroke="#047857" stroke-width="1.5"/>
+
+  <!-- Cab -->
+  <rect x="100" y="25" width="60" height="25" rx="3" fill="#10b981" stroke="#047857" stroke-width="1"/>
+  <rect x="110" y="30" width="40" height="14" rx="2" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.5"/>
+
+  <!-- Front tires (row of rubber tires) -->
+  <circle cx="70" cy="103" r="12" fill="#1f2937" stroke="#374151" stroke-width="1.5"/>
+  <circle cx="70" cy="103" r="6" fill="#4b5563"/>
+  <circle cx="95" cy="103" r="12" fill="#1f2937" stroke="#374151" stroke-width="1.5"/>
+  <circle cx="95" cy="103" r="6" fill="#4b5563"/>
+  <circle cx="120" cy="103" r="12" fill="#1f2937" stroke="#374151" stroke-width="1.5"/>
+  <circle cx="120" cy="103" r="6" fill="#4b5563"/>
+
+  <!-- Rear tires -->
+  <circle cx="160" cy="103" r="12" fill="#1f2937" stroke="#374151" stroke-width="1.5"/>
+  <circle cx="160" cy="103" r="6" fill="#4b5563"/>
+  <circle cx="185" cy="103" r="12" fill="#1f2937" stroke="#374151" stroke-width="1.5"/>
+  <circle cx="185" cy="103" r="6" fill="#4b5563"/>
+  <circle cx="210" cy="103" r="12" fill="#1f2937" stroke="#374151" stroke-width="1.5"/>
+  <circle cx="210" cy="103" r="6" fill="#4b5563"/>
+
+  <!-- Tire tread pattern -->
+  <text x="70" y="106" text-anchor="middle" fill="#9ca3af" font-size="5">///</text>
+  <text x="95" y="106" text-anchor="middle" fill="#9ca3af" font-size="5">///</text>
+  <text x="120" y="106" text-anchor="middle" fill="#9ca3af" font-size="5">///</text>
+  <text x="160" y="106" text-anchor="middle" fill="#9ca3af" font-size="5">///</text>
+  <text x="185" y="106" text-anchor="middle" fill="#9ca3af" font-size="5">///</text>
+  <text x="210" y="106" text-anchor="middle" fill="#9ca3af" font-size="5">///</text>
+
+  <!-- Ground surface -->
+  <line x1="20" y1="115" x2="260" y2="115" stroke="#374151" stroke-width="1.5"/>
+  <rect x="20" y="115" width="240" height="8" fill="#4b5563"/>
+
+  <!-- Labels -->
+  <text x="140" y="68" text-anchor="middle" fill="white" font-size="9" font-weight="bold">タイヤローラ</text>
+  <text x="140" y="80" text-anchor="middle" fill="white" font-size="7">ゴムタイヤ式</text>
+
+  <!-- Kneading effect arrows -->
+  <text x="85" y="130" text-anchor="middle" fill="#f59e0b" font-size="7">ニーディング効果</text>
+  <path d="M65,132 Q70,138 75,132" fill="none" stroke="#f59e0b" stroke-width="0.8"/>
+  <path d="M80,132 Q85,138 90,132" fill="none" stroke="#f59e0b" stroke-width="0.8"/>
+  <path d="M95,132 Q100,138 105,132" fill="none" stroke="#f59e0b" stroke-width="0.8"/>
+
+  <!-- Characteristics -->
+  <rect x="20" y="142" width="240" height="42" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="155" text-anchor="middle" fill="#374151" font-size="8" font-weight="bold">特徴</text>
+  <text x="140" y="167" text-anchor="middle" fill="#6b7280" font-size="8">二次転圧に使用（8～20tのタイヤローラ）</text>
+  <text x="140" y="179" text-anchor="middle" fill="#dc2626" font-size="7">二次転圧温度：70～90℃</text>
+</svg>

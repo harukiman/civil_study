@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" font-family="sans-serif" font-size="10">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">排水機能を有する舗装構造の例</text>
+
+  <!-- Layers from top -->
+  <!-- 排水性舗装（ポーラスアスファルト） -->
+  <rect x="40" y="35" width="200" height="25" fill="#4b5563" stroke="#374151" stroke-width="1"/>
+  <!-- Porous pattern -->
+  <circle cx="55" cy="47" r="2" fill="#6b7280"/>
+  <circle cx="70" cy="42" r="2.5" fill="#6b7280"/>
+  <circle cx="85" cy="50" r="2" fill="#6b7280"/>
+  <circle cx="100" cy="44" r="3" fill="#6b7280"/>
+  <circle cx="115" cy="48" r="2" fill="#6b7280"/>
+  <circle cx="130" cy="42" r="2.5" fill="#6b7280"/>
+  <circle cx="145" cy="50" r="2" fill="#6b7280"/>
+  <circle cx="160" cy="44" r="2.5" fill="#6b7280"/>
+  <circle cx="175" cy="48" r="2" fill="#6b7280"/>
+  <circle cx="190" cy="42" r="3" fill="#6b7280"/>
+  <circle cx="205" cy="50" r="2" fill="#6b7280"/>
+  <circle cx="220" cy="44" r="2.5" fill="#6b7280"/>
+  <text x="140" y="51" text-anchor="middle" fill="white" font-size="8" font-weight="bold">排水性舗装（ポーラスAs）</text>
+
+  <!-- 不透水層（基層） -->
+  <rect x="40" y="60" width="200" height="20" fill="#1f2937" stroke="#374151" stroke-width="1"/>
+  <text x="140" y="74" text-anchor="middle" fill="white" font-size="8">不透水層（基層）</text>
+
+  <!-- 上層路盤 -->
+  <rect x="35" y="80" width="210" height="25" fill="#9ca3af" stroke="#6b7280" stroke-width="1"/>
+  <text x="140" y="96" text-anchor="middle" fill="#1f2937" font-size="9">上層路盤</text>
+
+  <!-- 下層路盤 -->
+  <rect x="30" y="105" width="220" height="25" fill="#d4c8a8" stroke="#6b7280" stroke-width="1"/>
+  <text x="140" y="121" text-anchor="middle" fill="#1f2937" font-size="9">下層路盤</text>
+
+  <!-- 路床 -->
+  <rect x="25" y="130" width="230" height="20" fill="#f5f0e6" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="143" text-anchor="middle" fill="#6b7280" font-size="8">路床</text>
+
+  <!-- Water flow arrows through porous layer -->
+  <path d="M60,30 L60,38 L55,50 L50,58" stroke="#2563eb" stroke-width="1" fill="none" stroke-dasharray="2,1"/>
+  <path d="M100,30 L100,38 L95,50 L90,58" stroke="#2563eb" stroke-width="1" fill="none" stroke-dasharray="2,1"/>
+  <path d="M180,30 L180,38 L175,50 L170,58" stroke="#2563eb" stroke-width="1" fill="none" stroke-dasharray="2,1"/>
+
+  <!-- Rain drops -->
+  <text x="60" y="28" fill="#2563eb" font-size="7">雨水</text>
+
+  <!-- Lateral drainage -->
+  <line x1="50" y1="56" x2="30" y2="56" stroke="#2563eb" stroke-width="1.5"/>
+  <polygon points="30,56 36,52 36,60" fill="#2563eb"/>
+  <text x="22" y="50" fill="#2563eb" font-size="7">排水</text>
+
+  <!-- Label for drainage path -->
+  <path d="M245,35 L250,35 L250,60 L245,60" fill="none" stroke="#dc2626" stroke-width="1"/>
+  <text x="255" y="45" fill="#dc2626" font-size="7">透水</text>
+  <text x="255" y="55" fill="#dc2626" font-size="7">部分</text>
+
+  <!-- Notes -->
+  <rect x="20" y="158" width="240" height="65" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="172" text-anchor="middle" fill="#374151" font-size="8" font-weight="bold">排水性舗装の特徴</text>
+  <text x="140" y="184" text-anchor="middle" fill="#6b7280" font-size="8">空隙率の高いポーラスアスファルト混合物を使用</text>
+  <text x="140" y="196" text-anchor="middle" fill="#6b7280" font-size="8">表層で雨水を浸透させ、不透水層上を横方向に排水</text>
+  <text x="140" y="208" text-anchor="middle" fill="#dc2626" font-size="7">目標空隙率：約20% ／ ポリマー改質アスファルトH型使用</text>
+  <text x="140" y="220" text-anchor="middle" fill="#059669" font-size="7">排水性舗装の基層には通常のアスファルト混合物を使用</text>
+</svg>

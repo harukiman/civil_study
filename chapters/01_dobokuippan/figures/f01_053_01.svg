@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 300" font-family="sans-serif">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">土留工の各形式</text>
+
+  <!-- ===== 1. 自立式 ===== -->
+  <text x="70" y="38" text-anchor="middle" font-size="10" font-weight="bold" fill="#374151">自立式</text>
+  <!-- Ground -->
+  <line x1="20" y1="65" x2="120" y2="65" stroke="#059669" stroke-width="1"/>
+  <!-- Sheet pile -->
+  <rect x="67" y="42" width="6" height="65" fill="#6b7280" stroke="#374151" stroke-width="1"/>
+  <!-- Ground fill right -->
+  <rect x="73" y="65" width="47" height="42" fill="#f0fdf4" stroke="none"/>
+  <!-- Hatch lines for soil -->
+  <line x1="78" y1="65" x2="78" y2="107" stroke="#059669" stroke-width="0.3"/>
+  <line x1="88" y1="65" x2="88" y2="107" stroke="#059669" stroke-width="0.3"/>
+  <line x1="98" y1="65" x2="98" y2="107" stroke="#059669" stroke-width="0.3"/>
+  <line x1="108" y1="65" x2="108" y2="107" stroke="#059669" stroke-width="0.3"/>
+  <!-- Excavation side label -->
+  <text x="45" y="85" text-anchor="middle" font-size="7" fill="#6b7280">掘削側</text>
+  <text x="95" y="58" text-anchor="middle" font-size="7" fill="#6b7280">土圧</text>
+  <!-- Arrow -->
+  <line x1="90" y1="75" x2="75" y2="75" stroke="#dc2626" stroke-width="1"/>
+  <polygon points="77,73 77,77 73,75" fill="#dc2626"/>
+  <!-- Depth label -->
+  <text x="70" y="115" text-anchor="middle" font-size="7" fill="#6b7280">根入れ</text>
+
+  <!-- ===== 2. 切りばり式 ===== -->
+  <text x="210" y="38" text-anchor="middle" font-size="10" font-weight="bold" fill="#374151">切りばり式</text>
+  <line x1="160" y1="65" x2="260" y2="65" stroke="#059669" stroke-width="1"/>
+  <!-- Left pile -->
+  <rect x="177" y="42" width="6" height="65" fill="#6b7280" stroke="#374151" stroke-width="1"/>
+  <!-- Right pile -->
+  <rect x="237" y="42" width="6" height="65" fill="#6b7280" stroke="#374151" stroke-width="1"/>
+  <!-- Strut (切りばり) -->
+  <rect x="183" y="55" width="54" height="5" fill="#f59e0b" stroke="#374151" stroke-width="0.8"/>
+  <text x="210" y="53" text-anchor="middle" font-size="7" fill="#f59e0b">切りばり</text>
+  <!-- Wale (腹起こし) -->
+  <rect x="183" y="72" width="54" height="4" fill="#2563eb" stroke="#374151" stroke-width="0.5"/>
+  <text x="210" y="82" text-anchor="middle" font-size="7" fill="#2563eb">腹起こし</text>
+
+  <!-- ===== 3. アンカー式 ===== -->
+  <text x="70" y="138" text-anchor="middle" font-size="10" font-weight="bold" fill="#374151">アンカー式</text>
+  <line x1="20" y1="165" x2="120" y2="165" stroke="#059669" stroke-width="1"/>
+  <!-- Sheet pile -->
+  <rect x="67" y="142" width="6" height="65" fill="#6b7280" stroke="#374151" stroke-width="1"/>
+  <!-- Ground fill -->
+  <rect x="73" y="165" width="47" height="42" fill="#f0fdf4" stroke="none"/>
+  <!-- Anchor line -->
+  <line x1="73" y1="155" x2="115" y2="170" stroke="#dc2626" stroke-width="1.5"/>
+  <!-- Anchor head -->
+  <circle cx="115" cy="170" r="3" fill="#dc2626"/>
+  <text x="100" y="150" font-size="7" fill="#dc2626">アンカー</text>
+  <!-- Anchor body in ground -->
+  <rect x="110" y="167" width="10" height="8" fill="#dc2626" opacity="0.3" stroke="#dc2626" stroke-width="0.5"/>
+  <text x="70" y="215" text-anchor="middle" font-size="7" fill="#6b7280">掘削側の機械</text>
+  <text x="70" y="223" text-anchor="middle" font-size="7" fill="#6b7280">障害なし</text>
+
+  <!-- ===== 4. 控え杭タイロッド式 ===== -->
+  <text x="210" y="138" text-anchor="middle" font-size="9" font-weight="bold" fill="#374151">控え杭タイロッド式</text>
+  <line x1="160" y1="165" x2="260" y2="165" stroke="#059669" stroke-width="1"/>
+  <!-- Main pile -->
+  <rect x="177" y="142" width="6" height="65" fill="#6b7280" stroke="#374151" stroke-width="1"/>
+  <!-- Anchor pile -->
+  <rect x="237" y="148" width="6" height="55" fill="#6b7280" stroke="#374151" stroke-width="1"/>
+  <text x="240" y="145" text-anchor="middle" font-size="7" fill="#6b7280">控え杭</text>
+  <!-- Tie rod -->
+  <line x1="183" y1="158" x2="237" y2="158" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="210" y="155" text-anchor="middle" font-size="7" fill="#f59e0b">タイロッド</text>
+
+  <!-- Bottom note -->
+  <rect x="15" y="240" width="250" height="55" fill="#f0f9ff" stroke="#2563eb" stroke-width="1" rx="3"/>
+  <text x="140" y="254" text-anchor="middle" font-size="9" fill="#1e40af">掘削深さ1.5m超で土留工を設置</text>
+  <text x="140" y="266" text-anchor="middle" font-size="9" fill="#1e40af">自立式: 掘削深さ4.0m程度まで</text>
+  <text x="140" y="278" text-anchor="middle" font-size="9" fill="#1e40af">切りばり式: 構造物の剛性と掘削側の地盤で支持</text>
+  <text x="140" y="290" text-anchor="middle" font-size="9" fill="#1e40af">アンカー式: 掘削側に障害物がない場合に有利</text>
+</svg>

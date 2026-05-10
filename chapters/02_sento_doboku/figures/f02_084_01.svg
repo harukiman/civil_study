@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <!-- 型枠・支保工の構成図 -->
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2563eb">型枠・支保工の構成図</text>
+
+  <!-- Slab (top concrete) -->
+  <rect x="40" y="30" width="200" height="15" fill="#6b7280" stroke="#333" stroke-width="0.8"/>
+  <text x="140" y="41" text-anchor="middle" font-family="sans-serif" font-size="9" fill="white">コンクリート（スラブ）</text>
+
+  <!-- Sheathing / せき板 -->
+  <rect x="40" y="45" width="200" height="8" fill="#f59e0b" stroke="#333" stroke-width="0.8"/>
+  <text x="270" y="52" text-anchor="end" font-family="sans-serif" font-size="9" fill="#333">せき板</text>
+  <line x1="242" y1="49" x2="255" y2="49" stroke="#333" stroke-width="0.5"/>
+
+  <!-- 端太（バタ）Horizontal members -->
+  <rect x="50" y="53" width="180" height="6" fill="#059669" stroke="#333" stroke-width="0.8"/>
+  <text x="270" y="59" text-anchor="end" font-family="sans-serif" font-size="9" fill="#333">端太</text>
+  <line x1="232" y1="56" x2="255" y2="57" stroke="#333" stroke-width="0.5"/>
+
+  <!-- 大引 (横方向) -->
+  <rect x="55" y="65" width="8" height="6" fill="#2563eb" stroke="#333" stroke-width="0.5"/>
+  <rect x="105" y="65" width="8" height="6" fill="#2563eb" stroke="#333" stroke-width="0.5"/>
+  <rect x="155" y="65" width="8" height="6" fill="#2563eb" stroke="#333" stroke-width="0.5"/>
+  <rect x="205" y="65" width="8" height="6" fill="#2563eb" stroke="#333" stroke-width="0.5"/>
+  <text x="270" y="72" text-anchor="end" font-family="sans-serif" font-size="9" fill="#333">大引</text>
+  <line x1="215" y1="68" x2="255" y2="70" stroke="#333" stroke-width="0.5"/>
+
+  <!-- Support posts / パイプサポート -->
+  <rect x="57" y="71" width="4" height="100" fill="#6b7280" stroke="#333" stroke-width="0.5"/>
+  <rect x="107" y="71" width="4" height="100" fill="#6b7280" stroke="#333" stroke-width="0.5"/>
+  <rect x="157" y="71" width="4" height="100" fill="#6b7280" stroke="#333" stroke-width="0.5"/>
+  <rect x="207" y="71" width="4" height="100" fill="#6b7280" stroke="#333" stroke-width="0.5"/>
+
+  <!-- Label for パイプサポート -->
+  <text x="140" y="125" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#2563eb">パイプサポート</text>
+
+  <!-- Horizontal bracing / 水平つなぎ -->
+  <line x1="59" y1="110" x2="109" y2="110" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="109" y1="110" x2="159" y2="110" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="159" y1="110" x2="209" y2="110" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="10" y="113" font-family="sans-serif" font-size="8" fill="#dc2626">水平つなぎ</text>
+
+  <!-- Diagonal bracing / 斜めつなぎ -->
+  <line x1="59" y1="140" x2="109" y2="90" stroke="#f59e0b" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="159" y1="140" x2="209" y2="90" stroke="#f59e0b" stroke-width="1" stroke-dasharray="3,2"/>
+
+  <!-- Base / 敷板 -->
+  <rect x="30" y="171" width="220" height="8" fill="#059669" stroke="#333" stroke-width="0.8"/>
+  <text x="140" y="178" text-anchor="middle" font-family="sans-serif" font-size="9" fill="white">敷板</text>
+
+  <!-- Ground -->
+  <rect x="20" y="179" width="240" height="6" fill="#e5e7eb" stroke="#333" stroke-width="0.5"/>
+  <text x="140" y="185" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#6b7280">地盤</text>
+
+  <!-- Legend -->
+  <text x="20" y="200" font-family="sans-serif" font-size="9" fill="#333" font-weight="bold">構成要素:</text>
+  <rect x="20" y="205" width="10" height="6" fill="#f59e0b" stroke="#333" stroke-width="0.3"/>
+  <text x="33" y="211" font-family="sans-serif" font-size="8" fill="#333">せき板</text>
+  <rect x="70" y="205" width="10" height="6" fill="#2563eb" stroke="#333" stroke-width="0.3"/>
+  <text x="83" y="211" font-family="sans-serif" font-size="8" fill="#333">大引</text>
+  <rect x="110" y="205" width="10" height="6" fill="#6b7280" stroke="#333" stroke-width="0.3"/>
+  <text x="123" y="211" font-family="sans-serif" font-size="8" fill="#333">支柱</text>
+  <line x1="160" y1="208" x2="175" y2="208" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="178" y="211" font-family="sans-serif" font-size="8" fill="#333">水平つなぎ</text>
+</svg>

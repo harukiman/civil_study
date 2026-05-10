@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <rect width="280" height="220" fill="white"/>
+
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#333">アーク周辺の状態</text>
+
+  <!-- Base metal (母材) -->
+  <rect x="30" y="150" width="220" height="40" fill="#6b7280" fill-opacity="0.4" stroke="#333" stroke-width="1.5"/>
+  <text x="140" y="178" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333" font-weight="bold">母材</text>
+
+  <!-- Weld metal (溶接金属) -->
+  <path d="M80,150 Q100,125 120,120 Q140,118 160,120 Q180,125 200,150" fill="#dc2626" fill-opacity="0.35" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="140" y="143" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#dc2626" font-weight="bold">溶接金属</text>
+
+  <!-- Weld pool (溶融池) -->
+  <ellipse cx="140" cy="135" rx="30" ry="12" fill="#f59e0b" fill-opacity="0.3" stroke="#f59e0b" stroke-width="1"/>
+  <text x="175" y="133" font-family="sans-serif" font-size="9" fill="#f59e0b">溶融池</text>
+
+  <!-- Slag (スラグ) on top -->
+  <path d="M85,150 Q100,128 120,122 Q140,120 160,122 Q180,128 195,150" fill="none" stroke="#333" stroke-width="1"/>
+  <path d="M90,150 Q105,130 120,125 Q140,122 160,125 Q175,130 190,150" fill="#6b7280" fill-opacity="0.15"/>
+  <text x="210" y="125" font-family="sans-serif" font-size="10" fill="#6b7280">スラグ</text>
+
+  <!-- Arc -->
+  <ellipse cx="140" cy="112" rx="8" ry="6" fill="#f59e0b" fill-opacity="0.6" stroke="#f59e0b" stroke-width="1"/>
+  <text x="120" y="110" text-anchor="end" font-family="sans-serif" font-size="10" fill="#f59e0b">アーク</text>
+
+  <!-- Wire/electrode -->
+  <rect x="137" y="45" width="6" height="67" fill="#6b7280" stroke="#333" stroke-width="1"/>
+  <text x="155" y="80" font-family="sans-serif" font-size="10" fill="#333">ワイヤー</text>
+
+  <!-- Chip/contact tip (チップ) -->
+  <rect x="130" y="40" width="20" height="12" fill="#333" stroke="#333" stroke-width="1"/>
+  <text x="115" y="48" text-anchor="end" font-family="sans-serif" font-size="10" fill="#333">チップ</text>
+
+  <!-- Flux (フラックス) -->
+  <path d="M95,148 Q110,110 130,108 Q140,107 150,108 Q170,110 185,148" fill="#f59e0b" fill-opacity="0.15" stroke="#f59e0b" stroke-width="0.8" stroke-dasharray="2,2"/>
+  <text x="75" y="105" font-family="sans-serif" font-size="10" fill="#f59e0b">フラックス</text>
+
+  <!-- Arrow pointing to arc area -->
+  <line x1="115" y1="112" x2="130" y2="112" stroke="#f59e0b" stroke-width="1"/>
+  <polygon points="130,109 136,112 130,115" fill="#f59e0b"/>
+
+  <!-- Note: submerged arc welding context -->
+  <text x="140" y="208" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#6b7280">サブマージアーク溶接（全自動溶接）の断面図</text>
+</svg>

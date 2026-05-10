@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" font-family="sans-serif">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="13" font-weight="bold" fill="#2563eb">衛星測位システム（GNSS測量）</text>
+
+  <!-- Satellites -->
+  <g transform="translate(60,45)">
+    <rect x="-18" y="-4" width="12" height="8" rx="1" fill="#2563eb"/>
+    <rect x="6" y="-4" width="12" height="8" rx="1" fill="#2563eb"/>
+    <rect x="-5" y="-6" width="10" height="12" rx="2" fill="#6b7280" stroke="#4b5563" stroke-width="0.5"/>
+    <text x="0" y="18" text-anchor="middle" font-size="8" fill="#2563eb">GNSS衛星</text>
+  </g>
+  <g transform="translate(140,35)">
+    <rect x="-18" y="-4" width="12" height="8" rx="1" fill="#2563eb"/>
+    <rect x="6" y="-4" width="12" height="8" rx="1" fill="#2563eb"/>
+    <rect x="-5" y="-6" width="10" height="12" rx="2" fill="#6b7280" stroke="#4b5563" stroke-width="0.5"/>
+  </g>
+  <g transform="translate(220,45)">
+    <rect x="-18" y="-4" width="12" height="8" rx="1" fill="#2563eb"/>
+    <rect x="6" y="-4" width="12" height="8" rx="1" fill="#2563eb"/>
+    <rect x="-5" y="-6" width="10" height="12" rx="2" fill="#6b7280" stroke="#4b5563" stroke-width="0.5"/>
+  </g>
+
+  <!-- Signal lines from satellites to ground -->
+  <line x1="60" y1="55" x2="80" y2="120" stroke="#dc2626" stroke-width="0.8" stroke-dasharray="3,2" opacity="0.6"/>
+  <line x1="140" y1="45" x2="80" y2="120" stroke="#dc2626" stroke-width="0.8" stroke-dasharray="3,2" opacity="0.6"/>
+  <line x1="220" y1="55" x2="80" y2="120" stroke="#dc2626" stroke-width="0.8" stroke-dasharray="3,2" opacity="0.6"/>
+
+  <line x1="60" y1="55" x2="200" y2="120" stroke="#dc2626" stroke-width="0.8" stroke-dasharray="3,2" opacity="0.6"/>
+  <line x1="140" y1="45" x2="200" y2="120" stroke="#dc2626" stroke-width="0.8" stroke-dasharray="3,2" opacity="0.6"/>
+  <line x1="220" y1="55" x2="200" y2="120" stroke="#dc2626" stroke-width="0.8" stroke-dasharray="3,2" opacity="0.6"/>
+
+  <!-- Signal label -->
+  <text x="30" y="85" font-size="8" fill="#dc2626">電波信号</text>
+
+  <!-- Electronic base station -->
+  <g transform="translate(80,110)">
+    <!-- Antenna pole -->
+    <line x1="0" y1="0" x2="0" y2="20" stroke="#6b7280" stroke-width="2"/>
+    <!-- Antenna dish -->
+    <ellipse cx="0" cy="-2" rx="10" ry="4" fill="#059669" stroke="#047857" stroke-width="0.5"/>
+    <line x1="0" y1="-6" x2="0" y2="-2" stroke="#6b7280" stroke-width="1.5"/>
+    <!-- Tripod -->
+    <line x1="0" y1="20" x2="-10" y2="35" stroke="#6b7280" stroke-width="1.5"/>
+    <line x1="0" y1="20" x2="10" y2="35" stroke="#6b7280" stroke-width="1.5"/>
+    <line x1="0" y1="20" x2="0" y2="37" stroke="#6b7280" stroke-width="1.5"/>
+  </g>
+  <text x="80" y="158" text-anchor="middle" font-size="9" fill="#059669" font-weight="bold">電子基準点</text>
+
+  <!-- GPS Antenna / Receiver at survey point -->
+  <g transform="translate(200,110)">
+    <line x1="0" y1="0" x2="0" y2="20" stroke="#6b7280" stroke-width="2"/>
+    <ellipse cx="0" cy="-2" rx="8" ry="3" fill="#f59e0b" stroke="#d97706" stroke-width="0.5"/>
+    <line x1="0" y1="-5" x2="0" y2="-2" stroke="#6b7280" stroke-width="1.5"/>
+    <line x1="0" y1="20" x2="-10" y2="35" stroke="#6b7280" stroke-width="1.5"/>
+    <line x1="0" y1="20" x2="10" y2="35" stroke="#6b7280" stroke-width="1.5"/>
+    <line x1="0" y1="20" x2="0" y2="37" stroke="#6b7280" stroke-width="1.5"/>
+  </g>
+  <text x="200" y="158" text-anchor="middle" font-size="9" fill="#f59e0b" font-weight="bold">GPSアンテナ</text>
+
+  <!-- Connection line between base and rover -->
+  <line x1="95" y1="130" x2="185" y2="130" stroke="#2563eb" stroke-width="1" stroke-dasharray="5,3"/>
+  <text x="140" y="127" text-anchor="middle" font-size="8" fill="#2563eb">基線解析</text>
+
+  <!-- Divider -->
+  <line x1="10" y1="172" x2="270" y2="172" stroke="#e5e7eb" stroke-width="1"/>
+
+  <!-- Lower section: Total Station + Prism -->
+  <text x="140" y="186" text-anchor="middle" font-size="11" font-weight="bold" fill="#6b7280">関連測量機器</text>
+
+  <!-- Total Station -->
+  <g transform="translate(70,210)">
+    <line x1="0" y1="10" x2="-10" y2="28" stroke="#6b7280" stroke-width="1.5"/>
+    <line x1="0" y1="10" x2="10" y2="28" stroke="#6b7280" stroke-width="1.5"/>
+    <line x1="0" y1="10" x2="0" y2="30" stroke="#6b7280" stroke-width="1.5"/>
+    <rect x="-12" y="-6" width="24" height="16" rx="3" fill="#dc2626" stroke="#991b1b" stroke-width="0.5"/>
+    <circle cx="12" cy="1" r="4" fill="#1e3a5f" stroke="#111827" stroke-width="0.5"/>
+    <circle cx="12" cy="1" r="2" fill="#2563eb" opacity="0.5"/>
+    <rect x="-14" y="-8" width="8" height="4" rx="1" fill="#dc2626"/>
+  </g>
+  <text x="70" y="250" text-anchor="middle" font-size="9" fill="#dc2626" font-weight="bold">トータルステーション</text>
+
+  <!-- Sight line from TS to prism -->
+  <line x1="90" y1="210" x2="170" y2="210" stroke="#dc2626" stroke-width="0.8" stroke-dasharray="4,2"/>
+
+  <!-- Prism -->
+  <g transform="translate(190,210)">
+    <line x1="0" y1="5" x2="0" y2="28" stroke="#6b7280" stroke-width="1.5"/>
+    <line x1="0" y1="28" x2="-8" y2="38" stroke="#6b7280" stroke-width="1.2"/>
+    <line x1="0" y1="28" x2="8" y2="38" stroke="#6b7280" stroke-width="1.2"/>
+    <polygon points="-8,-5 8,-5 0,8" fill="#f59e0b" stroke="#d97706" stroke-width="0.5"/>
+    <circle cx="0" cy="0" r="5" fill="white" stroke="#d97706" stroke-width="1" opacity="0.7"/>
+  </g>
+  <text x="190" y="255" text-anchor="middle" font-size="9" fill="#f59e0b" font-weight="bold">プリズム</text>
+
+  <!-- TS measures label -->
+  <text x="140" y="205" text-anchor="middle" font-size="8" fill="#6b7280">斜距離・鉛直角</text>
+
+  <!-- Legend box -->
+  <rect x="215" y="82" width="60" height="50" rx="3" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="245" y="94" text-anchor="middle" font-size="8" font-weight="bold" fill="#1f2937">GNSS</text>
+  <text x="245" y="105" text-anchor="middle" font-size="7" fill="#6b7280">GPS(米)</text>
+  <text x="245" y="115" text-anchor="middle" font-size="7" fill="#6b7280">GLONASS(露)</text>
+  <text x="245" y="125" text-anchor="middle" font-size="7" fill="#6b7280">準天頂(日)</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 320" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">ダムの分類（断面図）</text>
+
+  <!-- コンクリートダム label -->
+  <rect x="10" y="25" width="260" height="14" rx="3" fill="#2563eb" opacity="0.15"/>
+  <text x="140" y="35" text-anchor="middle" font-size="10" font-weight="bold" fill="#2563eb">コンクリートダム</text>
+
+  <!-- 重力式ダム -->
+  <polygon points="25,100 75,100 65,50" fill="#d1d5db" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="50" y="115" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">重力式ダム</text>
+  <text x="50" y="126" text-anchor="middle" font-size="7" fill="#6b7280">自重で水圧に</text>
+  <text x="50" y="135" text-anchor="middle" font-size="7" fill="#6b7280">抵抗</text>
+
+  <!-- 中空重力式ダム -->
+  <polygon points="105,100 155,100 145,50" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+  <polygon points="115,100 140,100 137,65" fill="white" stroke="#6b7280" stroke-width="0.5" stroke-dasharray="2"/>
+  <text x="130" y="80" text-anchor="middle" font-size="7" fill="#6b7280">中空</text>
+  <text x="130" y="115" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">中空重力式</text>
+  <text x="130" y="126" text-anchor="middle" font-size="7" fill="#6b7280">内部に空洞</text>
+
+  <!-- アーチ式ダム -->
+  <path d="M190,50 Q210,75 195,100 L230,100 Q215,75 235,50" fill="#d1d5db" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="212" y="115" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">アーチ式ダム</text>
+  <text x="212" y="126" text-anchor="middle" font-size="7" fill="#6b7280">アーチの形状で</text>
+  <text x="212" y="135" text-anchor="middle" font-size="7" fill="#6b7280">水圧を分散</text>
+
+  <!-- フィルダム label -->
+  <rect x="10" y="145" width="260" height="14" rx="3" fill="#059669" opacity="0.15"/>
+  <text x="140" y="155" text-anchor="middle" font-size="10" font-weight="bold" fill="#059669">フィルダム</text>
+
+  <!-- ゾーン型ダム -->
+  <polygon points="20,230 120,230 70,175" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+  <!-- ゾーン表現 -->
+  <polygon points="55,230 85,230 70,195" fill="#6b7280" opacity="0.4"/>
+  <polygon points="35,230 55,230 70,195 105,230 85,230 70,195" fill="#d1d5db" stroke="#6b7280" stroke-width="0.5"/>
+  <polygon points="55,230 85,230 70,195" fill="#6b7280" opacity="0.3"/>
+  <text x="70" y="245" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">ゾーン型ダム</text>
+  <text x="70" y="256" text-anchor="middle" font-size="7" fill="#6b7280">透水性の異なる</text>
+  <text x="70" y="265" text-anchor="middle" font-size="7" fill="#6b7280">ゾーンで構成</text>
+
+  <!-- 均一型ダム -->
+  <polygon points="145,230 245,230 195,175" fill="#9ca3af" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="195" y="245" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">均一型ダム</text>
+  <text x="195" y="256" text-anchor="middle" font-size="7" fill="#6b7280">均一な遮水性</text>
+  <text x="195" y="265" text-anchor="middle" font-size="7" fill="#6b7280">材料で構成</text>
+
+  <!-- 表面遮水壁型 -->
+  <text x="140" y="285" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">表面遮水壁型ダム</text>
+  <text x="140" y="297" text-anchor="middle" font-size="7" fill="#6b7280">堤体の上流側に遮水壁（コンクリート等）を設置</text>
+
+  <!-- 分類線 -->
+  <line x1="50" y1="39" x2="50" y2="50" stroke="#2563eb" stroke-width="0.5"/>
+  <line x1="130" y1="39" x2="130" y2="50" stroke="#2563eb" stroke-width="0.5"/>
+  <line x1="212" y1="39" x2="212" y2="50" stroke="#2563eb" stroke-width="0.5"/>
+  <line x1="70" y1="159" x2="70" y2="175" stroke="#059669" stroke-width="0.5"/>
+  <line x1="195" y1="159" x2="195" y2="175" stroke="#059669" stroke-width="0.5"/>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <!-- 護岸の構造図（法覆工・根固工） -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#2563eb">護岸の構造図（法覆工・根固工）</text>
+
+  <!-- 護岸の標準的構造 -->
+  <text x="140" y="35" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333">護岸の標準的断面</text>
+
+  <!-- Levee slope -->
+  <polygon points="40,170 90,60 130,55 160,170" fill="#f59e0b" fill-opacity="0.15" stroke="#333" stroke-width="0.8"/>
+
+  <!-- 法覆工 on slope (blocks) -->
+  <g stroke="#2563eb" stroke-width="0.8" fill="#2563eb" fill-opacity="0.15">
+    <rect x="48" y="155" width="10" height="8"/>
+    <rect x="53" y="145" width="10" height="8"/>
+    <rect x="58" y="135" width="10" height="8"/>
+    <rect x="63" y="125" width="10" height="8"/>
+    <rect x="68" y="115" width="10" height="8"/>
+    <rect x="73" y="105" width="10" height="8"/>
+    <rect x="78" y="95" width="10" height="8"/>
+    <rect x="83" y="85" width="10" height="8"/>
+    <rect x="88" y="75" width="10" height="8"/>
+  </g>
+
+  <!-- Label 法覆工 -->
+  <line x1="55" y1="120" x2="30" y2="100" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="12" y="98" font-family="sans-serif" font-size="9" fill="#2563eb">法覆工</text>
+
+  <!-- 天端保護工 -->
+  <rect x="90" y="53" width="45" height="5" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="0.8"/>
+  <text x="112" y="50" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#dc2626">天端保護工</text>
+
+  <!-- 基礎工 -->
+  <rect x="35" y="168" width="30" height="8" fill="#6b7280" stroke="#333" stroke-width="0.8"/>
+  <text x="50" y="185" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#6b7280">基礎工</text>
+
+  <!-- 根固工 (large stones) -->
+  <circle cx="25" cy="172" r="5" fill="#059669" fill-opacity="0.3" stroke="#059669" stroke-width="0.8"/>
+  <circle cx="18" cy="168" r="4" fill="#059669" fill-opacity="0.3" stroke="#059669" stroke-width="0.8"/>
+  <circle cx="30" cy="167" r="4" fill="#059669" fill-opacity="0.3" stroke="#059669" stroke-width="0.8"/>
+  <text x="25" y="190" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#059669">根固工</text>
+
+  <!-- 吸出し防止材 -->
+  <line x1="45" y1="163" x2="95" y2="68" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="2,2"/>
+  <text x="85" y="68" font-family="sans-serif" font-size="7" fill="#f59e0b">吸出し防止材</text>
+
+  <!-- 経継工 detail on right side -->
+  <g transform="translate(170, 45)">
+    <text x="40" y="10" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="bold" fill="#333">護岸の構造例</text>
+
+    <!-- Detail: 巻止工 -->
+    <rect x="5" y="20" width="70" height="50" fill="#f9fafb" stroke="#6b7280" stroke-width="0.5" rx="2"/>
+    <polygon points="15,60 35,30 55,25 55,60" fill="#f59e0b" fill-opacity="0.15" stroke="#333" stroke-width="0.5"/>
+    <rect x="55" y="25" width="15" height="35" fill="#6b7280" fill-opacity="0.2" stroke="#333" stroke-width="0.5"/>
+    <text x="40" y="75" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#333">巻止工</text>
+
+    <!-- Detail: 築石 -->
+    <rect x="5" y="85" width="70" height="50" fill="#f9fafb" stroke="#6b7280" stroke-width="0.5" rx="2"/>
+    <polygon points="15,125 30,95 50,90 50,125" fill="#f59e0b" fill-opacity="0.15" stroke="#333" stroke-width="0.5"/>
+    <!-- Stone blocks -->
+    <rect x="20" y="115" width="7" height="5" fill="#2563eb" fill-opacity="0.2" stroke="#2563eb" stroke-width="0.3"/>
+    <rect x="25" y="108" width="7" height="5" fill="#2563eb" fill-opacity="0.2" stroke="#2563eb" stroke-width="0.3"/>
+    <rect x="30" y="101" width="7" height="5" fill="#2563eb" fill-opacity="0.2" stroke="#2563eb" stroke-width="0.3"/>
+    <!-- Foundation -->
+    <rect x="10" y="122" width="15" height="5" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="0.3"/>
+    <text x="40" y="145" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#333">法覆工+基礎工</text>
+  </g>
+
+  <!-- Ground -->
+  <line x1="5" y1="175" x2="165" y2="175" stroke="#333" stroke-width="0.8"/>
+
+  <!-- Water -->
+  <path d="M5,170 Q12,167 20,170" fill="none" stroke="#2563eb" stroke-width="0.5"/>
+</svg>

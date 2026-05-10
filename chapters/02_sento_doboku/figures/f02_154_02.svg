@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">横継目間のリフト差</text>
+
+  <!-- 横方向 -->
+  <text x="70" y="38" text-anchor="middle" font-size="10" font-weight="bold" fill="#2563eb">横継目のリフト差</text>
+  <!-- 階段状ブロック -->
+  <rect x="10" y="75" width="30" height="55" fill="#d1d5db" stroke="#6b7280" stroke-width="1"/>
+  <rect x="40" y="60" width="30" height="70" fill="#e5e7eb" stroke="#6b7280" stroke-width="1"/>
+  <rect x="70" y="50" width="30" height="80" fill="#d1d5db" stroke="#6b7280" stroke-width="1"/>
+  <rect x="100" y="65" width="30" height="65" fill="#e5e7eb" stroke="#6b7280" stroke-width="1"/>
+  <!-- 中央線 -->
+  <text x="70" y="46" text-anchor="middle" font-size="7" fill="#059669">中央部</text>
+  <!-- リフト差の矢印 -->
+  <line x1="25" y1="75" x2="25" y2="60" stroke="#dc2626" stroke-width="1"/>
+  <line x1="20" y1="75" x2="30" y2="75" stroke="#dc2626" stroke-width="0.5"/>
+  <line x1="20" y1="60" x2="30" y2="60" stroke="#dc2626" stroke-width="0.5"/>
+  <!-- 寸法 -->
+  <line x1="135" y1="60" x2="135" y2="130" stroke="#dc2626" stroke-width="1"/>
+  <line x1="130" y1="130" x2="140" y2="130" stroke="#dc2626" stroke-width="0.5"/>
+  <text x="70" y="140" text-anchor="middle" font-size="8" fill="#dc2626">横目地で8リフト(12m)以内</text>
+
+  <!-- 縦方向 -->
+  <text x="210" y="38" text-anchor="middle" font-size="10" font-weight="bold" fill="#dc2626">縦継目のリフト差</text>
+  <!-- 階段状ブロック（縦） -->
+  <rect x="170" y="80" width="80" height="15" fill="#e5e7eb" stroke="#6b7280" stroke-width="1"/>
+  <rect x="170" y="65" width="60" height="15" fill="#d1d5db" stroke="#6b7280" stroke-width="1"/>
+  <rect x="170" y="50" width="40" height="15" fill="#e5e7eb" stroke="#6b7280" stroke-width="1"/>
+
+  <rect x="170" y="95" width="80" height="15" fill="#d1d5db" stroke="#6b7280" stroke-width="1"/>
+  <rect x="170" y="110" width="80" height="15" fill="#e5e7eb" stroke="#6b7280" stroke-width="1"/>
+
+  <!-- リフト差寸法 -->
+  <line x1="255" y1="50" x2="260" y2="50" stroke="#dc2626" stroke-width="0.5"/>
+  <line x1="255" y1="95" x2="260" y2="95" stroke="#dc2626" stroke-width="0.5"/>
+  <line x1="258" y1="50" x2="258" y2="95" stroke="#dc2626" stroke-width="1"/>
+  <text x="210" y="140" text-anchor="middle" font-size="8" fill="#dc2626">縦目地で4リフト(6m)以内</text>
+
+  <!-- 注意 -->
+  <rect x="10" y="155" width="260" height="50" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="0.5"/>
+  <text x="140" y="170" text-anchor="middle" font-size="9" font-weight="bold" fill="#dc2626">リフト差の制限</text>
+  <text x="140" y="183" text-anchor="middle" font-size="8" fill="#333">横方向：8リフト（12m）以内</text>
+  <text x="140" y="196" text-anchor="middle" font-size="8" fill="#333">縦方向：4リフト（6m）以内（ダンプの通行 30cm以下）</text>
+</svg>

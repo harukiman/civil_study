@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 340">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#333">軟弱地盤対策工法</text>
+
+  <!-- 1. 押え盛土工法 -->
+  <g transform="translate(5,25)">
+    <rect x="0" y="0" width="130" height="70" fill="#fff" stroke="#ddd" stroke-width="1" rx="3"/>
+    <text x="65" y="12" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="bold" fill="#2563eb">押え盛土工法</text>
+    <!-- Ground -->
+    <line x1="5" y1="50" x2="125" y2="50" stroke="#8B7355" stroke-width="1"/>
+    <!-- Main embankment -->
+    <polygon points="40,50 55,30 75,30 90,50" fill="#D2B48C" stroke="#8B7355" stroke-width="1"/>
+    <!-- Side weights -->
+    <polygon points="15,50 25,40 40,40 40,50" fill="#f59e0b" stroke="#d4a574" stroke-width="1"/>
+    <polygon points="90,50 90,40 105,40 115,50" fill="#f59e0b" stroke="#d4a574" stroke-width="1"/>
+    <text x="27" y="63" font-family="sans-serif" font-size="6" fill="#f59e0b">押え盛土</text>
+    <text x="85" y="63" font-family="sans-serif" font-size="6" fill="#f59e0b">押え盛土</text>
+  </g>
+
+  <!-- 2. サンドマット工法 -->
+  <g transform="translate(145,25)">
+    <rect x="0" y="0" width="130" height="70" fill="#fff" stroke="#ddd" stroke-width="1" rx="3"/>
+    <text x="65" y="12" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="bold" fill="#2563eb">サンドマット工法</text>
+    <!-- Soft ground -->
+    <rect x="10" y="40" width="110" height="22" fill="#b8c9a3" stroke="#8B7355" stroke-width="0.5"/>
+    <!-- Sand mat -->
+    <rect x="10" y="32" width="110" height="10" fill="#f5deb3" stroke="#d4a574" stroke-width="1"/>
+    <text x="65" y="40" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#8B7355">サンドマット</text>
+    <text x="65" y="55" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#555">軟弱地盤</text>
+  </g>
+
+  <!-- 3. 載荷重工法 -->
+  <g transform="translate(5,100)">
+    <rect x="0" y="0" width="130" height="70" fill="#fff" stroke="#ddd" stroke-width="1" rx="3"/>
+    <text x="65" y="12" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="bold" fill="#2563eb">載荷重工法</text>
+    <polygon points="30,50 50,25 80,25 100,50" fill="#D2B48C" stroke="#8B7355" stroke-width="1"/>
+    <rect x="45" y="22" width="40" height="8" fill="#dc2626" opacity="0.3"/>
+    <text x="65" y="29" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#dc2626">サーチャージ</text>
+    <line x1="10" y1="50" x2="120" y2="50" stroke="#8B7355" stroke-width="1"/>
+    <text x="65" y="63" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#555">圧密促進</text>
+  </g>
+
+  <!-- 4. バーチカルドレーン工法 -->
+  <g transform="translate(145,100)">
+    <rect x="0" y="0" width="130" height="70" fill="#fff" stroke="#ddd" stroke-width="1" rx="3"/>
+    <text x="65" y="12" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="bold" fill="#2563eb">バーチカルドレーン工法</text>
+    <rect x="15" y="25" width="100" height="35" fill="#b8c9a3" stroke="#8B7355" stroke-width="0.5"/>
+    <!-- Vertical drains -->
+    <line x1="35" y1="20" x2="35" y2="60" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="2,2"/>
+    <line x1="55" y1="20" x2="55" y2="60" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="2,2"/>
+    <line x1="75" y1="20" x2="75" y2="60" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="2,2"/>
+    <line x1="95" y1="20" x2="95" y2="60" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="2,2"/>
+    <text x="65" y="45" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#fff">排水</text>
+  </g>
+
+  <!-- 5. サンドドレーン工法 -->
+  <g transform="translate(5,175)">
+    <rect x="0" y="0" width="130" height="70" fill="#fff" stroke="#ddd" stroke-width="1" rx="3"/>
+    <text x="65" y="12" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="bold" fill="#2563eb">サンドドレーン工法</text>
+    <rect x="15" y="25" width="100" height="35" fill="#b8c9a3" stroke="#8B7355" stroke-width="0.5"/>
+    <rect x="30" y="22" width="6" height="38" fill="#f5deb3" stroke="#d4a574" stroke-width="0.5"/>
+    <rect x="50" y="22" width="6" height="38" fill="#f5deb3" stroke="#d4a574" stroke-width="0.5"/>
+    <rect x="70" y="22" width="6" height="38" fill="#f5deb3" stroke="#d4a574" stroke-width="0.5"/>
+    <rect x="90" y="22" width="6" height="38" fill="#f5deb3" stroke="#d4a574" stroke-width="0.5"/>
+    <text x="65" y="68" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#555">砂柱で排水</text>
+  </g>
+
+  <!-- 6. 固結工法 -->
+  <g transform="translate(145,175)">
+    <rect x="0" y="0" width="130" height="70" fill="#fff" stroke="#ddd" stroke-width="1" rx="3"/>
+    <text x="65" y="12" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="bold" fill="#2563eb">固結工法</text>
+    <rect x="15" y="25" width="100" height="35" fill="#b8c9a3" stroke="#8B7355" stroke-width="0.5"/>
+    <!-- Cement columns -->
+    <rect x="30" y="22" width="8" height="38" fill="#999" stroke="#777" stroke-width="0.5" rx="1"/>
+    <rect x="50" y="22" width="8" height="38" fill="#999" stroke="#777" stroke-width="0.5" rx="1"/>
+    <rect x="70" y="22" width="8" height="38" fill="#999" stroke="#777" stroke-width="0.5" rx="1"/>
+    <rect x="90" y="22" width="8" height="38" fill="#999" stroke="#777" stroke-width="0.5" rx="1"/>
+    <text x="65" y="68" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#555">セメント等で固化</text>
+  </g>
+
+  <!-- 7. パイプロフローテーション工法 -->
+  <g transform="translate(5,250)">
+    <rect x="0" y="0" width="130" height="80" fill="#fff" stroke="#ddd" stroke-width="1" rx="3"/>
+    <text x="65" y="12" text-anchor="middle" font-family="sans-serif" font-size="7" font-weight="bold" fill="#2563eb">バイブロフローテーション工法</text>
+    <rect x="15" y="25" width="100" height="40" fill="#b8c9a3" stroke="#8B7355" stroke-width="0.5"/>
+    <!-- Vibrator -->
+    <rect x="55" y="18" width="6" height="48" fill="#dc2626" stroke="#b00" stroke-width="0.5"/>
+    <!-- Vibration waves -->
+    <path d="M48,35 Q52,30 48,25" fill="none" stroke="#dc2626" stroke-width="0.5"/>
+    <path d="M68,35 Q64,30 68,25" fill="none" stroke="#dc2626" stroke-width="0.5"/>
+    <text x="65" y="75" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#555">振動で締固め</text>
+  </g>
+
+  <!-- 8. 置換工法 -->
+  <g transform="translate(145,250)">
+    <rect x="0" y="0" width="130" height="80" fill="#fff" stroke="#ddd" stroke-width="1" rx="3"/>
+    <text x="65" y="12" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="bold" fill="#2563eb">置換工法</text>
+    <rect x="15" y="25" width="100" height="18" fill="#D2B48C" stroke="#8B7355" stroke-width="0.5"/>
+    <text x="65" y="37" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#333">良質土に置換</text>
+    <rect x="15" y="43" width="100" height="22" fill="#b8c9a3" stroke="#8B7355" stroke-width="0.5"/>
+    <text x="65" y="57" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#555">軟弱層</text>
+    <text x="65" y="75" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#555">軟弱土を除去し置換</text>
+  </g>
+</svg>

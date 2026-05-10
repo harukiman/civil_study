@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
+  <rect width="280" height="200" fill="white"/>
+
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#333">完全溶込み開先溶接の例と理論のど厚</text>
+
+  <!-- Left example: butt joint with V-groove -->
+  <text x="75" y="38" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#2563eb">突合せ継手</text>
+
+  <!-- Left plate -->
+  <rect x="15" y="55" width="55" height="50" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1.5"/>
+  <!-- Right plate -->
+  <rect x="80" y="55" width="55" height="50" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1.5"/>
+
+  <!-- Weld (V-groove - full penetration) -->
+  <polygon points="70,55 80,55 75,80 70,55" fill="#dc2626" fill-opacity="0.4" stroke="#dc2626" stroke-width="1"/>
+  <polygon points="70,105 80,105 75,80 70,105" fill="#dc2626" fill-opacity="0.4" stroke="#dc2626" stroke-width="1"/>
+
+  <!-- Throat thickness annotation -->
+  <line x1="75" y1="55" x2="75" y2="105" stroke="#059669" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="90" y="82" font-family="sans-serif" font-size="9" fill="#059669">a（のど厚）</text>
+  <text x="90" y="93" font-family="sans-serif" font-size="9" fill="#059669">= 板厚</text>
+
+  <!-- Right example: T-joint -->
+  <text x="210" y="38" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#2563eb">T継手</text>
+
+  <!-- Horizontal plate -->
+  <rect x="160" y="80" width="100" height="20" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1.5"/>
+  <!-- Vertical plate -->
+  <rect x="200" y="45" width="20" height="35" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1.5"/>
+
+  <!-- Welds on both sides -->
+  <polygon points="200,80 200,55 195,80" fill="#dc2626" fill-opacity="0.4" stroke="#dc2626" stroke-width="1"/>
+  <polygon points="220,80 220,55 225,80" fill="#dc2626" fill-opacity="0.4" stroke="#dc2626" stroke-width="1"/>
+
+  <!-- Throat thickness -->
+  <line x1="200" y1="55" x2="200" y2="80" stroke="#059669" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="240" y="68" font-family="sans-serif" font-size="9" fill="#059669">a</text>
+
+  <!-- Note about angle -->
+  <rect x="20" y="120" width="240" height="55" fill="#f59e0b" fill-opacity="0.1" stroke="#f59e0b" stroke-width="1" rx="3"/>
+  <text x="140" y="138" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333">材辺の交角が60度未満、または120度を超える</text>
+  <text x="140" y="153" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333">T継手には、</text>
+  <text x="140" y="168" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#dc2626" font-weight="bold">完全溶込み開先溶接を用いる</text>
+</svg>

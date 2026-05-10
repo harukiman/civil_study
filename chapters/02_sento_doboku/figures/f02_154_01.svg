@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">拡張レヤー工法の施工例</text>
+
+  <!-- ダム断面 -->
+  <polygon points="40,180 240,180 140,30" fill="#e5e7eb" stroke="#6b7280" stroke-width="1"/>
+
+  <!-- リフト層（横の層） -->
+  <line x1="55" y1="160" x2="225" y2="160" stroke="#6b7280" stroke-width="0.5"/>
+  <line x1="65" y1="140" x2="215" y2="140" stroke="#6b7280" stroke-width="0.5"/>
+  <line x1="75" y1="120" x2="205" y2="120" stroke="#6b7280" stroke-width="0.5"/>
+  <line x1="85" y1="100" x2="195" y2="100" stroke="#6b7280" stroke-width="0.5"/>
+  <line x1="95" y1="80" x2="185" y2="80" stroke="#6b7280" stroke-width="0.5"/>
+  <line x1="105" y1="60" x2="175" y2="60" stroke="#6b7280" stroke-width="0.5"/>
+
+  <!-- 打設順序の矢印 -->
+  <defs>
+    <marker id="arrowBl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <!-- リフト高の寸法 -->
+  <line x1="245" y1="160" x2="255" y2="160" stroke="#dc2626" stroke-width="0.5"/>
+  <line x1="245" y1="140" x2="255" y2="140" stroke="#dc2626" stroke-width="0.5"/>
+  <line x1="250" y1="140" x2="250" y2="160" stroke="#dc2626" stroke-width="1"/>
+  <text x="260" y="153" font-size="7" fill="#dc2626">リフト高</text>
+  <text x="260" y="162" font-size="7" fill="#dc2626">0.75m</text>
+
+  <!-- 打設範囲表示 -->
+  <rect x="65" y="141" width="150" height="19" fill="#2563eb" opacity="0.15"/>
+  <text x="140" y="154" text-anchor="middle" font-size="8" fill="#2563eb">1リフト（面状に打設）</text>
+
+  <!-- 1リフトの詳細 -->
+  <rect x="15" y="188" width="250" height="28" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="200" text-anchor="middle" font-size="8" fill="#333">リフト高：0.75～1.0m（拡張レヤー工法は0.75mまたは1.5m）</text>
+  <text x="140" y="212" text-anchor="middle" font-size="8" fill="#333">1.5mリフトの場合：通常2層打設（追跡2層）</text>
+
+  <!-- 2.0-3.0m寸法（ブロック幅） -->
+  <line x1="65" y1="135" x2="65" y2="130" stroke="#059669" stroke-width="0.5"/>
+  <line x1="140" y1="135" x2="140" y2="130" stroke="#059669" stroke-width="0.5"/>
+  <line x1="65" y1="132" x2="140" y2="132" stroke="#059669" stroke-width="0.8"/>
+  <text x="102" y="129" text-anchor="middle" font-size="7" fill="#059669">2.0～3.0m</text>
+</svg>

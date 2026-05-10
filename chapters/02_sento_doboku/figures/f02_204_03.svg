@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">平面急曲線部のレール断面</text>
+
+  <!-- 路盤（カント付き＝傾斜） -->
+  <polygon points="30,170 250,170 240,130 50,145" fill="#c9b89e" stroke="#333" stroke-width="0.5"/>
+
+  <!-- まくらぎ（傾斜） -->
+  <polygon points="55,145 235,130 237,122 57,137" fill="#8B4513" stroke="#333" stroke-width="0.5"/>
+
+  <!-- 外軌側レール（高い側） -->
+  <rect x="220" y="108" width="6" height="14" fill="#333" transform="rotate(-5,223,115)"/>
+  <rect x="215" y="105" width="16" height="5" fill="#333" transform="rotate(-5,223,107)"/>
+  <text x="230" y="100" font-size="8" fill="#333">外軌レール</text>
+
+  <!-- 内軌側レール（低い側） -->
+  <rect x="70" y="123" width="6" height="14" fill="#333" transform="rotate(-5,73,130)"/>
+  <rect x="65" y="120" width="16" height="5" fill="#333" transform="rotate(-5,73,122)"/>
+  <text x="55" y="115" font-size="8" fill="#333">内軌レール</text>
+
+  <!-- 緩和レール（赤で強調） -->
+  <rect x="110" y="118" width="5" height="12" fill="#dc2626" transform="rotate(-5,113,124)"/>
+  <rect x="106" y="115" width="13" height="5" fill="#dc2626" transform="rotate(-5,113,117)"/>
+  <text x="112" y="105" text-anchor="middle" font-size="8" fill="#dc2626" font-weight="bold">緩和レール</text>
+
+  <!-- カントの説明矢印 -->
+  <line x1="225" y1="110" x2="225" y2="145" stroke="#2563eb" stroke-width="1.2"/>
+  <line x1="72" y1="125" x2="72" y2="145" stroke="#2563eb" stroke-width="1.2"/>
+  <line x1="72" y1="145" x2="225" y2="145" stroke="#2563eb" stroke-width="0.5" stroke-dasharray="3,2"/>
+
+  <!-- カント寸法 -->
+  <line x1="240" y1="110" x2="240" y2="145" stroke="#dc2626" stroke-width="1"/>
+  <text x="258" y="125" font-size="8" fill="#dc2626" font-weight="bold">カント</text>
+  <polygon points="240,110 237,116 243,116" fill="#dc2626"/>
+  <polygon points="240,145 237,139 243,139" fill="#dc2626"/>
+
+  <!-- 曲線中心方向の矢印 -->
+  <line x1="40" y1="80" x2="40" y2="140" stroke="#059669" stroke-width="1" stroke-dasharray="3,2"/>
+  <polygon points="40,140 37,134 43,134" fill="#059669"/>
+  <text x="35" y="75" font-size="8" fill="#059669">曲線中心側</text>
+
+  <!-- 説明ボックス -->
+  <rect x="20" y="177" width="240" height="18" rx="3" fill="#fef3c7" stroke="#f59e0b" stroke-width="0.5"/>
+  <text x="140" y="190" text-anchor="middle" font-size="8" fill="#333">急曲線部では外軌側を高くし（カント）、緩和レールを設置</text>
+</svg>

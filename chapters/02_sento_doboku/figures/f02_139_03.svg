@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" font-family="sans-serif" font-size="10">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">ダミー目地とする縦目地</text>
+
+  <!-- Cross-section view -->
+  <text x="140" y="35" text-anchor="middle" fill="#6b7280" font-size="9">【断面図】</text>
+
+  <!-- Concrete slab left -->
+  <rect x="20" y="55" width="110" height="60" fill="#d1d5db" stroke="#6b7280" stroke-width="1"/>
+  <text x="75" y="90" text-anchor="middle" fill="#374151" font-size="9">コンクリート版</text>
+
+  <!-- Concrete slab right -->
+  <rect x="150" y="55" width="110" height="60" fill="#d1d5db" stroke="#6b7280" stroke-width="1"/>
+  <text x="205" y="90" text-anchor="middle" fill="#374151" font-size="9">コンクリート版</text>
+
+  <!-- Dummy joint (groove cut from top) -->
+  <path d="M130,55 L135,55 L137,72 L133,72 Z" fill="#1f2937"/>
+  <path d="M133,72 L137,72 L140,115 L130,115 Z" fill="none" stroke="#dc2626" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <text x="140" y="50" text-anchor="middle" fill="#1f2937" font-size="7">カッター目地</text>
+
+  <!-- Version showing connected bottom (not cut through) -->
+  <rect x="130" y="72" width="10" height="43" fill="#d1d5db" stroke="none"/>
+  <line x1="135" y1="72" x2="135" y2="115" stroke="#dc2626" stroke-width="0.5" stroke-dasharray="3,3"/>
+
+  <!-- Tie bar -->
+  <rect x="85" y="82" width="100" height="4" rx="1" fill="#059669" stroke="#047857" stroke-width="0.5"/>
+  <text x="140" y="78" text-anchor="middle" fill="#059669" font-size="8" font-weight="bold">タイバー</text>
+
+  <!-- Tie bar detail -->
+  <text x="85" y="98" fill="#059669" font-size="7">D22 x 1000</text>
+
+  <!-- Base layer -->
+  <rect x="20" y="115" width="240" height="8" fill="#d4c8a8" stroke="#6b7280" stroke-width="0.5"/>
+
+  <!-- Plan view -->
+  <text x="140" y="140" text-anchor="middle" fill="#6b7280" font-size="9">【平面図 - 目地配置】</text>
+
+  <!-- Plan view showing longitudinal and transverse joints -->
+  <rect x="30" y="148" width="220" height="40" fill="#e5e7eb" stroke="#6b7280" stroke-width="1"/>
+
+  <!-- Longitudinal dummy joint -->
+  <line x1="140" y1="148" x2="140" y2="188" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="142" y="195" fill="#2563eb" font-size="7">縦目地（ダミー）</text>
+
+  <!-- Transverse joints -->
+  <line x1="80" y1="148" x2="80" y2="188" stroke="#dc2626" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="200" y1="148" x2="200" y2="188" stroke="#dc2626" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="80" y="195" text-anchor="middle" fill="#dc2626" font-size="6">横目地</text>
+  <text x="200" y="195" text-anchor="middle" fill="#dc2626" font-size="6">横目地</text>
+
+  <!-- Lane labels -->
+  <text x="85" y="170" text-anchor="middle" fill="#374151" font-size="8">車線1</text>
+  <text x="195" y="170" text-anchor="middle" fill="#374151" font-size="8">車線2</text>
+
+  <!-- Notes -->
+  <rect x="20" y="200" width="240" height="16" rx="2" fill="#f3f4f6" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="211" text-anchor="middle" fill="#6b7280" font-size="8">2車線同時舗装時はダミー目地＋タイバーを使用</text>
+</svg>

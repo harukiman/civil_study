@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 320" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">新標準での路盤の構造</text>
+
+  <!-- 有道床軌道用アスファルト路盤 -->
+  <text x="10" y="38" font-size="9" font-weight="bold" fill="#2563eb">有道床軌道用</text>
+  <text x="10" y="48" font-size="9" font-weight="bold" fill="#2563eb">アスファルト路盤</text>
+  <rect x="10" y="54" width="60" height="16" fill="#d4a574" stroke="#333" stroke-width="0.5"/>
+  <text x="40" y="65" text-anchor="middle" font-size="7" fill="#333">道床バラスト</text>
+  <rect x="10" y="70" width="60" height="12" fill="#555" stroke="#333" stroke-width="0.5"/>
+  <text x="40" y="79" text-anchor="middle" font-size="7" fill="#fff">アスファルト</text>
+  <rect x="10" y="82" width="60" height="14" fill="#aaa" stroke="#333" stroke-width="0.5"/>
+  <text x="40" y="92" text-anchor="middle" font-size="7" fill="#333">粒度調整砕石</text>
+  <rect x="10" y="96" width="60" height="18" fill="#c9b89e" stroke="#333" stroke-width="0.5"/>
+  <text x="40" y="108" text-anchor="middle" font-size="7" fill="#333">路体</text>
+
+  <!-- 砕石路盤 -->
+  <text x="110" y="38" font-size="9" font-weight="bold" fill="#2563eb">砕石路盤</text>
+  <rect x="110" y="54" width="60" height="16" fill="#d4a574" stroke="#333" stroke-width="0.5"/>
+  <text x="140" y="65" text-anchor="middle" font-size="7" fill="#333">道床バラスト</text>
+  <rect x="110" y="70" width="60" height="14" fill="#bbb" stroke="#333" stroke-width="0.5"/>
+  <text x="140" y="80" text-anchor="middle" font-size="7" fill="#333">砕石</text>
+  <rect x="110" y="84" width="60" height="12" fill="#aaa" stroke="#333" stroke-width="0.5"/>
+  <text x="140" y="93" text-anchor="middle" font-size="7" fill="#333">粒度調整砕石</text>
+  <rect x="110" y="96" width="60" height="18" fill="#c9b89e" stroke="#333" stroke-width="0.5"/>
+  <text x="140" y="108" text-anchor="middle" font-size="7" fill="#333">路体</text>
+
+  <!-- 区切り線 -->
+  <line x1="5" y1="130" x2="275" y2="130" stroke="#ccc" stroke-width="0.5" stroke-dasharray="4,2"/>
+
+  <!-- 省力化軌道用アスファルト路盤 -->
+  <text x="10" y="148" font-size="9" font-weight="bold" fill="#059669">省力化軌道用</text>
+  <text x="10" y="158" font-size="9" font-weight="bold" fill="#059669">アスファルト路盤</text>
+  <rect x="10" y="164" width="60" height="10" fill="#888" stroke="#333" stroke-width="0.5"/>
+  <text x="40" y="172" text-anchor="middle" font-size="6" fill="#fff">軌道スラブ</text>
+  <rect x="10" y="174" width="60" height="8" fill="#ccc" stroke="#333" stroke-width="0.5"/>
+  <text x="40" y="181" text-anchor="middle" font-size="6" fill="#333">填充層</text>
+  <rect x="10" y="182" width="60" height="12" fill="#555" stroke="#333" stroke-width="0.5"/>
+  <text x="40" y="191" text-anchor="middle" font-size="7" fill="#fff">アスファルト</text>
+  <rect x="10" y="194" width="60" height="14" fill="#aaa" stroke="#333" stroke-width="0.5"/>
+  <text x="40" y="204" text-anchor="middle" font-size="7" fill="#333">粒度調整砕石</text>
+  <rect x="10" y="208" width="60" height="18" fill="#c9b89e" stroke="#333" stroke-width="0.5"/>
+  <text x="40" y="220" text-anchor="middle" font-size="7" fill="#333">路体</text>
+
+  <!-- コンクリート路盤 -->
+  <text x="110" y="148" font-size="9" font-weight="bold" fill="#059669">コンクリート路盤</text>
+  <rect x="110" y="164" width="60" height="10" fill="#888" stroke="#333" stroke-width="0.5"/>
+  <text x="140" y="172" text-anchor="middle" font-size="6" fill="#fff">軌道スラブ</text>
+  <rect x="110" y="174" width="60" height="8" fill="#ccc" stroke="#333" stroke-width="0.5"/>
+  <text x="140" y="181" text-anchor="middle" font-size="6" fill="#333">填充層</text>
+  <rect x="110" y="182" width="60" height="14" fill="#bdc3c7" stroke="#333" stroke-width="0.5"/>
+  <text x="140" y="192" text-anchor="middle" font-size="7" fill="#333">コンクリート</text>
+  <rect x="110" y="196" width="60" height="12" fill="#aaa" stroke="#333" stroke-width="0.5"/>
+  <text x="140" y="205" text-anchor="middle" font-size="7" fill="#333">粒度調整砕石</text>
+  <rect x="110" y="208" width="60" height="18" fill="#c9b89e" stroke="#333" stroke-width="0.5"/>
+  <text x="140" y="220" text-anchor="middle" font-size="7" fill="#333">路体</text>
+
+  <!-- 凡例 -->
+  <text x="200" y="50" font-size="9" font-weight="bold" fill="#333">凡例</text>
+  <rect x="200" y="56" width="14" height="10" fill="#d4a574" stroke="#333" stroke-width="0.5"/>
+  <text x="218" y="65" font-size="8" fill="#333">道床バラスト</text>
+  <rect x="200" y="70" width="14" height="10" fill="#555" stroke="#333" stroke-width="0.5"/>
+  <text x="218" y="79" font-size="8" fill="#333">アスファルト</text>
+  <rect x="200" y="84" width="14" height="10" fill="#aaa" stroke="#333" stroke-width="0.5"/>
+  <text x="218" y="93" font-size="8" fill="#333">砕石</text>
+  <rect x="200" y="98" width="14" height="10" fill="#bdc3c7" stroke="#333" stroke-width="0.5"/>
+  <text x="218" y="107" font-size="8" fill="#333">コンクリート</text>
+  <rect x="200" y="112" width="14" height="10" fill="#c9b89e" stroke="#333" stroke-width="0.5"/>
+  <text x="218" y="121" font-size="8" fill="#333">路体</text>
+
+  <!-- 分類ラベル -->
+  <rect x="190" y="160" width="80" height="30" rx="4" fill="#e8f5e9" stroke="#059669" stroke-width="0.5"/>
+  <text x="230" y="174" text-anchor="middle" font-size="8" fill="#059669">省力化軌道は</text>
+  <text x="230" y="184" text-anchor="middle" font-size="8" fill="#059669">直結式構造</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 240" font-family="sans-serif">
+  <!-- 火薬類のイラスト -->
+  <text x="140" y="18" text-anchor="middle" font-size="12" fill="#333" font-weight="bold">火薬類取締法</text>
+  <text x="140" y="33" text-anchor="middle" font-size="10" fill="#6b7280">火薬類の貯蔵・運搬・消費</text>
+
+  <!-- 火薬の束（ダイナマイト風） -->
+  <g transform="translate(30,50)">
+    <rect x="0" y="0" width="12" height="50" rx="3" fill="#dc2626" stroke="#333" stroke-width="0.8"/>
+    <rect x="14" y="0" width="12" height="50" rx="3" fill="#dc2626" stroke="#333" stroke-width="0.8"/>
+    <rect x="28" y="0" width="12" height="50" rx="3" fill="#dc2626" stroke="#333" stroke-width="0.8"/>
+    <rect x="7" y="-5" width="12" height="50" rx="3" fill="#dc2626" stroke="#333" stroke-width="0.8"/>
+    <rect x="21" y="-5" width="12" height="50" rx="3" fill="#dc2626" stroke="#333" stroke-width="0.8"/>
+    <!-- 導火線 -->
+    <path d="M20 -5 Q25 -15 20 -25" fill="none" stroke="#f59e0b" stroke-width="1.5"/>
+    <circle cx="20" cy="-27" r="3" fill="#f59e0b"/>
+    <text x="20" y="65" text-anchor="middle" font-size="9" fill="#dc2626" font-weight="bold">火薬</text>
+  </g>
+
+  <!-- 雷管 -->
+  <g transform="translate(110,55)">
+    <rect x="0" y="0" width="6" height="30" rx="1" fill="#f59e0b" stroke="#333" stroke-width="0.8"/>
+    <rect x="10" y="0" width="6" height="30" rx="1" fill="#f59e0b" stroke="#333" stroke-width="0.8"/>
+    <rect x="20" y="0" width="6" height="30" rx="1" fill="#f59e0b" stroke="#333" stroke-width="0.8"/>
+    <rect x="30" y="0" width="6" height="30" rx="1" fill="#f59e0b" stroke="#333" stroke-width="0.8"/>
+    <rect x="40" y="0" width="6" height="30" rx="1" fill="#f59e0b" stroke="#333" stroke-width="0.8"/>
+    <text x="23" y="50" text-anchor="middle" font-size="9" fill="#f59e0b" font-weight="bold">雷管</text>
+  </g>
+
+  <!-- 爆薬 -->
+  <g transform="translate(200,50)">
+    <rect x="0" y="5" width="55" height="20" rx="3" fill="#6b7280" stroke="#333" stroke-width="0.8"/>
+    <rect x="0" y="28" width="55" height="20" rx="3" fill="#6b7280" stroke="#333" stroke-width="0.8"/>
+    <text x="27" y="20" text-anchor="middle" font-size="8" fill="#fff">EXPLOSIVE</text>
+    <text x="27" y="65" text-anchor="middle" font-size="9" fill="#6b7280" font-weight="bold">爆薬</text>
+  </g>
+
+  <!-- 貯蔵の規定 -->
+  <rect x="10" y="125" width="125" height="50" rx="5" fill="#2563eb"/>
+  <text x="72" y="142" text-anchor="middle" font-size="10" fill="#fff" font-weight="bold">貯蔵</text>
+  <text x="72" y="156" text-anchor="middle" font-size="8" fill="#fff">火薬庫で貯蔵</text>
+  <text x="72" y="168" text-anchor="middle" font-size="8" fill="#fff">（経済産業省令で定める）</text>
+
+  <!-- 運搬の規定 -->
+  <rect x="145" y="125" width="125" height="50" rx="5" fill="#059669"/>
+  <text x="207" y="142" text-anchor="middle" font-size="10" fill="#fff" font-weight="bold">運搬</text>
+  <text x="207" y="156" text-anchor="middle" font-size="8" fill="#fff">都道府県公安委員会</text>
+  <text x="207" y="168" text-anchor="middle" font-size="8" fill="#fff">に届出（内閣府令）</text>
+
+  <!-- 数量基準 -->
+  <rect x="10" y="185" width="260" height="50" rx="5" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+  <text x="140" y="200" text-anchor="middle" font-size="10" fill="#333" font-weight="bold">火薬庫外貯蔵の上限</text>
+  <text x="75" y="215" text-anchor="middle" font-size="9" fill="#dc2626">火薬: 50kgを超え20t以下</text>
+  <text x="75" y="228" text-anchor="middle" font-size="9" fill="#dc2626">爆薬: 25kg超</text>
+  <text x="210" y="215" text-anchor="middle" font-size="9" fill="#f59e0b">雷管: 10t以下</text>
+  <text x="210" y="228" text-anchor="middle" font-size="9" fill="#6b7280">→ 都道府県知事の許可</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">管きょの断面形状</text>
+
+  <!-- 1. 円形 -->
+  <circle cx="55" cy="65" r="25" fill="#fff" stroke="#333" stroke-width="1.5"/>
+  <circle cx="55" cy="65" r="21" fill="#e8f4f8" stroke="#333" stroke-width="0.5"/>
+  <text x="55" y="105" text-anchor="middle" font-size="9" fill="#333">円形</text>
+
+  <!-- 2. 矩形（ボックス） -->
+  <rect x="115" y="42" width="50" height="46" fill="#fff" stroke="#333" stroke-width="1.5"/>
+  <rect x="119" y="46" width="42" height="38" fill="#e8f4f8" stroke="#333" stroke-width="0.5"/>
+  <text x="140" y="105" text-anchor="middle" font-size="9" fill="#333">矩形</text>
+
+  <!-- 3. 馬蹄形 -->
+  <path d="M210,88 L210,55 Q210,40 225,40 Q240,40 240,55 L240,88 Z" fill="#fff" stroke="#333" stroke-width="1.5"/>
+  <path d="M214,86 L214,57 Q214,44 225,44 Q236,44 236,57 L236,86 Z" fill="#e8f4f8" stroke="#333" stroke-width="0.5"/>
+  <text x="225" y="105" text-anchor="middle" font-size="9" fill="#333">馬蹄形</text>
+
+  <!-- 4. 卵形 -->
+  <ellipse cx="55" cy="170" rx="18" ry="28" fill="#fff" stroke="#333" stroke-width="1.5"/>
+  <ellipse cx="55" cy="170" rx="14" ry="24" fill="#e8f4f8" stroke="#333" stroke-width="0.5"/>
+  <text x="55" y="210" text-anchor="middle" font-size="9" fill="#333">卵形</text>
+
+  <!-- 5. 組合せ型（円+矩形） -->
+  <path d="M115,195 L115,165 Q115,145 140,145 Q165,145 165,165 L165,195 Z" fill="#fff" stroke="#333" stroke-width="1.5"/>
+  <path d="M119,193 L119,167 Q119,149 140,149 Q161,149 161,167 L161,193 Z" fill="#e8f4f8" stroke="#333" stroke-width="0.5"/>
+  <text x="140" y="210" text-anchor="middle" font-size="8" fill="#333">半円+矩形</text>
+
+  <!-- 6. コンクリート卵形 -->
+  <path d="M225,195 Q205,175 215,155 Q225,140 225,140 Q225,140 235,155 Q245,175 225,195 Z" fill="#fff" stroke="#333" stroke-width="1.5"/>
+  <text x="225" y="210" text-anchor="middle" font-size="8" fill="#333">卵形断面</text>
+
+  <!-- 注記 -->
+  <rect x="20" y="230" width="240" height="38" rx="3" fill="#f0f4ff" stroke="#2563eb" stroke-width="0.5"/>
+  <text x="140" y="245" text-anchor="middle" font-size="8" fill="#333">コンクリート管：円形、矩形</text>
+  <text x="140" y="258" text-anchor="middle" font-size="8" fill="#333">鉄筋コンクリート管：円形、馬蹄形、卵形等</text>
+</svg>

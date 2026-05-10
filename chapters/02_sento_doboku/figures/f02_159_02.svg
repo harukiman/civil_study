@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">遮水ゾーンの着岩部の盛立て</text>
+
+  <!-- 岩盤基礎 -->
+  <path d="M20,180 Q60,175 100,180 Q140,185 180,178 Q220,172 260,180" fill="#9ca3af" stroke="#6b7280" stroke-width="1.5"/>
+  <rect x="20" y="180" width="240" height="20" fill="#9ca3af" opacity="0.4"/>
+  <text x="140" y="195" text-anchor="middle" font-size="8" fill="#333">岩盤</text>
+
+  <!-- クレイスラリー -->
+  <path d="M100,180 Q140,185 180,178" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <text x="230" y="175" font-size="7" fill="#dc2626">クレイスラリー</text>
+
+  <!-- 着岩材（コンタクトクレイ） -->
+  <rect x="85" y="148" width="110" height="30" fill="#f59e0b" opacity="0.3" stroke="#f59e0b" stroke-width="1"/>
+  <text x="140" y="160" text-anchor="middle" font-size="7" fill="#333">着岩材（コンタクトクレイ）</text>
+  <text x="140" y="170" text-anchor="middle" font-size="7" fill="#333">Dmax 20mm</text>
+
+  <!-- 中間材（コンタクトコア） -->
+  <rect x="75" y="108" width="130" height="40" fill="#059669" opacity="0.2" stroke="#059669" stroke-width="1"/>
+  <text x="140" y="125" text-anchor="middle" font-size="7" fill="#333">中間材（コンタクトコア）</text>
+  <text x="140" y="135" text-anchor="middle" font-size="7" fill="#333">Dmax 50mm</text>
+
+  <!-- コア材 -->
+  <rect x="65" y="68" width="150" height="40" fill="#6b7280" opacity="0.25" stroke="#6b7280" stroke-width="1"/>
+  <text x="140" y="85" text-anchor="middle" font-size="8" fill="#333">コア材</text>
+  <text x="140" y="95" text-anchor="middle" font-size="7" fill="#333">遮水ゾーン</text>
+
+  <!-- 寸法線（右側） -->
+  <line x1="220" y1="148" x2="230" y2="148" stroke="#dc2626" stroke-width="0.5"/>
+  <line x1="220" y1="178" x2="230" y2="178" stroke="#dc2626" stroke-width="0.5"/>
+  <line x1="225" y1="148" x2="225" y2="178" stroke="#dc2626" stroke-width="1"/>
+  <text x="240" y="158" font-size="7" fill="#dc2626">30cm</text>
+  <text x="240" y="168" font-size="7" fill="#dc2626">以上</text>
+
+  <line x1="210" y1="108" x2="230" y2="108" stroke="#2563eb" stroke-width="0.5"/>
+  <line x1="210" y1="148" x2="230" y2="148" stroke="#2563eb" stroke-width="0.5"/>
+  <line x1="228" y1="108" x2="228" y2="148" stroke="#2563eb" stroke-width="1"/>
+  <text x="243" y="125" font-size="7" fill="#2563eb">30cm</text>
+  <text x="243" y="135" font-size="7" fill="#2563eb">以上</text>
+
+  <!-- 厚さ10cm以上 -->
+  <line x1="50" y1="178" x2="50" y2="148" stroke="#059669" stroke-width="0.5"/>
+  <text x="30" y="165" font-size="7" fill="#059669">10cm</text>
+  <text x="30" y="175" font-size="7" fill="#059669">以上</text>
+
+  <!-- 凡例 -->
+  <text x="140" y="42" text-anchor="middle" font-size="8" fill="#6b7280">盛立て順序：スラリー塗付→凹部処理→着岩材→中間材→コア材</text>
+</svg>

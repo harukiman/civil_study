@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">曲線状況と余掘り量</text>
+
+  <!-- 掘進方向の矢印 -->
+  <line x1="20" y1="35" x2="260" y2="35" stroke="#6b7280" stroke-width="0.8"/>
+  <polygon points="260,35 254,32 254,38" fill="#6b7280"/>
+  <text x="140" y="30" text-anchor="middle" font-size="8" fill="#6b7280">推進方向</text>
+
+  <!-- 曲線部トンネル（上から見た図） -->
+  <!-- 外側壁面（曲線） -->
+  <path d="M40,70 Q140,50 240,90" fill="none" stroke="#333" stroke-width="2"/>
+  <!-- 内側壁面（曲線） -->
+  <path d="M40,100 Q140,80 240,120" fill="none" stroke="#333" stroke-width="2"/>
+
+  <!-- 管の推進位置（直線で表示） -->
+  <line x1="40" y1="85" x2="240" y2="105" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <text x="140" y="100" text-anchor="middle" font-size="8" fill="#2563eb">推進管中心線</text>
+
+  <!-- 余掘り量（曲線の外側） -->
+  <!-- 外側の余掘り部分 -->
+  <path d="M140,55 Q180,48 200,55" fill="#dc2626" fill-opacity="0.2" stroke="#dc2626" stroke-width="1"/>
+  <line x1="170" y1="45" x2="170" y2="55" stroke="#dc2626" stroke-width="0.8"/>
+  <text x="170" y="42" text-anchor="middle" font-size="8" fill="#dc2626" font-weight="bold">余掘り量</text>
+
+  <!-- 計算式 -->
+  <rect x="20" y="140" width="240" height="65" rx="4" fill="#f0f4ff" stroke="#2563eb" stroke-width="0.5"/>
+  <text x="140" y="158" text-anchor="middle" font-size="10" fill="#333" font-weight="bold">余掘り量の計算式</text>
+  <text x="140" y="175" text-anchor="middle" font-size="9" fill="#333">S = D x L/R - D/2 - D/2 = L x D/2R</text>
+  <text x="140" y="192" text-anchor="middle" font-size="8" fill="#6b7280">S：余掘り量、D：外径、L：管長、R：曲線半径</text>
+
+  <!-- 注記 -->
+  <text x="140" y="215" text-anchor="middle" font-size="8" fill="#dc2626">※曲線部では余掘りが必要となる</text>
+</svg>

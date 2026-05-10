@@ -1,0 +1,45 @@
+{
+  "name": "1級土木施工管理技士 学習テキスト",
+  "version": "1.0.0",
+  "build_date": "2026-05-10",
+  "chapters": [
+    {
+      "id": "01_dobokuippan",
+      "title": "土木一般",
+      "pages": 31
+    },
+    {
+      "id": "02_sento_doboku",
+      "title": "専門土木",
+      "pages": 187
+    },
+    {
+      "id": "03_houki",
+      "title": "法規",
+      "pages": 60
+    },
+    {
+      "id": "04_kyoutsuu",
+      "title": "共通工学",
+      "pages": 4
+    }
+  ],
+  "stats": {
+    "total_pages": 282,
+    "total_terms": 3704,
+    "glossary_entries": 2849,
+    "total_quiz_questions": 406,
+    "total_figures": 202,
+    "search_index_entries": 3497
+  },
+  "features": [
+    "offline_ready",
+    "mobile_first",
+    "term_popovers",
+    "svg_figures",
+    "quiz_engine",
+    "search_2gram",
+    "bookmarks",
+    "progress_tracking"
+  ]
+}

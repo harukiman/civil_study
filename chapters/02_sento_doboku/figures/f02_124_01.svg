@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" font-family="sans-serif" font-size="10">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">ベンケルマンビーム</text>
+
+  <!-- Road surface -->
+  <rect x="10" y="100" width="260" height="15" fill="#4b5563"/>
+  <text x="20" y="110" fill="white" font-size="8">舗装面</text>
+
+  <!-- Subgrade -->
+  <rect x="10" y="115" width="260" height="30" fill="#f5f0e6" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="133" text-anchor="middle" fill="#6b7280" font-size="8">路盤・路床</text>
+
+  <!-- Truck wheel (loading) -->
+  <rect x="30" y="80" width="40" height="20" rx="3" fill="#dc2626" stroke="#991b1b" stroke-width="1"/>
+  <circle cx="40" cy="100" r="8" fill="#374151" stroke="#1f2937" stroke-width="1"/>
+  <circle cx="60" cy="100" r="8" fill="#374151" stroke="#1f2937" stroke-width="1"/>
+  <text x="50" y="75" text-anchor="middle" fill="#dc2626" font-size="8">後輪荷重</text>
+
+  <!-- Deflection at loading point -->
+  <path d="M45,100 Q50,108 55,100" fill="none" stroke="#f59e0b" stroke-width="1.5"/>
+  <line x1="50" y1="100" x2="50" y2="112" stroke="#f59e0b" stroke-width="0.8" stroke-dasharray="2,2"/>
+  <text x="50" y="120" text-anchor="middle" fill="#f59e0b" font-size="7">たわみ</text>
+
+  <!-- Benkelman beam -->
+  <line x1="50" y1="95" x2="220" y2="95" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="140" y="90" text-anchor="middle" fill="#2563eb" font-size="9" font-weight="bold">ベンケルマンビーム</text>
+
+  <!-- Pivot point -->
+  <circle cx="130" cy="95" r="3" fill="#2563eb" stroke="white" stroke-width="1"/>
+  <text x="130" y="88" text-anchor="middle" fill="#2563eb" font-size="7">支点</text>
+
+  <!-- Dial gauge -->
+  <rect x="200" y="65" width="25" height="30" rx="3" fill="white" stroke="#059669" stroke-width="1.5"/>
+  <circle cx="212" cy="78" r="8" fill="#f0fdf4" stroke="#059669" stroke-width="1"/>
+  <text x="212" y="81" text-anchor="middle" fill="#059669" font-size="6">ダイアル</text>
+  <text x="212" y="62" text-anchor="middle" fill="#059669" font-size="7">ダイアルゲージ</text>
+
+  <!-- Arm support -->
+  <line x1="220" y1="95" x2="230" y2="75" stroke="#6b7280" stroke-width="1"/>
+  <text x="240" y="78" fill="#6b7280" font-size="7">アーム支点</text>
+
+  <!-- Measurement explanation -->
+  <rect x="10" y="150" width="260" height="25" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="162" text-anchor="middle" fill="#6b7280" font-size="8">後輪荷重によるたわみ量をダイアルゲージで測定</text>
+  <text x="140" y="172" text-anchor="middle" fill="#6b7280" font-size="8">路面のたわみ量から舗装の健全性を評価する</text>
+</svg>

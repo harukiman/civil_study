@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 320" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">接合方法の種類</text>
+
+  <!-- 1. 水面接合 -->
+  <text x="70" y="38" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">水面接合</text>
+  <rect x="20" y="42" width="30" height="30" fill="#fff" stroke="#333" stroke-width="1"/>
+  <rect x="20" y="60" width="30" height="12" fill="#93c5fd" fill-opacity="0.4"/>
+  <line x1="50" y1="60" x2="80" y2="60" stroke="#333" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <rect x="60" y="48" width="22" height="24" fill="#fff" stroke="#333" stroke-width="1"/>
+  <rect x="60" y="60" width="22" height="12" fill="#93c5fd" fill-opacity="0.4"/>
+  <text x="100" y="60" font-size="7" fill="#2563eb">水面を一致</text>
+  <!-- マンホール -->
+  <rect x="48" y="42" width="14" height="30" fill="#ccc" stroke="#333" stroke-width="0.5"/>
+  <text x="55" y="80" text-anchor="middle" font-size="6" fill="#333">マンホール</text>
+
+  <!-- 2. 管頂接合 -->
+  <text x="210" y="38" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">管頂接合</text>
+  <rect x="160" y="42" width="30" height="30" fill="#fff" stroke="#333" stroke-width="1"/>
+  <line x1="160" y1="42" x2="250" y2="42" stroke="#dc2626" stroke-width="1"/>
+  <rect x="200" y="42" width="22" height="24" fill="#fff" stroke="#333" stroke-width="1"/>
+  <text x="255" y="45" font-size="7" fill="#dc2626">管頂を一致</text>
+  <rect x="188" y="42" width="14" height="30" fill="#ccc" stroke="#333" stroke-width="0.5"/>
+
+  <!-- 3. 管底接合 -->
+  <text x="70" y="105" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">管底接合</text>
+  <rect x="20" y="115" width="30" height="30" fill="#fff" stroke="#333" stroke-width="1"/>
+  <line x1="20" y1="145" x2="90" y2="145" stroke="#dc2626" stroke-width="1"/>
+  <rect x="60" y="121" width="22" height="24" fill="#fff" stroke="#333" stroke-width="1"/>
+  <text x="100" y="148" font-size="7" fill="#dc2626">管底を一致</text>
+  <rect x="48" y="115" width="14" height="30" fill="#ccc" stroke="#333" stroke-width="0.5"/>
+
+  <!-- 4. 管中心接合 -->
+  <text x="210" y="105" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">管中心接合</text>
+  <rect x="160" y="110" width="30" height="30" fill="#fff" stroke="#333" stroke-width="1"/>
+  <line x1="160" y1="125" x2="250" y2="125" stroke="#dc2626" stroke-width="1" stroke-dasharray="3,2"/>
+  <rect x="200" y="113" width="22" height="24" fill="#fff" stroke="#333" stroke-width="1"/>
+  <text x="255" y="128" font-size="7" fill="#dc2626">中心を一致</text>
+  <rect x="188" y="110" width="14" height="30" fill="#ccc" stroke="#333" stroke-width="0.5"/>
+
+  <!-- 5. 段差接合 -->
+  <text x="140" y="175" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">段差接合</text>
+  <rect x="80" y="185" width="30" height="25" fill="#fff" stroke="#333" stroke-width="1"/>
+  <rect x="130" y="200" width="22" height="20" fill="#fff" stroke="#333" stroke-width="1"/>
+  <!-- 段差 -->
+  <line x1="110" y1="195" x2="130" y2="200" stroke="#333" stroke-width="1"/>
+  <line x1="110" y1="210" x2="130" y2="220" stroke="#333" stroke-width="1"/>
+  <rect x="108" y="185" width="24" height="35" fill="#ccc" stroke="#333" stroke-width="0.5"/>
+  <!-- 段差寸法 -->
+  <line x1="160" y1="195" x2="160" y2="220" stroke="#dc2626" stroke-width="0.8"/>
+  <text x="168" y="210" font-size="7" fill="#dc2626">段差</text>
+
+  <!-- 注記 -->
+  <rect x="20" y="250" width="240" height="55" rx="3" fill="#f0f4ff" stroke="#2563eb" stroke-width="0.5"/>
+  <text x="140" y="265" text-anchor="middle" font-size="8" fill="#333">水面接合：水理学的に最良</text>
+  <text x="140" y="278" text-anchor="middle" font-size="8" fill="#333">管頂接合：管頂の高さを合わせる方法</text>
+  <text x="140" y="291" text-anchor="middle" font-size="8" fill="#333">管中心接合：中心を合わせる（水面接合と管頂の中間）</text>
+  <text x="140" y="303" text-anchor="middle" font-size="8" fill="#333">段差接合：地表勾配が急な場合に使用</text>
+</svg>

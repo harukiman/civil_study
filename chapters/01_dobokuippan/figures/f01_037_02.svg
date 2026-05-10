@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#333">シュート</text>
+
+  <!-- Support frame -->
+  <line x1="60" y1="50" x2="60" y2="160" stroke="#555" stroke-width="2"/>
+  <line x1="220" y1="80" x2="220" y2="160" stroke="#555" stroke-width="2"/>
+
+  <!-- Chute (sloped channel) -->
+  <polygon points="50,48 70,48 230,85 230,95 70,58 50,58" fill="#999" stroke="#777" stroke-width="1"/>
+
+  <!-- Concrete flow on chute -->
+  <polygon points="55,50 65,50 220,87 220,92 65,55 55,55" fill="#bbb" stroke="#aaa" stroke-width="0.5"/>
+
+  <!-- Concrete dropping at end -->
+  <rect x="215" y="95" width="12" height="30" fill="#bbb" stroke="#aaa" stroke-width="0.5" rx="1" opacity="0.7"/>
+
+  <!-- Formwork at bottom -->
+  <rect x="190" y="125" width="55" height="35" fill="#f5f0e0" stroke="#8B7355" stroke-width="1"/>
+  <text x="217" y="145" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#555">型枠</text>
+
+  <!-- Concrete in form -->
+  <rect x="193" y="140" width="49" height="17" fill="#bbb" stroke="#999" stroke-width="0.5"/>
+
+  <!-- Hopper at top -->
+  <polygon points="35,38 85,38 75,50 45,50" fill="#f59e0b" stroke="#d97706" stroke-width="1"/>
+  <text x="60" y="46" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#fff">ホッパ</text>
+
+  <!-- Labels -->
+  <text x="140" y="60" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#2563eb">縦シュート</text>
+  <line x1="140" y1="62" x2="140" y2="70" stroke="#2563eb" stroke-width="0.5"/>
+
+  <!-- Angle indicator -->
+  <path d="M80,55 Q100,65 95,80" fill="none" stroke="#dc2626" stroke-width="0.5"/>
+  <text x="100" y="75" font-family="sans-serif" font-size="7" fill="#dc2626">傾斜</text>
+
+  <!-- Info box -->
+  <rect x="10" y="168" width="170" height="28" fill="#f0f7ff" stroke="#2563eb" stroke-width="1" rx="3"/>
+  <text x="15" y="180" font-family="sans-serif" font-size="7" fill="#333">・1箇所に集まらないように注意</text>
+  <text x="15" y="192" font-family="sans-serif" font-size="7" fill="#333">・縦シュートの使用が望ましい</text>
+</svg>

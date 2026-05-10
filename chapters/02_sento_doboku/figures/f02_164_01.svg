@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">トンネルの支保工の例</text>
+
+  <!-- トンネル断面（アーチ形） -->
+  <path d="M40,180 L40,100 Q40,40 140,40 Q240,40 240,100 L240,180" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+
+  <!-- 地山 -->
+  <path d="M10,180 L10,80 Q10,10 140,10 Q270,10 270,80 L270,180" fill="none" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3"/>
+  <text x="22" y="30" font-size="8" fill="#6b7280">地山</text>
+
+  <!-- 吹付けコンクリート -->
+  <path d="M45,175 L45,105 Q45,47 140,47 Q235,47 235,105 L235,175" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <text x="255" y="75" font-size="7" fill="#2563eb">吹付け</text>
+  <text x="255" y="85" font-size="7" fill="#2563eb">コンクリート</text>
+
+  <!-- 鋼アーチ支保工 -->
+  <path d="M50,170 L50,110 Q50,55 140,55 Q230,55 230,110 L230,170" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="8,4"/>
+  <text x="20" y="130" font-size="7" fill="#dc2626">鋼アーチ</text>
+  <text x="20" y="140" font-size="7" fill="#dc2626">支保工</text>
+
+  <!-- ロックボルト -->
+  <line x1="140" y1="40" x2="140" y2="18" stroke="#059669" stroke-width="2"/>
+  <circle cx="140" y="18" r="2" fill="#059669"/>
+  <line x1="90" y1="50" x2="75" y2="25" stroke="#059669" stroke-width="2"/>
+  <circle cx="75" cy="25" r="2" fill="#059669"/>
+  <line x1="190" y1="50" x2="205" y2="25" stroke="#059669" stroke-width="2"/>
+  <circle cx="205" cy="25" r="2" fill="#059669"/>
+  <line x1="45" y1="120" x2="18" y2="115" stroke="#059669" stroke-width="2"/>
+  <circle cx="18" cy="115" r="2" fill="#059669"/>
+  <line x1="235" y1="120" x2="262" y2="115" stroke="#059669" stroke-width="2"/>
+  <circle cx="262" cy="115" r="2" fill="#059669"/>
+
+  <!-- ロックボルトラベル -->
+  <text x="255" y="48" font-size="7" fill="#059669">ロックボルト</text>
+
+  <!-- 寸法 -->
+  <line x1="40" y1="185" x2="240" y2="185" stroke="#333" stroke-width="0.5"/>
+  <text x="140" y="193" text-anchor="middle" font-size="8" fill="#333">内空断面</text>
+
+  <!-- A-A断面表示 -->
+  <text x="140" y="110" text-anchor="middle" font-size="9" fill="#6b7280">A-A 断面</text>
+
+  <!-- H鋼ラベル -->
+  <text x="60" y="165" font-size="7" fill="#dc2626">H-125×125</text>
+
+  <!-- 凡例 -->
+  <line x1="20" y1="206" x2="40" y2="206" stroke="#2563eb" stroke-width="3"/>
+  <text x="43" y="209" font-size="7" fill="#333">吹付けコンクリート</text>
+  <line x1="120" y1="206" x2="140" y2="206" stroke="#dc2626" stroke-width="2" stroke-dasharray="4"/>
+  <text x="143" y="209" font-size="7" fill="#333">鋼アーチ支保工</text>
+  <line x1="210" y1="206" x2="225" y2="199" stroke="#059669" stroke-width="2"/>
+  <circle cx="225" cy="199" r="2" fill="#059669"/>
+  <text x="230" y="209" font-size="7" fill="#333">ロックボルト</text>
+</svg>

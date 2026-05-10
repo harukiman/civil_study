@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">ゾーン型フィルダムの断面図</text>
+
+  <!-- ダム全体の外形 -->
+  <polygon points="20,170 260,170 140,45" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+
+  <!-- 遮水ゾーン（コア） -->
+  <polygon points="120,170 160,170 140,60" fill="#6b7280" opacity="0.6" stroke="#333" stroke-width="1"/>
+  <text x="140" y="135" text-anchor="middle" font-size="8" font-weight="bold" fill="#fff">遮水ゾーン</text>
+  <text x="140" y="145" text-anchor="middle" font-size="7" fill="#fff">(コア)</text>
+
+  <!-- 半透水ゾーン（フィルター） -->
+  <polygon points="100,170 120,170 140,60 130,60" fill="#059669" opacity="0.25" stroke="#059669" stroke-width="0.5"/>
+  <polygon points="160,170 180,170 150,60 140,60" fill="#059669" opacity="0.25" stroke="#059669" stroke-width="0.5"/>
+  <text x="95" y="130" text-anchor="end" font-size="7" fill="#059669">フィルター</text>
+  <text x="185" y="130" font-size="7" fill="#059669">フィルター</text>
+
+  <!-- 透水ゾーン（ロック） -->
+  <polygon points="20,170 100,170 130,60 140,45 120,60" fill="#2563eb" opacity="0.15" stroke="#2563eb" stroke-width="0.5"/>
+  <polygon points="180,170 260,170 140,45 150,60" fill="#2563eb" opacity="0.15" stroke="#2563eb" stroke-width="0.5"/>
+  <text x="55" y="145" text-anchor="middle" font-size="8" fill="#2563eb">透水ゾーン</text>
+  <text x="55" y="155" text-anchor="middle" font-size="7" fill="#2563eb">(ロック)</text>
+  <text x="225" y="145" text-anchor="middle" font-size="8" fill="#2563eb">透水ゾーン</text>
+  <text x="225" y="155" text-anchor="middle" font-size="7" fill="#2563eb">(ロック)</text>
+
+  <!-- 水面 -->
+  <line x1="10" y1="75" x2="115" y2="75" stroke="#2563eb" stroke-width="1" stroke-dasharray="4"/>
+  <text x="10" y="72" font-size="7" fill="#2563eb">HWL</text>
+
+  <!-- 基礎地盤 -->
+  <rect x="10" y="170" width="260" height="10" fill="#9ca3af" opacity="0.3"/>
+  <text x="140" y="178" text-anchor="middle" font-size="7" fill="#6b7280">基礎地盤</text>
+
+  <!-- 凡例 -->
+  <rect x="20" y="185" width="15" height="8" fill="#6b7280" opacity="0.6"/>
+  <text x="40" y="192" font-size="7" fill="#333">遮水ゾーン</text>
+  <rect x="100" y="185" width="15" height="8" fill="#059669" opacity="0.25" stroke="#059669" stroke-width="0.5"/>
+  <text x="120" y="192" font-size="7" fill="#333">半透水ゾーン</text>
+  <rect x="190" y="185" width="15" height="8" fill="#2563eb" opacity="0.15" stroke="#2563eb" stroke-width="0.5"/>
+  <text x="210" y="192" font-size="7" fill="#333">透水ゾーン</text>
+</svg>

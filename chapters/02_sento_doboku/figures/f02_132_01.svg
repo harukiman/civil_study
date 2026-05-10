@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" font-family="sans-serif" font-size="10">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">透水性舗装の構造例</text>
+
+  <!-- Layers from top -->
+  <!-- 透水性舗装（ポーラスアスファルト） -->
+  <rect x="40" y="35" width="200" height="25" fill="#4b5563" stroke="#374151" stroke-width="1"/>
+  <circle cx="55" cy="47" r="2" fill="#6b7280"/>
+  <circle cx="70" cy="42" r="2.5" fill="#6b7280"/>
+  <circle cx="85" cy="50" r="2" fill="#6b7280"/>
+  <circle cx="100" cy="44" r="3" fill="#6b7280"/>
+  <circle cx="115" cy="48" r="2" fill="#6b7280"/>
+  <circle cx="130" cy="42" r="2.5" fill="#6b7280"/>
+  <circle cx="145" cy="50" r="2" fill="#6b7280"/>
+  <circle cx="160" cy="44" r="2.5" fill="#6b7280"/>
+  <circle cx="175" cy="48" r="2" fill="#6b7280"/>
+  <circle cx="190" cy="42" r="3" fill="#6b7280"/>
+  <circle cx="205" cy="50" r="2" fill="#6b7280"/>
+  <circle cx="220" cy="44" r="2.5" fill="#6b7280"/>
+  <text x="140" y="51" text-anchor="middle" fill="white" font-size="8" font-weight="bold">透水性表層</text>
+
+  <!-- フィルター層 -->
+  <rect x="40" y="60" width="200" height="15" fill="#e5e7eb" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="71" text-anchor="middle" fill="#374151" font-size="7">フィルター層</text>
+
+  <!-- 透水性路盤 -->
+  <rect x="35" y="75" width="210" height="30" fill="#b8a88a" stroke="#6b7280" stroke-width="1"/>
+  <circle cx="55" cy="90" r="3" fill="#c4b494" opacity="0.6"/>
+  <circle cx="75" cy="85" r="4" fill="#c4b494" opacity="0.6"/>
+  <circle cx="100" cy="92" r="3" fill="#c4b494" opacity="0.6"/>
+  <circle cx="120" cy="87" r="3.5" fill="#c4b494" opacity="0.6"/>
+  <circle cx="145" cy="90" r="3" fill="#c4b494" opacity="0.6"/>
+  <circle cx="165" cy="85" r="4" fill="#c4b494" opacity="0.6"/>
+  <circle cx="190" cy="92" r="3" fill="#c4b494" opacity="0.6"/>
+  <circle cx="210" cy="87" r="3.5" fill="#c4b494" opacity="0.6"/>
+  <circle cx="230" cy="90" r="3" fill="#c4b494" opacity="0.6"/>
+  <text x="140" y="93" text-anchor="middle" fill="#374151" font-size="8">透水性路盤</text>
+
+  <!-- 路床 -->
+  <rect x="30" y="105" width="220" height="30" fill="#f5f0e6" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="123" text-anchor="middle" fill="#6b7280" font-size="9">路床（原地盤）</text>
+
+  <!-- Water flow arrows - vertical through all layers -->
+  <path d="M80,30 L80,40 L80,60 L80,75 L80,105 L80,125" stroke="#2563eb" stroke-width="1.2" fill="none" stroke-dasharray="3,2"/>
+  <polygon points="80,125 76,119 84,119" fill="#2563eb"/>
+  <path d="M140,30 L140,40 L140,60 L140,75 L140,105 L140,125" stroke="#2563eb" stroke-width="1.2" fill="none" stroke-dasharray="3,2"/>
+  <polygon points="140,125 136,119 144,119" fill="#2563eb"/>
+  <path d="M200,30 L200,40 L200,60 L200,75 L200,105 L200,125" stroke="#2563eb" stroke-width="1.2" fill="none" stroke-dasharray="3,2"/>
+  <polygon points="200,125 196,119 204,119" fill="#2563eb"/>
+
+  <!-- Rain label -->
+  <text x="100" y="28" fill="#2563eb" font-size="8">雨水浸透</text>
+
+  <!-- Key difference from 排水性舗装 -->
+  <path d="M245,35 L250,35 L250,105 L245,105" fill="none" stroke="#059669" stroke-width="1"/>
+  <text x="258" y="65" fill="#059669" font-size="7">全層</text>
+  <text x="258" y="75" fill="#059669" font-size="7">透水</text>
+
+  <!-- Collector pipe at bottom -->
+  <rect x="35" y="130" width="10" height="8" rx="3" fill="#2563eb"/>
+  <rect x="235" y="130" width="10" height="8" rx="3" fill="#2563eb"/>
+  <text x="25" y="142" fill="#2563eb" font-size="7">集水管</text>
+
+  <!-- Notes -->
+  <rect x="20" y="150" width="240" height="72" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="163" text-anchor="middle" fill="#374151" font-size="8" font-weight="bold">透水性舗装の特徴</text>
+  <text x="140" y="176" text-anchor="middle" fill="#6b7280" font-size="8">雨水を舗装全体で地中に浸透させる構造</text>
+  <text x="140" y="189" text-anchor="middle" fill="#6b7280" font-size="8">路盤も透水性材料を使用</text>
+  <text x="140" y="202" text-anchor="middle" fill="#dc2626" font-size="7">排水性舗装との違い：路床まで水を浸透させる</text>
+  <text x="140" y="215" text-anchor="middle" fill="#059669" font-size="7">歩道・駐車場等に適用（重交通には不向き）</text>
+</svg>

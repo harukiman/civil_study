@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 310" font-family="sans-serif">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">場所打ち杭4工法の施工イメージ図</text>
+
+  <!-- Ground line -->
+  <line x1="0" y1="55" x2="280" y2="55" stroke="#059669" stroke-width="1.5"/>
+
+  <!-- ===== Row 1 ===== -->
+  <!-- 1. オールケーシング工法 -->
+  <text x="70" y="35" text-anchor="middle" font-size="9" font-weight="bold" fill="#374151">オールケーシング工法</text>
+  <!-- Casing tubes -->
+  <rect x="55" y="55" width="4" height="80" fill="#f59e0b" stroke="#374151" stroke-width="0.8"/>
+  <rect x="81" y="55" width="4" height="80" fill="#f59e0b" stroke="#374151" stroke-width="0.8"/>
+  <!-- Concrete inside -->
+  <rect x="59" y="85" width="22" height="50" fill="#d1d5db" stroke="#6b7280" stroke-width="0.5"/>
+  <!-- Reinforcement -->
+  <line x1="62" y1="60" x2="62" y2="130" stroke="#dc2626" stroke-width="1"/>
+  <line x1="78" y1="60" x2="78" y2="130" stroke="#dc2626" stroke-width="1"/>
+  <!-- Crane -->
+  <line x1="70" y1="40" x2="70" y2="55" stroke="#374151" stroke-width="1.5"/>
+  <text x="70" y="145" text-anchor="middle" font-size="7" fill="#6b7280">鉄筋かご</text>
+  <text x="70" y="153" text-anchor="middle" font-size="7" fill="#f59e0b">ケーシングチューブ</text>
+  <text x="70" y="161" text-anchor="middle" font-size="7" fill="#6b7280">コンクリート打設</text>
+
+  <!-- 2. リバース工法 -->
+  <text x="210" y="35" text-anchor="middle" font-size="9" font-weight="bold" fill="#374151">リバース工法</text>
+  <!-- Borehole -->
+  <rect x="197" y="55" width="26" height="80" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <!-- Water level -->
+  <line x1="197" y1="60" x2="223" y2="60" stroke="#2563eb" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <text x="228" y="63" font-size="7" fill="#2563eb">水位</text>
+  <!-- Drill pipe -->
+  <line x1="210" y1="40" x2="210" y2="130" stroke="#374151" stroke-width="2"/>
+  <!-- Bit -->
+  <polygon points="205,130 215,130 210,138" fill="#374151"/>
+  <!-- Suction arrows -->
+  <line x1="210" y1="100" x2="210" y2="60" stroke="#dc2626" stroke-width="1"/>
+  <polygon points="207,65 213,65 210,60" fill="#dc2626"/>
+  <text x="210" y="153" text-anchor="middle" font-size="7" fill="#6b7280">逆循環で排土</text>
+  <text x="210" y="161" text-anchor="middle" font-size="7" fill="#6b7280">静水圧で孔壁保護</text>
+
+  <!-- ===== Row 2 ===== -->
+  <!-- 3. アースドリル工法 -->
+  <text x="70" y="178" text-anchor="middle" font-size="9" font-weight="bold" fill="#374151">アースドリル工法</text>
+  <!-- Borehole with slurry -->
+  <rect x="55" y="195" width="30" height="75" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+  <text x="90" y="210" font-size="7" fill="#f59e0b">安定液</text>
+  <!-- Drill rod -->
+  <line x1="70" y1="185" x2="70" y2="265" stroke="#374151" stroke-width="2"/>
+  <!-- Bucket -->
+  <rect x="62" y="258" width="16" height="10" fill="#374151" rx="2"/>
+  <text x="70" y="285" text-anchor="middle" font-size="7" fill="#6b7280">ドリリングバケット</text>
+  <text x="70" y="293" text-anchor="middle" font-size="7" fill="#6b7280">安定液で孔壁保護</text>
+
+  <!-- 4. 深礎工法 -->
+  <text x="210" y="178" text-anchor="middle" font-size="9" font-weight="bold" fill="#374151">深礎工法</text>
+  <!-- Shaft with lining -->
+  <rect x="193" y="195" width="4" height="75" fill="#6b7280" stroke="#374151" stroke-width="0.8"/>
+  <rect x="223" y="195" width="4" height="75" fill="#6b7280" stroke="#374151" stroke-width="0.8"/>
+  <!-- Lining plates -->
+  <line x1="197" y1="205" x2="223" y2="205" stroke="#6b7280" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <line x1="197" y1="220" x2="223" y2="220" stroke="#6b7280" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <line x1="197" y1="235" x2="223" y2="235" stroke="#6b7280" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <line x1="197" y1="250" x2="223" y2="250" stroke="#6b7280" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <!-- Worker inside -->
+  <circle cx="210" cy="258" r="4" fill="#f59e0b"/>
+  <line x1="210" y1="262" x2="210" y2="268" stroke="#f59e0b" stroke-width="1"/>
+  <text x="232" y="230" font-size="7" fill="#6b7280">ライナー</text>
+  <text x="232" y="239" font-size="7" fill="#6b7280">プレート</text>
+  <text x="210" y="285" text-anchor="middle" font-size="7" fill="#6b7280">人力掘削</text>
+  <text x="210" y="293" text-anchor="middle" font-size="7" fill="#6b7280">山留め支保工</text>
+</svg>

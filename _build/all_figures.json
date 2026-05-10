@@ -1,0 +1,1416 @@
+[
+  {
+    "chapter": "01_dobokuippan",
+    "page": 26,
+    "id": "f01_026_01",
+    "caption": "土の状態（地山・ほぐした土量・締固めた土量）",
+    "section": "1.1 土工"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 27,
+    "id": "f01_027_01",
+    "caption": "建設機械のイラスト",
+    "section": "1.1 土工"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 29,
+    "id": "f01_029_01",
+    "caption": "各種軟弱地盤対策工法の概要図",
+    "section": "1.1 土工"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 29,
+    "id": "f01_029_02",
+    "caption": "サウンディング試験の種類",
+    "section": "1.1 土工"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 30,
+    "id": "f01_030_01",
+    "caption": "法面保護工の構造例",
+    "section": "1.1 土工"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 31,
+    "id": "f01_031_01",
+    "caption": "モルタル吹付工とブロック張工の断面図",
+    "section": "1.1 土工"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 31,
+    "id": "f01_031_02",
+    "caption": "法面排水工の概要図",
+    "section": "1.1 土工"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 36,
+    "id": "f01_036_01",
+    "caption": "トラックアジテータ",
+    "section": "1.2 コンクリート"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 36,
+    "id": "f01_036_02",
+    "caption": "コンクリートポンプ",
+    "section": "1.2 コンクリート"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 37,
+    "id": "f01_037_01",
+    "caption": "バケット",
+    "section": "1.2 コンクリート"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 37,
+    "id": "f01_037_02",
+    "caption": "シュート",
+    "section": "1.2 コンクリート"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 37,
+    "id": "f01_037_03",
+    "caption": "内部振動機（棒型振動機）",
+    "section": "1.2 コンクリート"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 37,
+    "id": "f01_037_04",
+    "caption": "コンクリートの打込み",
+    "section": "1.2 コンクリート"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 38,
+    "id": "f01_038_01",
+    "caption": "コンクリートの締固め",
+    "section": "1.2 コンクリート"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 38,
+    "id": "f01_038_02",
+    "caption": "打継目の構造",
+    "section": "1.2 コンクリート"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 39,
+    "id": "f01_039_01",
+    "caption": "鉄筋の曲げ加工",
+    "section": "1.2 コンクリート"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 39,
+    "id": "f01_039_02",
+    "caption": "かぶりとスペーサー",
+    "section": "1.2 コンクリート"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 40,
+    "id": "f01_040_01",
+    "caption": "湿潤養生",
+    "section": "1.2 コンクリート"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 40,
+    "id": "f01_040_02",
+    "caption": "膜養生",
+    "section": "1.2 コンクリート"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 41,
+    "id": "f01_041_01",
+    "caption": "スランプ試験",
+    "section": "1.2 コンクリート"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 43,
+    "id": "f01_043_01",
+    "caption": "コンクリート材料",
+    "section": "1.2 コンクリート"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 47,
+    "id": "f01_047_01",
+    "caption": "ひび割れパターン図",
+    "section": "1.2 コンクリート 例題演習"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 49,
+    "id": "f01_049_01",
+    "caption": "各工法の施工イメージ図",
+    "section": "1.3 基礎工"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 50,
+    "id": "f01_050_01",
+    "caption": "場所打ち杭4工法の施工イメージ図",
+    "section": "1.3 基礎工"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 51,
+    "id": "f01_051_01",
+    "caption": "直接基礎の断面図",
+    "section": "1.3 基礎工"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 52,
+    "id": "f01_052_01",
+    "caption": "ニューマチックケーソンの構造断面図",
+    "section": "1.3 基礎工"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 53,
+    "id": "f01_053_01",
+    "caption": "土留工の各形式",
+    "section": "1.3 基礎工"
+  },
+  {
+    "chapter": "01_dobokuippan",
+    "page": 54,
+    "id": "f01_054_01",
+    "caption": "地中連続壁基礎の施工図",
+    "section": "1.3 基礎工"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 59,
+    "id": "f02_059_01",
+    "caption": "応力―ひずみ曲線",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 61,
+    "id": "f02_061_01",
+    "caption": "ベント工法の例（概要図）",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 61,
+    "id": "f02_061_02",
+    "caption": "架設桁工法の例（概要図）",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 62,
+    "id": "f02_062_01",
+    "caption": "送出し工法（手延機による方法）の例（概要図）",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 62,
+    "id": "f02_062_02",
+    "caption": "片持式工法の例（概要図）",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 62,
+    "id": "f02_062_03",
+    "caption": "ケーブルエレクション工法の例（概要図）",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 63,
+    "id": "f02_063_01",
+    "caption": "フローティングクレーン工法の例（概要図）",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 63,
+    "id": "f02_063_02",
+    "caption": "吊金具の例",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 63,
+    "id": "f02_063_03",
+    "caption": "横取り工法の例",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 64,
+    "id": "f02_064_01",
+    "caption": "高力ボルト摩擦接合",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 64,
+    "id": "f02_064_02",
+    "caption": "接合母材の厚さが異なる場合の処理（図①）",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 64,
+    "id": "f02_064_03",
+    "caption": "接合母材の厚さが異なる場合の処理（図②）",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 65,
+    "id": "f02_065_01",
+    "caption": "予備締め後のマーキング／本締め後の適切な状態",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 66,
+    "id": "f02_066_01",
+    "caption": "ボルトの締付け順序",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 67,
+    "id": "f02_067_01",
+    "caption": "完全溶込み開先溶接の例と理論のど厚",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 67,
+    "id": "f02_067_02",
+    "caption": "部分溶込み開先溶接の例と理論のど厚",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 67,
+    "id": "f02_067_03",
+    "caption": "すみ肉溶接の例と理論のど厚",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 68,
+    "id": "f02_068_01",
+    "caption": "アーク周辺の状態",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 69,
+    "id": "f02_069_01",
+    "caption": "開先形状の種類",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 69,
+    "id": "f02_069_02",
+    "caption": "悪いすみ肉溶接の形（s＝サイズ）",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 69,
+    "id": "f02_069_03",
+    "caption": "悪い突合せ溶接の形",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 70,
+    "id": "f02_070_01",
+    "caption": "ビード表面のピット",
+    "section": "2.1 鋼構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 75,
+    "id": "f02_075_01",
+    "caption": "鉄筋構造物の場合の打込み配置図",
+    "section": "2.2 コンクリート構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 76,
+    "id": "f02_076_01",
+    "caption": "プレテンション方式とポストテンション方式の概念図",
+    "section": "2.2 コンクリート構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 83,
+    "id": "f02_083_01",
+    "caption": "マスコンクリートの構造イメージ",
+    "section": "2.2 コンクリート構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 84,
+    "id": "f02_084_01",
+    "caption": "型枠・支保工の構成図",
+    "section": "2.2 コンクリート構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 85,
+    "id": "f02_085_01",
+    "caption": "鉄筋のフックの種類",
+    "section": "2.2 コンクリート構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 90,
+    "id": "f02_090_01",
+    "caption": "河川堤防の種類（輪中堤・越流堤等）",
+    "section": "2.3 河川"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 91,
+    "id": "f02_091_01",
+    "caption": "高規格堤防の概要",
+    "section": "2.3 河川"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 91,
+    "id": "f02_091_02",
+    "caption": "堤防の標準断面と各部名称",
+    "section": "2.3 河川"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 92,
+    "id": "f02_092_01",
+    "caption": "ブルドーザの進行による盛土施工",
+    "section": "2.3 河川"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 93,
+    "id": "f02_093_01",
+    "caption": "護岸の構造（標準断面図）",
+    "section": "2.3 河川"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 94,
+    "id": "f02_094_01",
+    "caption": "リバーカーテン工法の概要図",
+    "section": "2.3 河川"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 94,
+    "id": "f02_094_02",
+    "caption": "ウェルポイント式のケーソン概要",
+    "section": "2.3 河川"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 96,
+    "id": "f02_096_01",
+    "caption": "堤防の断面構造",
+    "section": "2.3 河川"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 96,
+    "id": "f02_096_02",
+    "caption": "護岸の構造図（法覆工・根固工）",
+    "section": "2.3 河川"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 97,
+    "id": "f02_097_01",
+    "caption": "法覆工の吸出し防止構造",
+    "section": "2.3 河川"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 98,
+    "id": "f02_098_01",
+    "caption": "仮締切り工法の構造図",
+    "section": "2.3 河川"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 98,
+    "id": "f02_098_02",
+    "caption": "床止め工の構造図",
+    "section": "2.3 河川"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 99,
+    "id": "f02_099_01",
+    "caption": "柔構造樋門（浮き固化改良体基礎）の例",
+    "section": "2.3 河川"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 104,
+    "id": "f02_104_01",
+    "caption": "砂防施設配置計画の体系図",
+    "section": "2.4 砂防"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 104,
+    "id": "f02_104_02",
+    "caption": "砂防えん堤の構造概要",
+    "section": "2.4 砂防"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 106,
+    "id": "f02_106_01",
+    "caption": "重力式コンクリートえん堤各部の名称（正面図・側面図）",
+    "section": "2.3 砂防（えん堤）"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 106,
+    "id": "f02_106_02",
+    "caption": "垂直壁の構造",
+    "section": "2.3 砂防（えん堤）"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 107,
+    "id": "f02_107_01",
+    "caption": "重力式コンクリートえん堤の施工順序",
+    "section": "2.3 砂防（えん堤の施工）"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 107,
+    "id": "f02_107_02",
+    "caption": "砂防えん堤の基礎部施工図",
+    "section": "2.3 砂防（えん堤の施工）"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 109,
+    "id": "f02_109_01",
+    "caption": "渓流保全工の全体図",
+    "section": "2.3 砂防（床固工）"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 109,
+    "id": "f02_109_02",
+    "caption": "床固工の方向",
+    "section": "2.3 砂防（床固工）"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 110,
+    "id": "f02_110_01",
+    "caption": "砂防の全般的な分類体系図",
+    "section": "2.3 砂防（砂防についての全般・山腹保全工）"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 112,
+    "id": "f02_112_01",
+    "caption": "地すべり防止工の主な工種配置図",
+    "section": "2.3 砂防（地すべり防止工の主な工種）"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 113,
+    "id": "f02_113_01",
+    "caption": "地すべり防止工の分類",
+    "section": "2.3 砂防（地すべり防止工の分類・計画施工）"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 114,
+    "id": "f02_114_01",
+    "caption": "暗渠工の断面構造",
+    "section": "2.3 砂防（地すべり防止工の施工詳細）"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 114,
+    "id": "f02_114_02",
+    "caption": "横ボーリング工の配置図",
+    "section": "2.3 砂防（地すべり防止工の施工詳細）"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 114,
+    "id": "f02_114_03",
+    "caption": "集水井工と横ボーリングの断面図",
+    "section": "2.3 砂防（地すべり防止工の施工詳細）"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 115,
+    "id": "f02_115_01",
+    "caption": "集水井工の断面構造",
+    "section": "2.3 砂防（地すべり防止工の抑止工）"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 115,
+    "id": "f02_115_02",
+    "caption": "排水トンネル工の断面図",
+    "section": "2.3 砂防（地すべり防止工の抑止工）"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 117,
+    "id": "f02_117_01",
+    "caption": "もたれ式コンクリート擁壁の用いられる例",
+    "section": "2.3 砂防（もたれ式コンクリート擁壁）"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 121,
+    "id": "f02_121_01",
+    "caption": "アスファルト舗装の構成例",
+    "section": "2.5 道路・舗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 122,
+    "id": "f02_122_01",
+    "caption": "切土部断面の名称",
+    "section": "2.5 道路・舗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 124,
+    "id": "f02_124_01",
+    "caption": "ベンケルマンビーム",
+    "section": "2.5 道路・舗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 126,
+    "id": "f02_126_01",
+    "caption": "プライムコートの散布例",
+    "section": "2.5 道路・舗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 126,
+    "id": "f02_126_02",
+    "caption": "振動ローラ（ロードローラ）",
+    "section": "2.5 道路・舗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 127,
+    "id": "f02_127_01",
+    "caption": "タックコートの散布例",
+    "section": "2.5 道路・舗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 129,
+    "id": "f02_129_01",
+    "caption": "ロードローラ（マカダムローラ）",
+    "section": "2.5 道路・舗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 129,
+    "id": "f02_129_02",
+    "caption": "タイヤローラ",
+    "section": "2.5 道路・舗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 130,
+    "id": "f02_130_01",
+    "caption": "縦継目の重ね合わせ",
+    "section": "道路・舗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 130,
+    "id": "f02_130_02",
+    "caption": "縦継目の転圧",
+    "section": "道路・舗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 131,
+    "id": "f02_131_01",
+    "caption": "橋面舗装構造の例",
+    "section": "道路・舗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 131,
+    "id": "f02_131_02",
+    "caption": "排水機能を有する舗装構造の例",
+    "section": "道路・舗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 132,
+    "id": "f02_132_01",
+    "caption": "透水性舗装の構造例",
+    "section": "道路・舗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 136,
+    "id": "f02_136_01",
+    "caption": "コンクリート舗装版の構造",
+    "section": "道路・舗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 137,
+    "id": "f02_137_01",
+    "caption": "縦取り型荷下し機械の例",
+    "section": "道路・舗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 139,
+    "id": "f02_139_01",
+    "caption": "横収縮目地",
+    "section": "道路・舗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 139,
+    "id": "f02_139_02",
+    "caption": "横膨張目地",
+    "section": "道路・舗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 139,
+    "id": "f02_139_03",
+    "caption": "ダミー目地とする縦目地",
+    "section": "道路・舗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 139,
+    "id": "f02_139_04",
+    "caption": "突合せ目地とする縦目地",
+    "section": "道路・舗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 147,
+    "id": "f02_147_01",
+    "caption": "ダムの分類（断面図）",
+    "section": "2.6 ダム"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 148,
+    "id": "f02_148_01",
+    "caption": "仮排水トンネル方式と半川締切方式",
+    "section": "2.6 ダム"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 149,
+    "id": "f02_149_01",
+    "caption": "基礎掘削断面図（ベンチカット工法）",
+    "section": "2.6 ダム"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 150,
+    "id": "f02_150_01",
+    "caption": "湧水処理の概念図",
+    "section": "2.6 ダム"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 153,
+    "id": "f02_153_01",
+    "caption": "柱状工法の施工概念図（ブロック方式とレヤー方式）",
+    "section": "2.6 ダム"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 154,
+    "id": "f02_154_01",
+    "caption": "拡張レヤー工法の施工例",
+    "section": "2.6 ダム"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 154,
+    "id": "f02_154_02",
+    "caption": "横継目間のリフト差（横方向・縦方向）",
+    "section": "2.6 ダム"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 156,
+    "id": "f02_156_01",
+    "caption": "RCD工法の施工概念図",
+    "section": "2.6 ダム"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 158,
+    "id": "f02_158_01",
+    "caption": "ゾーン型フィルダムの断面図",
+    "section": "2.6 ダム"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 159,
+    "id": "f02_159_01",
+    "caption": "ストックパイルの造成",
+    "section": "2.6 ダム"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 159,
+    "id": "f02_159_02",
+    "caption": "遮水ゾーンの着岩部の盛立て",
+    "section": "2.6 ダム"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 159,
+    "id": "f02_159_03",
+    "caption": "タンピングローラ",
+    "section": "2.6 ダム"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 164,
+    "id": "f02_164_01",
+    "caption": "トンネルの支保工の例",
+    "section": "2.7 トンネル"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 165,
+    "id": "f02_165_01",
+    "caption": "全断面工法の断面図",
+    "section": "2.7 トンネル"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 166,
+    "id": "f02_166_01",
+    "caption": "ベンチカット工法の断面図",
+    "section": "2.7 トンネル"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 166,
+    "id": "f02_166_02",
+    "caption": "掘削方式の分類図（ツリーダイアグラム）",
+    "section": "2.7 トンネル"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 167,
+    "id": "f02_167_01",
+    "caption": "トンネル断面と支保構造",
+    "section": "2.7 トンネル"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 168,
+    "id": "f02_168_01",
+    "caption": "トンネル覆工の断面図",
+    "section": "2.7 トンネル"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 169,
+    "id": "f02_169_01",
+    "caption": "覆工コンクリートの側壁とアーチの打設範囲",
+    "section": "2.7 トンネル"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 172,
+    "id": "f02_172_01",
+    "caption": "フォアポーリングの施工図",
+    "section": "2.7 トンネル"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 172,
+    "id": "f02_172_02",
+    "caption": "注入式フォアポーリングの施工図",
+    "section": "2.7 トンネル"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 177,
+    "id": "f02_177_01",
+    "caption": "海岸保全施設配置計画の分類図",
+    "section": "2.8 海岸"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 178,
+    "id": "f02_178_01",
+    "caption": "海岸堤防の形式の断面図",
+    "section": "2.8 海岸"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 178,
+    "id": "f02_178_02",
+    "caption": "根固工の構造例",
+    "section": "2.8 海岸"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 180,
+    "id": "f02_180_01",
+    "caption": "緩傾斜堤の構造例",
+    "section": "2.8 海岸"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 181,
+    "id": "f02_181_01",
+    "caption": "消波工と堤防の構造例",
+    "section": "2.8 海岸"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 182,
+    "id": "f02_182_01",
+    "caption": "突堤の断面図",
+    "section": "2.8 海岸"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 183,
+    "id": "f02_183_01",
+    "caption": "離岸堤とトンボロの形成",
+    "section": "2.8 海岸"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 183,
+    "id": "f02_183_02",
+    "caption": "ヘッドランドと人工リーフの配置図",
+    "section": "2.8 海岸"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 187,
+    "id": "f02_187_01",
+    "caption": "直立堤（ケーソン式）の断面図",
+    "section": "2.9 港湾"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 188,
+    "id": "f02_188_01",
+    "caption": "傾斜堤の断面図",
+    "section": "2.9 港湾"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 188,
+    "id": "f02_188_02",
+    "caption": "混成堤の断面図",
+    "section": "2.9 港湾"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 188,
+    "id": "f02_188_03",
+    "caption": "消波ブロック被覆堤の断面図",
+    "section": "2.9 港湾"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 190,
+    "id": "f02_190_01",
+    "caption": "コンクリート単塊式直立堤の構造例",
+    "section": "海岸・港湾"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 191,
+    "id": "f02_191_01",
+    "caption": "吊り下ろし方式によるケーソンの進水",
+    "section": "海岸・港湾"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 191,
+    "id": "f02_191_02",
+    "caption": "ケーソン曳航の様子",
+    "section": "海岸・港湾"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 192,
+    "id": "f02_192_01",
+    "caption": "ケーソン据付けの概念図",
+    "section": "海岸・港湾"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 193,
+    "id": "f02_193_01",
+    "caption": "重力式(ケーソン式)係船岸の構造例",
+    "section": "海岸・港湾"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 193,
+    "id": "f02_193_02",
+    "caption": "矢板式係船岸の構造例",
+    "section": "海岸・港湾"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 194,
+    "id": "f02_194_01",
+    "caption": "横桟橋式係船岸の構造例",
+    "section": "海岸・港湾"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 194,
+    "id": "f02_194_02",
+    "caption": "ポンプ浚渫船の構造",
+    "section": "海岸・港湾"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 195,
+    "id": "f02_195_01",
+    "caption": "グラブ浚渫船の構造",
+    "section": "海岸・港湾"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 195,
+    "id": "f02_195_02",
+    "caption": "プレート式グラブバケット",
+    "section": "海岸・港湾"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 195,
+    "id": "f02_195_03",
+    "caption": "ハーフタイン式グラブバケット",
+    "section": "海岸・港湾"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 196,
+    "id": "f02_196_01",
+    "caption": "ホールタイン式グラブバケット",
+    "section": "海岸・港湾"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 196,
+    "id": "f02_196_02",
+    "caption": "ポリップ式グラブバケット",
+    "section": "海岸・港湾"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 199,
+    "id": "f02_199_01",
+    "caption": "標準的な盛土及び切土の断面図",
+    "section": "鉄道"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 201,
+    "id": "f02_201_01",
+    "caption": "有道床軌道の路盤の断面図",
+    "section": "鉄道"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 202,
+    "id": "f02_202_01",
+    "caption": "有道床軌道の路盤断面図(詳細)",
+    "section": "鉄道"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 203,
+    "id": "f02_203_01",
+    "caption": "新標準での路盤の構造",
+    "section": "鉄道"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 204,
+    "id": "f02_204_01",
+    "caption": "脱線防止レール取付断面図",
+    "section": "鉄道"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 204,
+    "id": "f02_204_02",
+    "caption": "水準変位の概念図",
+    "section": "鉄道"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 204,
+    "id": "f02_204_03",
+    "caption": "平面急曲線部のレール断面",
+    "section": "鉄道"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 205,
+    "id": "f02_205_01",
+    "caption": "営業線近接工事の適用範囲図",
+    "section": "鉄道"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 209,
+    "id": "f02_209_01",
+    "caption": "シールドの外観図",
+    "section": "地下構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 210,
+    "id": "f02_210_01",
+    "caption": "密閉型シールドの例(土圧式)",
+    "section": "地下構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 211,
+    "id": "f02_211_01",
+    "caption": "泥水式シールドの例",
+    "section": "地下構造物"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 213,
+    "id": "f02_213_01",
+    "caption": "土留工の構造例（鋼矢板天板工）",
+    "section": "2.11 土留め支保工"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 214,
+    "id": "f02_214_01",
+    "caption": "土留めの支保工構造例",
+    "section": "2.11 土留め支保工"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 221,
+    "id": "f02_221_01",
+    "caption": "エアレススプレーの施行条件の例（上から見たところ）",
+    "section": "2.12 鋼橋塗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 222,
+    "id": "f02_222_01",
+    "caption": "鋼橋の腐食しやすい位置の例",
+    "section": "2.12 鋼橋塗装"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 225,
+    "id": "f02_225_01",
+    "caption": "管の明示（例）",
+    "section": "2.13 上下水道・推進工法・薬液注入工法等"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 225,
+    "id": "f02_225_02",
+    "caption": "管の基礎と接合部の図",
+    "section": "2.13 上下水道・推進工法・薬液注入工法等"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 226,
+    "id": "f02_226_01",
+    "caption": "管きょの断面図",
+    "section": "2.13 上下水道・推進工法・薬液注入工法等"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 226,
+    "id": "f02_226_02",
+    "caption": "ケーブルからの取付管の断面",
+    "section": "2.13 上下水道・推進工法・薬液注入工法等"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 227,
+    "id": "f02_227_01",
+    "caption": "管きょの断面形状",
+    "section": "2.13 上下水道・推進工法・薬液注入工法等"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 228,
+    "id": "f02_228_01",
+    "caption": "管きょの基礎の種類",
+    "section": "2.13 上下水道・推進工法・薬液注入工法等"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 229,
+    "id": "f02_229_01",
+    "caption": "管渠の合流する場合の中心交角と曲線半径",
+    "section": "2.13 上下水道・推進工法・薬液注入工法等"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 229,
+    "id": "f02_229_02",
+    "caption": "接合方法の種類",
+    "section": "2.13 上下水道・推進工法・薬液注入工法等"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 230,
+    "id": "f02_230_01",
+    "caption": "階段接合",
+    "section": "2.13 上下水道・推進工法・薬液注入工法等"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 232,
+    "id": "f02_232_01",
+    "caption": "曲線状況と余掘り量",
+    "section": "2.13 上下水道・推進工法・薬液注入工法等"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 233,
+    "id": "f02_233_01",
+    "caption": "ボーリング方式一重ケーシング方式概略図",
+    "section": "2.13 上下水道・推進工法・薬液注入工法等"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 233,
+    "id": "f02_233_02",
+    "caption": "二重管ダブルパッカー注入方式",
+    "section": "2.13 上下水道・推進工法・薬液注入工法等"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 235,
+    "id": "f02_235_01",
+    "caption": "注入材の混合方法",
+    "section": "2.13 上下水道・推進工法・薬液注入工法等"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 237,
+    "id": "f02_237_01",
+    "caption": "建込み簡易土留工法の施工図",
+    "section": "2.13 上下水道・推進工法・薬液注入工法等"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 237,
+    "id": "f02_237_02",
+    "caption": "軽量鋼矢板引き抜き",
+    "section": "2.13 上下水道・推進工法・薬液注入工法等"
+  },
+  {
+    "chapter": "02_sento_doboku",
+    "page": 237,
+    "id": "f02_237_03",
+    "caption": "ウェルポイント工法計画図",
+    "section": "2.13 上下水道・推進工法・薬液注入工法等"
+  },
+  {
+    "chapter": "03_houki",
+    "page": 244,
+    "id": "f03_244_01",
+    "caption": "労働条件の決定に関するイラスト",
+    "section": "3.1 労働基準法"
+  },
+  {
+    "chapter": "03_houki",
+    "page": 248,
+    "id": "f03_248_01",
+    "caption": "重量物制限イラスト",
+    "section": "3.1 労働基準法"
+  },
+  {
+    "chapter": "03_houki",
+    "page": 249,
+    "id": "f03_249_01",
+    "caption": "休業補償イラスト",
+    "section": "3.1 労働基準法"
+  },
+  {
+    "chapter": "03_houki",
+    "page": 253,
+    "id": "f03_253_01",
+    "caption": "安全衛生管理組織図（100人以上・単一事業所）",
+    "section": "3.2 労働安全衛生法"
+  },
+  {
+    "chapter": "03_houki",
+    "page": 253,
+    "id": "f03_253_02",
+    "caption": "安全衛生管理組織図（50人以上100人未満）",
+    "section": "3.2 労働安全衛生法"
+  },
+  {
+    "chapter": "03_houki",
+    "page": 254,
+    "id": "f03_254_01",
+    "caption": "下請混在現場の安全衛生管理組織図",
+    "section": "3.2 労働安全衛生法"
+  },
+  {
+    "chapter": "03_houki",
+    "page": 260,
+    "id": "f03_260_01",
+    "caption": "高さ31m超の建築物のイラスト（東京スカイツリー参考）",
+    "section": "3.2 労働安全衛生法"
+  },
+  {
+    "chapter": "03_houki",
+    "page": 263,
+    "id": "f03_263_01",
+    "caption": "特定建設業と一般建設業のイラスト",
+    "section": "3.3 建設業法"
+  },
+  {
+    "chapter": "03_houki",
+    "page": 264,
+    "id": "f03_264_01",
+    "caption": "建設工事の不要許可のイラスト",
+    "section": "3.3 建設業法"
+  },
+  {
+    "chapter": "03_houki",
+    "page": 271,
+    "id": "f03_271_01",
+    "caption": "道路占用工事のイラスト",
+    "section": "3.4 道路関係法"
+  },
+  {
+    "chapter": "03_houki",
+    "page": 278,
+    "id": "f03_278_01",
+    "caption": "河川保全区域の断面図",
+    "section": "3.5 河川法"
+  },
+  {
+    "chapter": "03_houki",
+    "page": 280,
+    "id": "f03_280_01",
+    "caption": "建築物のイラスト",
+    "section": "3.6 建築基準法"
+  },
+  {
+    "chapter": "03_houki",
+    "page": 285,
+    "id": "f03_285_01",
+    "caption": "火薬類のイラスト",
+    "section": "3.7 火薬類取締法"
+  },
+  {
+    "chapter": "03_houki",
+    "page": 288,
+    "id": "f03_288_01",
+    "caption": "火薬類の混包禁止イラスト",
+    "section": "3.7 火薬類取締法"
+  },
+  {
+    "chapter": "03_houki",
+    "page": 291,
+    "id": "f03_291_01",
+    "caption": "圧縮機械のイラスト",
+    "section": "3.8 騒音規制法"
+  },
+  {
+    "chapter": "03_houki",
+    "page": 294,
+    "id": "f03_294_01",
+    "caption": "振動を発生する機械のイラスト",
+    "section": "3.9 振動規制法"
+  },
+  {
+    "chapter": "03_houki",
+    "page": 298,
+    "id": "f03_298_01",
+    "caption": "港則法に関するイラスト",
+    "section": "3.10 港則法・海洋汚染防止法・海上衝突予防法"
+  },
+  {
+    "chapter": "03_houki",
+    "page": 299,
+    "id": "f03_299_01",
+    "caption": "航路における航法の図",
+    "section": "3.10 港則法・海洋汚染防止法・海上衝突予防法"
+  },
+  {
+    "chapter": "04_kyoutsuu",
+    "page": 304,
+    "id": "f04_304_01",
+    "caption": "レベル",
+    "section": "4.1 測量"
+  },
+  {
+    "chapter": "04_kyoutsuu",
+    "page": 305,
+    "id": "f04_305_01",
+    "caption": "水準測量",
+    "section": "4.1 測量"
+  },
+  {
+    "chapter": "04_kyoutsuu",
+    "page": 306,
+    "id": "f04_306_01",
+    "caption": "衛星測位システム",
+    "section": "4.1 測量"
+  }
+]

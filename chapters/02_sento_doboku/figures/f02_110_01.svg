@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 340" font-family="sans-serif">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="#2563eb">砂防の全般的な分類体系図</text>
+
+  <!-- Root node -->
+  <rect x="95" y="25" width="90" height="22" fill="#2563eb" rx="4"/>
+  <text x="140" y="40" text-anchor="middle" font-size="10" font-weight="bold" fill="white">砂防施設</text>
+
+  <!-- Level 1 branches -->
+  <line x1="140" y1="47" x2="140" y2="55" stroke="#6b7280" stroke-width="1"/>
+  <line x1="50" y1="55" x2="230" y2="55" stroke="#6b7280" stroke-width="1"/>
+
+  <!-- Branch 1: 山腹工 -->
+  <line x1="50" y1="55" x2="50" y2="65" stroke="#6b7280" stroke-width="1"/>
+  <rect x="15" y="65" width="70" height="20" fill="#dbeafe" stroke="#2563eb" stroke-width="1" rx="3"/>
+  <text x="50" y="79" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">山腹工</text>
+
+  <!-- Sub-branches for 山腹工 -->
+  <line x1="50" y1="85" x2="50" y2="95" stroke="#6b7280" stroke-width="0.5"/>
+  <line x1="30" y1="95" x2="70" y2="95" stroke="#6b7280" stroke-width="0.5"/>
+  <rect x="10" y="98" width="40" height="16" fill="#ecfdf5" stroke="#059669" stroke-width="0.5" rx="2"/>
+  <text x="30" y="109" text-anchor="middle" font-size="7" fill="#059669">山腹緑化工</text>
+  <rect x="55" y="98" width="40" height="16" fill="#ecfdf5" stroke="#059669" stroke-width="0.5" rx="2"/>
+  <text x="75" y="109" text-anchor="middle" font-size="7" fill="#059669">山腹基礎工</text>
+
+  <!-- Sub-sub for 山腹緑化工 -->
+  <line x1="30" y1="114" x2="30" y2="122" stroke="#6b7280" stroke-width="0.3"/>
+  <text x="30" y="130" text-anchor="middle" font-size="6" fill="#6b7280">植栽工</text>
+  <text x="30" y="138" text-anchor="middle" font-size="6" fill="#6b7280">筋工</text>
+  <text x="30" y="146" text-anchor="middle" font-size="6" fill="#6b7280">伏工</text>
+
+  <!-- Sub-sub for 山腹基礎工 -->
+  <line x1="75" y1="114" x2="75" y2="122" stroke="#6b7280" stroke-width="0.3"/>
+  <text x="75" y="130" text-anchor="middle" font-size="6" fill="#6b7280">土留工</text>
+  <text x="75" y="138" text-anchor="middle" font-size="6" fill="#6b7280">水路工</text>
+  <text x="75" y="146" text-anchor="middle" font-size="6" fill="#6b7280">暗渠工</text>
+
+  <!-- Branch 2: 渓流保全工 -->
+  <line x1="140" y1="55" x2="140" y2="65" stroke="#6b7280" stroke-width="1"/>
+  <rect x="100" y="65" width="80" height="20" fill="#dbeafe" stroke="#2563eb" stroke-width="1" rx="3"/>
+  <text x="140" y="79" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">渓流保全工</text>
+
+  <!-- Sub-branches -->
+  <line x1="140" y1="85" x2="140" y2="95" stroke="#6b7280" stroke-width="0.5"/>
+  <line x1="110" y1="95" x2="170" y2="95" stroke="#6b7280" stroke-width="0.5"/>
+
+  <rect x="100" y="98" width="35" height="16" fill="#ecfdf5" stroke="#059669" stroke-width="0.5" rx="2"/>
+  <text x="117" y="109" text-anchor="middle" font-size="7" fill="#059669">床固工</text>
+
+  <rect x="140" y="98" width="35" height="16" fill="#ecfdf5" stroke="#059669" stroke-width="0.5" rx="2"/>
+  <text x="157" y="109" text-anchor="middle" font-size="7" fill="#059669">護岸工</text>
+
+  <line x1="117" y1="114" x2="117" y2="122" stroke="#6b7280" stroke-width="0.3"/>
+  <text x="117" y="130" text-anchor="middle" font-size="6" fill="#6b7280">帯工</text>
+  <text x="117" y="138" text-anchor="middle" font-size="6" fill="#6b7280">水制工</text>
+
+  <line x1="157" y1="114" x2="157" y2="122" stroke="#6b7280" stroke-width="0.3"/>
+  <text x="157" y="130" text-anchor="middle" font-size="6" fill="#6b7280">根固工</text>
+  <text x="157" y="138" text-anchor="middle" font-size="6" fill="#6b7280">床止工</text>
+
+  <!-- Branch 3: 砂防えん堤 -->
+  <line x1="230" y1="55" x2="230" y2="65" stroke="#6b7280" stroke-width="1"/>
+  <rect x="190" y="65" width="80" height="20" fill="#dbeafe" stroke="#2563eb" stroke-width="1" rx="3"/>
+  <text x="230" y="79" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">砂防えん堤</text>
+
+  <!-- Sub-branches -->
+  <line x1="230" y1="85" x2="230" y2="95" stroke="#6b7280" stroke-width="0.5"/>
+  <line x1="200" y1="95" x2="260" y2="95" stroke="#6b7280" stroke-width="0.5"/>
+
+  <rect x="190" y="98" width="35" height="16" fill="#ecfdf5" stroke="#059669" stroke-width="0.5" rx="2"/>
+  <text x="207" y="109" text-anchor="middle" font-size="7" fill="#059669">本えん堤</text>
+
+  <rect x="230" y="98" width="35" height="16" fill="#ecfdf5" stroke="#059669" stroke-width="0.5" rx="2"/>
+  <text x="247" y="109" text-anchor="middle" font-size="7" fill="#059669">副えん堤</text>
+
+  <line x1="207" y1="114" x2="207" y2="122" stroke="#6b7280" stroke-width="0.3"/>
+  <text x="207" y="130" text-anchor="middle" font-size="6" fill="#6b7280">重力式</text>
+  <text x="207" y="138" text-anchor="middle" font-size="6" fill="#6b7280">コンクリート</text>
+
+  <line x1="247" y1="114" x2="247" y2="122" stroke="#6b7280" stroke-width="0.3"/>
+  <text x="247" y="130" text-anchor="middle" font-size="6" fill="#6b7280">前庭保護工</text>
+  <text x="247" y="138" text-anchor="middle" font-size="6" fill="#6b7280">側壁護岸</text>
+
+  <!-- ===== Lower section: 山腹砂防工 detail ===== -->
+  <line x1="10" y1="155" x2="270" y2="155" stroke="#6b7280" stroke-width="0.5" stroke-dasharray="3,3"/>
+
+  <text x="140" y="170" text-anchor="middle" font-size="10" font-weight="bold" fill="#2563eb">山腹砂防工の分類</text>
+
+  <!-- 山腹工 detail tree -->
+  <rect x="95" y="178" width="90" height="20" fill="#2563eb" rx="3"/>
+  <text x="140" y="192" text-anchor="middle" font-size="9" font-weight="bold" fill="white">山腹砂防工</text>
+
+  <line x1="140" y1="198" x2="140" y2="208" stroke="#6b7280" stroke-width="1"/>
+  <line x1="70" y1="208" x2="210" y2="208" stroke="#6b7280" stroke-width="1"/>
+
+  <!-- 復旧治山 -->
+  <line x1="70" y1="208" x2="70" y2="215" stroke="#6b7280" stroke-width="0.5"/>
+  <rect x="35" y="215" width="70" height="18" fill="#fef3c7" stroke="#f59e0b" stroke-width="0.5" rx="2"/>
+  <text x="70" y="228" text-anchor="middle" font-size="8" fill="#92400e">復旧治山</text>
+
+  <!-- 予防治山 -->
+  <line x1="140" y1="208" x2="140" y2="215" stroke="#6b7280" stroke-width="0.5"/>
+  <rect x="105" y="215" width="70" height="18" fill="#fef3c7" stroke="#f59e0b" stroke-width="0.5" rx="2"/>
+  <text x="140" y="228" text-anchor="middle" font-size="8" fill="#92400e">予防治山</text>
+
+  <!-- 地すべり防止 -->
+  <line x1="210" y1="208" x2="210" y2="215" stroke="#6b7280" stroke-width="0.5"/>
+  <rect x="175" y="215" width="70" height="18" fill="#fef3c7" stroke="#f59e0b" stroke-width="0.5" rx="2"/>
+  <text x="210" y="228" text-anchor="middle" font-size="8" fill="#92400e">地すべり防止</text>
+
+  <!-- Sub items -->
+  <text x="70" y="245" text-anchor="middle" font-size="7" fill="#6b7280">崩壊地の復旧</text>
+  <text x="70" y="255" text-anchor="middle" font-size="7" fill="#6b7280">荒廃渓流の復旧</text>
+  <text x="140" y="245" text-anchor="middle" font-size="7" fill="#6b7280">山腹の崩壊予防</text>
+  <text x="140" y="255" text-anchor="middle" font-size="7" fill="#6b7280">渓流の荒廃予防</text>
+  <text x="210" y="245" text-anchor="middle" font-size="7" fill="#6b7280">抑制工</text>
+  <text x="210" y="255" text-anchor="middle" font-size="7" fill="#6b7280">抑止工</text>
+
+  <!-- Bottom note -->
+  <rect x="15" y="270" width="250" height="65" fill="#f0f9ff" stroke="#2563eb" stroke-width="1" rx="3"/>
+  <text x="140" y="284" text-anchor="middle" font-size="8" font-weight="bold" fill="#1e40af">砂防施設の主な分類</text>
+  <text x="25" y="298" font-size="7" fill="#374151">山腹工: 山腹の崩壊・侵食を防止する施設</text>
+  <text x="25" y="310" font-size="7" fill="#374151">渓流保全工: 渓流の侵食・堆積を制御する施設</text>
+  <text x="25" y="322" font-size="7" fill="#374151">砂防えん堤: 土砂の流出を抑制する施設</text>
+  <text x="25" y="334" font-size="7" fill="#374151">地すべり防止工: 地すべりの発生・拡大を防止</text>
+</svg>

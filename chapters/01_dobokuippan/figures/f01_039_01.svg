@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#333">鉄筋の曲げ加工</text>
+
+  <!-- Correct bending (丸み) -->
+  <g transform="translate(10,30)">
+    <rect x="0" y="0" width="120" height="80" fill="#f0fff4" stroke="#059669" stroke-width="1" rx="3"/>
+    <text x="60" y="15" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="bold" fill="#059669">正しい曲げ加工</text>
+
+    <!-- Rebar with proper curve -->
+    <path d="M15,65 L15,40 Q15,25 30,25 L100,25" fill="none" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Curve radius indicator -->
+    <path d="M15,40 Q15,25 30,25" fill="none" stroke="#dc2626" stroke-width="0.5" stroke-dasharray="2,2"/>
+    <text x="28" y="38" font-family="sans-serif" font-size="7" fill="#dc2626">r</text>
+
+    <!-- Check mark -->
+    <circle cx="100" cy="60" r="10" fill="#059669"/>
+    <text x="100" y="64" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">&#10003;</text>
+    <text x="60" y="75" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#059669">曲げ半径を確保</text>
+  </g>
+
+  <!-- Wrong bending (sharp) -->
+  <g transform="translate(150,30)">
+    <rect x="0" y="0" width="120" height="80" fill="#fff0f0" stroke="#dc2626" stroke-width="1" rx="3"/>
+    <text x="60" y="15" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="bold" fill="#dc2626">不適切な曲げ加工</text>
+
+    <!-- Rebar with sharp bend -->
+    <path d="M15,65 L15,25 L100,25" fill="none" stroke="#555" stroke-width="3" stroke-linecap="round" stroke-linejoin="miter"/>
+
+    <!-- X mark -->
+    <circle cx="100" cy="60" r="10" fill="#dc2626"/>
+    <text x="100" y="65" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fff">&#10007;</text>
+    <text x="60" y="75" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#dc2626">急角度は不可</text>
+  </g>
+
+  <!-- Bending specifications -->
+  <rect x="10" y="120" width="260" height="70" fill="#f8f8f8" stroke="#ddd" stroke-width="1" rx="3"/>
+  <text x="140" y="138" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#333">鉄筋の曲げ加工の規定</text>
+
+  <text x="20" y="155" font-family="sans-serif" font-size="8" fill="#333">・常温で加工する（冷間加工）</text>
+  <text x="20" y="168" font-family="sans-serif" font-size="8" fill="#333">・曲げ加工は鉄筋径の10倍以上の内半径で行う</text>
+  <text x="20" y="181" font-family="sans-serif" font-size="8" fill="#333">・直径0.8m以上の焼なまし鉄筋は現場で加工可</text>
+</svg>

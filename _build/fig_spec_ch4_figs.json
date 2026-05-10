@@ -1,0 +1,20 @@
+[
+  {
+    "id": "f04_304_01",
+    "caption": "レベル",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6482.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/04_kyoutsuu/figures/f04_304_01.svg"
+  },
+  {
+    "id": "f04_305_01",
+    "caption": "水準測量",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6483.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/04_kyoutsuu/figures/f04_305_01.svg"
+  },
+  {
+    "id": "f04_306_01",
+    "caption": "衛星測位システム",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6484.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/04_kyoutsuu/figures/f04_306_01.svg"
+  }
+]

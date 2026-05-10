@@ -1,0 +1,152 @@
+[
+  {
+    "id": "f02_113_01",
+    "caption": "地すべり防止工の分類",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6292.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_113_01.svg"
+  },
+  {
+    "id": "f02_114_01",
+    "caption": "暗渠工の断面構造",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6293.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_114_01.svg"
+  },
+  {
+    "id": "f02_114_02",
+    "caption": "横ボーリング工の配置図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6293.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_114_02.svg"
+  },
+  {
+    "id": "f02_114_03",
+    "caption": "集水井工と横ボーリングの断面図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6293.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_114_03.svg"
+  },
+  {
+    "id": "f02_115_01",
+    "caption": "集水井工の断面構造",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6294.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_115_01.svg"
+  },
+  {
+    "id": "f02_115_02",
+    "caption": "排水トンネル工の断面図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6294.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_115_02.svg"
+  },
+  {
+    "id": "f02_117_01",
+    "caption": "もたれ式コンクリート擁壁の用いられる例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6296.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_117_01.svg"
+  },
+  {
+    "id": "f02_121_01",
+    "caption": "アスファルト舗装の構成例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6300.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_121_01.svg"
+  },
+  {
+    "id": "f02_122_01",
+    "caption": "切土部断面の名称",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6301.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_122_01.svg"
+  },
+  {
+    "id": "f02_124_01",
+    "caption": "ベンケルマンビーム",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6303.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_124_01.svg"
+  },
+  {
+    "id": "f02_126_01",
+    "caption": "プライムコートの散布例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6305.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_126_01.svg"
+  },
+  {
+    "id": "f02_126_02",
+    "caption": "振動ローラ（ロードローラ）",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6305.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_126_02.svg"
+  },
+  {
+    "id": "f02_127_01",
+    "caption": "タックコートの散布例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6306.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_127_01.svg"
+  },
+  {
+    "id": "f02_129_01",
+    "caption": "ロードローラ（マカダムローラ）",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6308.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_129_01.svg"
+  },
+  {
+    "id": "f02_129_02",
+    "caption": "タイヤローラ",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6308.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_129_02.svg"
+  },
+  {
+    "id": "f02_130_01",
+    "caption": "縦継目の重ね合わせ",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6309.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_130_01.svg"
+  },
+  {
+    "id": "f02_130_02",
+    "caption": "縦継目の転圧",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6309.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_130_02.svg"
+  },
+  {
+    "id": "f02_131_01",
+    "caption": "橋面舗装構造の例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6310.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_131_01.svg"
+  },
+  {
+    "id": "f02_131_02",
+    "caption": "排水機能を有する舗装構造の例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6310.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_131_02.svg"
+  },
+  {
+    "id": "f02_132_01",
+    "caption": "透水性舗装の構造例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6311.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_132_01.svg"
+  },
+  {
+    "id": "f02_136_01",
+    "caption": "コンクリート舗装版の構造",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6316.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_136_01.svg"
+  },
+  {
+    "id": "f02_137_01",
+    "caption": "縦取り型荷下し機械の例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6317.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_137_01.svg"
+  },
+  {
+    "id": "f02_139_01",
+    "caption": "横収縮目地",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6319.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_139_01.svg"
+  },
+  {
+    "id": "f02_139_02",
+    "caption": "横膨張目地",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6319.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_139_02.svg"
+  },
+  {
+    "id": "f02_139_03",
+    "caption": "ダミー目地とする縦目地",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6319.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_139_03.svg"
+  }
+]

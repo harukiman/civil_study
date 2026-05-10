@@ -1,0 +1,50 @@
+{
+  "01_dobokuippan": {
+    "page_range": [
+      26,
+      56
+    ],
+    "total_pages": 31,
+    "photos_count": 31,
+    "missing_pages": [],
+    "missing_count": 0
+  },
+  "02_sento_doboku": {
+    "page_range": [
+      57,
+      243
+    ],
+    "total_pages": 187,
+    "photos_count": 185,
+    "missing_pages": [],
+    "missing_count": 0
+  },
+  "03_houki": {
+    "page_range": [
+      244,
+      303
+    ],
+    "total_pages": 60,
+    "photos_count": 59,
+    "missing_pages": [],
+    "missing_count": 0
+  },
+  "04_kyoutsuu": {
+    "page_range": [
+      304,
+      307
+    ],
+    "total_pages": 4,
+    "photos_count": 4,
+    "missing_pages": [],
+    "missing_count": 0
+  },
+  "05_seko_kanri": {
+    "page_range": null,
+    "total_pages": 0,
+    "photos_count": 0,
+    "missing_pages": [],
+    "missing_count": 0,
+    "note": "施工管理法 - 撮影漏れにより写真なし(プロンプトに記載の通り)"
+  }
+}

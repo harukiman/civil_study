@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
+  <rect width="280" height="200" fill="white"/>
+
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#333">予備締め後のマーキング／本締め後の適切な状態</text>
+
+  <!-- Left: 予備締め後のマーキング -->
+  <text x="75" y="38" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#2563eb" font-weight="bold">予備締め後のマーキング</text>
+
+  <!-- Bolt/nut assembly - before -->
+  <ellipse cx="75" cy="90" rx="35" ry="35" fill="#6b7280" fill-opacity="0.15" stroke="#333" stroke-width="1.5"/>
+  <!-- Hexagonal nut shape -->
+  <polygon points="75,60 95,68 95,88 75,95 55,88 55,68" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1.5"/>
+
+  <!-- Marking lines (straight) - aligned at same position -->
+  <line x1="75" y1="55" x2="75" y2="45" stroke="#dc2626" stroke-width="2.5"/>
+  <line x1="75" y1="55" x2="75" y2="100" stroke="#dc2626" stroke-width="0" />
+  <!-- Marking on washer and nut aligned -->
+  <line x1="75" y1="97" x2="75" y2="128" stroke="#dc2626" stroke-width="2.5"/>
+
+  <!-- Marking labels -->
+  <text x="90" y="48" font-family="sans-serif" font-size="9" fill="#dc2626">マーキング線</text>
+  <text x="75" y="140" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">ナット・座金・ボルト</text>
+  <text x="75" y="152" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">が一直線に揃う</text>
+
+  <!-- Right: 本締め後の適切な状態 -->
+  <text x="205" y="38" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#059669" font-weight="bold">本締め後の適切な状態</text>
+
+  <!-- Bolt/nut assembly - after -->
+  <ellipse cx="205" cy="90" rx="35" ry="35" fill="#6b7280" fill-opacity="0.15" stroke="#333" stroke-width="1.5"/>
+  <!-- Hexagonal nut shape - rotated -->
+  <polygon points="205,60 225,68 225,88 205,95 185,88 185,68" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1.5" transform="rotate(30,205,78)"/>
+
+  <!-- Marking lines (offset - nut has rotated) -->
+  <!-- Original line on washer/base (stays) -->
+  <line x1="205" y1="55" x2="205" y2="45" stroke="#dc2626" stroke-width="2.5"/>
+  <!-- Rotated nut marking -->
+  <line x1="205" y1="97" x2="205" y2="128" stroke="#dc2626" stroke-width="2.5"/>
+
+  <!-- Nut rotation mark (shifted) -->
+  <line x1="218" y1="58" x2="222" y2="48" stroke="#059669" stroke-width="2.5"/>
+
+  <!-- Rotation arrow -->
+  <path d="M205,50 A15,15 0 0,1 220,53" stroke="#059669" stroke-width="1.5" fill="none"/>
+  <polygon points="220,50 224,55 218,55" fill="#059669"/>
+
+  <!-- Labels -->
+  <text x="205" y="140" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">ナットが回転し</text>
+  <text x="205" y="152" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">マーキングがずれる</text>
+
+  <!-- Divider -->
+  <line x1="140" y1="35" x2="140" y2="165" stroke="#6b7280" stroke-width="0.5" stroke-dasharray="4,3"/>
+
+  <!-- Note -->
+  <text x="140" y="185" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#6b7280">ナット回転法：マーキングのずれで締付けを確認</text>
+</svg>

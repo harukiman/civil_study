@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" font-family="sans-serif">
+  <text x="140" y="14" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">有道床軌道の路盤の断面図</text>
+  <!-- Ground/subgrade -->
+  <rect x="20" y="160" width="240" height="30" fill="#e8dcc8" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="180" text-anchor="middle" font-size="9" fill="#6b7280">路床</text>
+  <!-- Subballast (lower ballast layer) -->
+  <polygon points="40,160 50,140 230,140 240,160" fill="#d4c4a0" stroke="#6b7280" stroke-width="0.8"/>
+  <text x="140" y="155" text-anchor="middle" font-size="8" fill="#333">路盤</text>
+  <!-- Ballast layer -->
+  <polygon points="55,140 65,115 215,115 225,140" fill="#b0b0b0" stroke="#6b7280" stroke-width="1"/>
+  <!-- Ballast texture (dots) -->
+  <circle cx="100" cy="128" r="2" fill="#9ca3af"/>
+  <circle cx="120" cy="125" r="2" fill="#9ca3af"/>
+  <circle cx="140" cy="130" r="2" fill="#9ca3af"/>
+  <circle cx="160" cy="126" r="2" fill="#9ca3af"/>
+  <circle cx="180" cy="129" r="2" fill="#9ca3af"/>
+  <text x="140" y="135" text-anchor="middle" font-size="9" fill="#333">道床（バラスト）</text>
+  <!-- Sleepers (ties) -->
+  <rect x="85" y="108" width="30" height="7" fill="#8B4513" stroke="#333" stroke-width="0.8"/>
+  <rect x="165" y="108" width="30" height="7" fill="#8B4513" stroke="#333" stroke-width="0.8"/>
+  <text x="100" y="105" text-anchor="middle" font-size="7" fill="#333">まくらぎ</text>
+  <!-- Rails -->
+  <rect x="93" y="100" width="5" height="8" fill="#333"/>
+  <rect x="182" y="100" width="5" height="8" fill="#333"/>
+  <line x1="90" y1="100" x2="100" y2="100" stroke="#333" stroke-width="2"/>
+  <line x1="179" y1="100" x2="189" y2="100" stroke="#333" stroke-width="2"/>
+  <text x="60" y="100" font-size="8" fill="#333">レール</text>
+  <!-- Dimension lines -->
+  <line x1="55" y1="105" x2="55" y2="140" stroke="#dc2626" stroke-width="0.5"/>
+  <text x="45" y="125" font-size="7" fill="#dc2626" transform="rotate(-90,45,125)">道床厚</text>
+  <!-- Rail gauge -->
+  <line x1="95" y1="93" x2="184" y2="93" stroke="#dc2626" stroke-width="0.5"/>
+  <line x1="95" y1="90" x2="95" y2="96" stroke="#dc2626" stroke-width="0.5"/>
+  <line x1="184" y1="90" x2="184" y2="96" stroke="#dc2626" stroke-width="0.5"/>
+  <text x="140" y="90" text-anchor="middle" font-size="8" fill="#dc2626">軌間</text>
+  <!-- Shoulder labels -->
+  <text x="65" y="120" font-size="7" fill="#6b7280">道床肩</text>
+  <text x="210" y="120" font-size="7" fill="#6b7280">道床肩</text>
+</svg>

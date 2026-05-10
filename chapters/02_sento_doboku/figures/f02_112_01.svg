@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 290" font-family="sans-serif">
+  <!-- Title -->
+  <text x="140" y="14" text-anchor="middle" font-size="11" font-weight="bold" fill="#2563eb">地すべり防止工の主な工種配置図</text>
+
+  <!-- Mountain slope -->
+  <polygon points="20,220 50,60 140,40 230,80 260,220" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+
+  <!-- Slip surface (すべり面) -->
+  <path d="M50,180 Q100,200 140,195 Q180,190 230,175" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="145" y="210" text-anchor="middle" font-size="8" font-weight="bold" fill="#dc2626">すべり面</text>
+
+  <!-- Ground water level -->
+  <path d="M60,140 Q110,130 160,135 Q210,140 240,145" fill="none" stroke="#2563eb" stroke-width="1" stroke-dasharray="4,2"/>
+  <text x="248" y="143" font-size="7" fill="#2563eb">地下水位</text>
+
+  <!-- ===== 抑制工 (上部) ===== -->
+  <!-- 地表水排除工 -->
+  <line x1="70" y1="75" x2="100" y2="90" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="30" y="65" width="42" height="14" fill="#dbeafe" stroke="#2563eb" stroke-width="0.5" rx="2"/>
+  <text x="51" y="75" text-anchor="middle" font-size="7" fill="#2563eb">地表水排除工</text>
+  <text x="51" y="58" text-anchor="middle" font-size="6" fill="#6b7280">水路・暗渠</text>
+
+  <!-- 浅層地下水排除工 -->
+  <line x1="90" y1="120" x2="110" y2="110" stroke="#2563eb" stroke-width="1"/>
+  <circle cx="90" cy="125" r="3" fill="#2563eb"/>
+  <text x="115" y="108" font-size="7" fill="#2563eb">浅層排除工</text>
+  <text x="115" y="116" font-size="6" fill="#6b7280">(横ボーリング)</text>
+
+  <!-- 深層地下水排除工 -->
+  <line x1="130" y1="160" x2="130" y2="145" stroke="#2563eb" stroke-width="1.5"/>
+  <circle cx="130" cy="165" r="3" fill="#2563eb"/>
+  <text x="130" y="140" text-anchor="middle" font-size="7" fill="#2563eb">深層排除工</text>
+  <text x="130" y="132" text-anchor="middle" font-size="6" fill="#6b7280">(集水井)</text>
+
+  <!-- 排土工 -->
+  <rect x="80" y="48" width="35" height="12" fill="#fef3c7" stroke="#f59e0b" stroke-width="0.5" rx="2"/>
+  <text x="97" y="57" text-anchor="middle" font-size="7" fill="#92400e">排土工</text>
+
+  <!-- 押え盛土工 -->
+  <polygon points="180,175 220,175 210,160 190,160" fill="#f59e0b" opacity="0.3" stroke="#f59e0b" stroke-width="1"/>
+  <text x="200" y="172" text-anchor="middle" font-size="7" fill="#92400e">押え盛土</text>
+
+  <!-- ===== 抑止工 (下部) ===== -->
+  <!-- 杭工 -->
+  <rect x="160" y="120" width="5" height="65" fill="#6b7280" stroke="#374151" stroke-width="0.8"/>
+  <rect x="175" y="115" width="5" height="70" fill="#6b7280" stroke="#374151" stroke-width="0.8"/>
+  <text x="182" y="110" font-size="7" fill="#374151">杭工</text>
+
+  <!-- シャフト工 -->
+  <rect x="200" y="105" width="12" height="75" fill="#e5e7eb" stroke="#374151" stroke-width="1"/>
+  <text x="220" y="130" font-size="7" fill="#374151">シャフト工</text>
+
+  <!-- アンカー工 -->
+  <line x1="140" y1="100" x2="180" y2="165" stroke="#dc2626" stroke-width="1.5"/>
+  <circle cx="140" cy="100" r="3" fill="#dc2626"/>
+  <text x="125" y="98" font-size="7" fill="#dc2626">アンカー工</text>
+
+  <!-- Legend boxes -->
+  <rect x="10" y="230" width="125" height="55" fill="#dbeafe" stroke="#2563eb" stroke-width="1" rx="3"/>
+  <text x="72" y="243" text-anchor="middle" font-size="8" font-weight="bold" fill="#2563eb">抑制工</text>
+  <text x="72" y="255" text-anchor="middle" font-size="7" fill="#374151">地表水排除工・排土工</text>
+  <text x="72" y="265" text-anchor="middle" font-size="7" fill="#374151">浅層/深層地下水排除工</text>
+  <text x="72" y="275" text-anchor="middle" font-size="7" fill="#374151">押え盛土工・横ボーリング</text>
+
+  <rect x="145" y="230" width="125" height="55" fill="#fef2f2" stroke="#dc2626" stroke-width="1" rx="3"/>
+  <text x="207" y="243" text-anchor="middle" font-size="8" font-weight="bold" fill="#dc2626">抑止工</text>
+  <text x="207" y="255" text-anchor="middle" font-size="7" fill="#374151">杭工(せん断抵抗力)</text>
+  <text x="207" y="265" text-anchor="middle" font-size="7" fill="#374151">シャフト工(大口径杭)</text>
+  <text x="207" y="275" text-anchor="middle" font-size="7" fill="#374151">アンカー工(PC鋼材)</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 250" font-family="sans-serif">
+  <!-- 高さ31m超の建築物（労基署届出対象） -->
+  <text x="140" y="18" text-anchor="middle" font-size="12" fill="#333" font-weight="bold">労働基準監督署長への届出工事</text>
+
+  <!-- 地面 -->
+  <rect x="0" y="220" width="280" height="30" fill="#e5e7eb"/>
+
+  <!-- タワー（スカイツリー風） -->
+  <polygon points="140,25 120,220 160,220" fill="#2563eb" opacity="0.15" stroke="#2563eb" stroke-width="1.5"/>
+  <!-- 中心軸 -->
+  <line x1="140" y1="25" x2="140" y2="220" stroke="#2563eb" stroke-width="1" stroke-dasharray="3,3"/>
+  <!-- 横桁 -->
+  <line x1="127" y1="80" x2="153" y2="80" stroke="#2563eb" stroke-width="1"/>
+  <line x1="125" y1="120" x2="155" y2="120" stroke="#2563eb" stroke-width="1"/>
+  <line x1="122" y1="160" x2="158" y2="160" stroke="#2563eb" stroke-width="1"/>
+  <line x1="120" y1="200" x2="160" y2="200" stroke="#2563eb" stroke-width="1"/>
+  <!-- 頂上アンテナ -->
+  <line x1="140" y1="25" x2="140" y2="15" stroke="#dc2626" stroke-width="2"/>
+  <circle cx="140" cy="12" r="3" fill="#dc2626"/>
+
+  <!-- 31m ライン -->
+  <line x1="170" y1="220" x2="170" y2="140" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <line x1="165" y1="220" x2="175" y2="220" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="165" y1="140" x2="175" y2="140" stroke="#dc2626" stroke-width="1.5"/>
+  <!-- 矢印 -->
+  <polygon points="170,145 167,152 173,152" fill="#dc2626"/>
+  <polygon points="170,215 167,208 173,208" fill="#dc2626"/>
+  <text x="185" y="184" font-size="12" fill="#dc2626" font-weight="bold">31m</text>
+
+  <!-- 吹き出し（届出内容） -->
+  <rect x="5" y="35" width="105" height="95" rx="5" fill="#fff" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="57" y="52" text-anchor="middle" font-size="9" fill="#dc2626" font-weight="bold">届出が必要な工事</text>
+  <text x="10" y="66" font-size="8" fill="#333">・高さ31m超の建築物</text>
+  <text x="10" y="78" font-size="8" fill="#333">・橋梁の上部構造</text>
+  <text x="10" y="90" font-size="8" fill="#333">  （50m以上）</text>
+  <text x="10" y="102" font-size="8" fill="#333">・最大支間50m以上の橋梁</text>
+  <text x="10" y="114" font-size="8" fill="#333">・ずい道（長さ1,000m以上）</text>
+  <text x="10" y="126" font-size="8" fill="#333">・掘削深さ10m以上</text>
+
+  <!-- 14日前 -->
+  <rect x="185" y="45" width="90" height="35" rx="5" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="230" y="60" text-anchor="middle" font-size="10" fill="#333">開始の日の</text>
+  <text x="230" y="75" text-anchor="middle" font-size="12" fill="#dc2626" font-weight="bold">14日前まで</text>
+</svg>

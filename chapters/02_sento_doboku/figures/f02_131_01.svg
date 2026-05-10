@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" font-family="sans-serif" font-size="10">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">橋面舗装構造の例</text>
+
+  <!-- Layers from top -->
+  <!-- 表層 -->
+  <rect x="40" y="35" width="200" height="20" fill="#1f2937" stroke="#374151" stroke-width="1"/>
+  <text x="140" y="49" text-anchor="middle" fill="white" font-size="9">表層</text>
+
+  <!-- 基層 -->
+  <rect x="40" y="55" width="200" height="20" fill="#374151" stroke="#4b5563" stroke-width="1"/>
+  <text x="140" y="69" text-anchor="middle" fill="white" font-size="9">基層</text>
+
+  <!-- 防水層 -->
+  <rect x="40" y="75" width="200" height="12" fill="#2563eb" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="140" y="84" text-anchor="middle" fill="white" font-size="8" font-weight="bold">防水層</text>
+
+  <!-- 床版 (bridge deck) -->
+  <rect x="30" y="87" width="220" height="35" fill="#9ca3af" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="140" y="108" text-anchor="middle" fill="white" font-size="10" font-weight="bold">床版（コンクリート）</text>
+
+  <!-- Labels on right side -->
+  <line x1="245" y1="45" x2="260" y2="45" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="262" y="48" fill="#6b7280" font-size="7">舗装</text>
+
+  <line x1="245" y1="81" x2="260" y2="81" stroke="#2563eb" stroke-width="0.5"/>
+  <text x="262" y="84" fill="#2563eb" font-size="7">防水層</text>
+
+  <!-- Waterproofing detail -->
+  <rect x="20" y="135" width="240" height="30" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="0.5"/>
+  <text x="140" y="148" text-anchor="middle" fill="#1d4ed8" font-size="8" font-weight="bold">防水層の役割</text>
+  <text x="140" y="160" text-anchor="middle" fill="#2563eb" font-size="8">床版と舗装の間に設置し、雨水の浸透を防止</text>
+
+  <!-- Drainage -->
+  <line x1="35" y1="80" x2="20" y2="80" stroke="#2563eb" stroke-width="1"/>
+  <polygon points="20,80 26,76 26,84" fill="#2563eb"/>
+  <text x="15" y="75" fill="#2563eb" font-size="7">排水</text>
+
+  <!-- Bridge girder hint -->
+  <rect x="30" y="122" width="220" height="8" fill="#e5e7eb" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="129" text-anchor="middle" fill="#6b7280" font-size="7">橋桁</text>
+
+  <!-- Note -->
+  <rect x="20" y="172" width="240" height="42" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="185" text-anchor="middle" fill="#374151" font-size="8" font-weight="bold">橋面舗装の特徴</text>
+  <text x="140" y="197" text-anchor="middle" fill="#6b7280" font-size="8">一般にアスファルト舗装を用いる（2層構造）</text>
+  <text x="140" y="209" text-anchor="middle" fill="#6b7280" font-size="8">基層と床版の間に防水層を設ける</text>
+</svg>

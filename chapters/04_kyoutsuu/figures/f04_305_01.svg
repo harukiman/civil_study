@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" font-family="sans-serif">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="13" font-weight="bold" fill="#2563eb">水準測量</text>
+
+  <!-- Datum plane (基準面) -->
+  <rect x="0" y="185" width="280" height="25" fill="#e5e7eb"/>
+  <text x="140" y="200" text-anchor="middle" font-size="10" fill="#6b7280">基準面</text>
+
+  <!-- Ground profile (terrain) -->
+  <path d="M0,140 Q30,135 50,130 Q70,125 90,120 Q110,105 130,100 Q150,95 170,100 Q190,110 210,115 Q230,120 250,125 Q265,130 280,135" fill="#d4c89a" stroke="#8b7355" stroke-width="1"/>
+  <rect x="0" y="140" width="280" height="45" fill="#d4c89a"/>
+  <path d="M0,140 Q30,135 50,130 Q70,125 90,120 Q110,105 130,100 Q150,95 170,100 Q190,110 210,115 Q230,120 250,125 Q265,130 280,135 L280,185 L0,185 Z" fill="#d4c89a" stroke="none"/>
+  <!-- Re-draw terrain line on top -->
+  <path d="M0,140 Q30,135 50,130 Q70,125 90,120 Q110,105 130,100 Q150,95 170,100 Q190,110 210,115 Q230,120 250,125 Q265,130 280,135" fill="none" stroke="#8b7355" stroke-width="1.5"/>
+
+  <!-- Benchmark point (既知点 B.M.) -->
+  <circle cx="35" cy="134" r="4" fill="#dc2626" stroke="#991b1b" stroke-width="1"/>
+  <text x="35" y="150" text-anchor="middle" font-size="8" fill="#dc2626" font-weight="bold">既知点(B.M.)</text>
+
+  <!-- Staff at B.M. (後視 B.S.) -->
+  <rect x="33" y="74" width="4" height="60" fill="#f59e0b" stroke="#d97706" stroke-width="0.5"/>
+  <text x="37" y="70" text-anchor="middle" font-size="8" fill="#1f2937">標尺</text>
+  <text x="37" y="62" text-anchor="middle" font-size="8" fill="#dc2626" font-weight="bold">後視(B.S.)</text>
+
+  <!-- Level instrument 1 -->
+  <g transform="translate(85,108)">
+    <line x1="0" y1="12" x2="-8" y2="22" stroke="#6b7280" stroke-width="1.5"/>
+    <line x1="0" y1="12" x2="8" y2="22" stroke="#6b7280" stroke-width="1.5"/>
+    <rect x="-10" y="2" width="20" height="10" rx="2" fill="#dc2626" stroke="#991b1b" stroke-width="0.5"/>
+    <circle cx="0" cy="7" r="3" fill="#1e3a5f"/>
+  </g>
+  <text x="85" y="100" text-anchor="middle" font-size="8" fill="#2563eb">レベル</text>
+
+  <!-- Turning point / 移器点(T.P.) -->
+  <rect x="138" y="92" width="4" height="55" fill="#f59e0b" stroke="#d97706" stroke-width="0.5"/>
+  <text x="140" y="86" text-anchor="middle" font-size="8" fill="#059669" font-weight="bold">移器点(T.P.)</text>
+  <text x="140" y="78" text-anchor="middle" font-size="8" fill="#1f2937">標尺</text>
+
+  <!-- Labels for F.S. and B.S. at turning point -->
+  <text x="120" y="60" text-anchor="middle" font-size="8" fill="#2563eb">前視(F.S.)</text>
+  <path d="M120,62 L138,88" stroke="#2563eb" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <text x="160" y="60" text-anchor="middle" font-size="8" fill="#dc2626">後視(B.S.)</text>
+  <path d="M160,62 L142,88" stroke="#dc2626" stroke-width="0.5" stroke-dasharray="2,2"/>
+
+  <!-- Level instrument 2 -->
+  <g transform="translate(195,105)">
+    <line x1="0" y1="12" x2="-8" y2="22" stroke="#6b7280" stroke-width="1.5"/>
+    <line x1="0" y1="12" x2="8" y2="22" stroke="#6b7280" stroke-width="1.5"/>
+    <rect x="-10" y="2" width="20" height="10" rx="2" fill="#dc2626" stroke="#991b1b" stroke-width="0.5"/>
+    <circle cx="0" cy="7" r="3" fill="#1e3a5f"/>
+  </g>
+  <text x="195" y="98" text-anchor="middle" font-size="8" fill="#2563eb">レベル</text>
+
+  <!-- Staff at end (前視 F.S.) -->
+  <rect x="248" y="72" width="4" height="53" fill="#f59e0b" stroke="#d97706" stroke-width="0.5"/>
+  <text x="250" y="66" text-anchor="middle" font-size="8" fill="#1f2937">標尺</text>
+  <text x="250" y="58" text-anchor="middle" font-size="8" fill="#2563eb" font-weight="bold">前視(F.S.)</text>
+
+  <!-- Sight lines (horizontal dashed) -->
+  <line x1="35" y1="115" x2="138" y2="115" stroke="#2563eb" stroke-width="0.8" stroke-dasharray="4,2"/>
+  <line x1="140" y1="112" x2="248" y2="112" stroke="#2563eb" stroke-width="0.8" stroke-dasharray="4,2"/>
+
+  <!-- Instrument height (I.H.) arrow -->
+  <line x1="12" y1="134" x2="12" y2="115" stroke="#059669" stroke-width="1"/>
+  <polygon points="12,115 10,120 14,120" fill="#059669"/>
+  <polygon points="12,134 10,129 14,129" fill="#059669"/>
+  <text x="5" y="126" font-size="7" fill="#059669" writing-mode="tb">I.H.</text>
+
+  <!-- Ground height (G.H.) arrow at turning point -->
+  <line x1="150" y1="185" x2="150" y2="147" stroke="#f59e0b" stroke-width="1"/>
+  <polygon points="150,147 148,152 152,152" fill="#f59e0b"/>
+  <polygon points="150,185 148,180 152,180" fill="#f59e0b"/>
+  <text x="158" y="170" font-size="8" fill="#f59e0b" font-weight="bold">地盤高(G.H.)</text>
+
+  <!-- I.H. label -->
+  <text x="5" y="118" font-size="7" fill="#059669">器械高</text>
+  <text x="5" y="140" font-size="7" fill="#059669">(I.H.)</text>
+
+  <!-- Direction arrows -->
+  <line x1="60" y1="30" x2="120" y2="30" stroke="#6b7280" stroke-width="1" marker-end="url(#arrowGray)"/>
+  <text x="90" y="26" text-anchor="middle" font-size="8" fill="#6b7280">測量方向</text>
+  <defs>
+    <marker id="arrowGray" markerWidth="6" markerHeight="4" refX="6" refY="2" orient="auto">
+      <polygon points="0,0 6,2 0,4" fill="#6b7280"/>
+    </marker>
+  </defs>
+</svg>

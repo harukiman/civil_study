@@ -1,0 +1,152 @@
+[
+  {
+    "id": "f02_059_01",
+    "caption": "応力―ひずみ曲線",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6238.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_059_01.svg"
+  },
+  {
+    "id": "f02_061_01",
+    "caption": "ベント工法の例（概要図）",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6240.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_061_01.svg"
+  },
+  {
+    "id": "f02_061_02",
+    "caption": "架設桁工法の例（概要図）",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6240.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_061_02.svg"
+  },
+  {
+    "id": "f02_062_01",
+    "caption": "送出し工法（手延機による方法）の例（概要図）",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6241.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_062_01.svg"
+  },
+  {
+    "id": "f02_062_02",
+    "caption": "片持式工法の例（概要図）",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6241.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_062_02.svg"
+  },
+  {
+    "id": "f02_062_03",
+    "caption": "ケーブルエレクション工法の例（概要図）",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6241.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_062_03.svg"
+  },
+  {
+    "id": "f02_063_01",
+    "caption": "フローティングクレーン工法の例（概要図）",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6242.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_063_01.svg"
+  },
+  {
+    "id": "f02_063_02",
+    "caption": "吊金具の例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6242.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_063_02.svg"
+  },
+  {
+    "id": "f02_063_03",
+    "caption": "横取り工法の例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6242.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_063_03.svg"
+  },
+  {
+    "id": "f02_064_01",
+    "caption": "高力ボルト摩擦接合",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6243.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_064_01.svg"
+  },
+  {
+    "id": "f02_064_02",
+    "caption": "接合母材の厚さが異なる場合の処理（図①）",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6243.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_064_02.svg"
+  },
+  {
+    "id": "f02_064_03",
+    "caption": "接合母材の厚さが異なる場合の処理（図②）",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6243.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_064_03.svg"
+  },
+  {
+    "id": "f02_065_01",
+    "caption": "予備締め後のマーキング／本締め後の適切な状態",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6244.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_065_01.svg"
+  },
+  {
+    "id": "f02_066_01",
+    "caption": "ボルトの締付け順序",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6245.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_066_01.svg"
+  },
+  {
+    "id": "f02_067_01",
+    "caption": "完全溶込み開先溶接の例と理論のど厚",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6246.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_067_01.svg"
+  },
+  {
+    "id": "f02_067_02",
+    "caption": "部分溶込み開先溶接の例と理論のど厚",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6246.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_067_02.svg"
+  },
+  {
+    "id": "f02_067_03",
+    "caption": "すみ肉溶接の例と理論のど厚",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6246.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_067_03.svg"
+  },
+  {
+    "id": "f02_068_01",
+    "caption": "アーク周辺の状態",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6247.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_068_01.svg"
+  },
+  {
+    "id": "f02_069_01",
+    "caption": "開先形状の種類",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6248.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_069_01.svg"
+  },
+  {
+    "id": "f02_069_02",
+    "caption": "悪いすみ肉溶接の形（s＝サイズ）",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6248.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_069_02.svg"
+  },
+  {
+    "id": "f02_069_03",
+    "caption": "悪い突合せ溶接の形",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6248.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_069_03.svg"
+  },
+  {
+    "id": "f02_070_01",
+    "caption": "ビード表面のピット",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6249.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_070_01.svg"
+  },
+  {
+    "id": "f02_075_01",
+    "caption": "鉄筋構造物の場合の打込み配置図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6254.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_075_01.svg"
+  },
+  {
+    "id": "f02_076_01",
+    "caption": "プレテンション方式とポストテンション方式の概念図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6255.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_076_01.svg"
+  },
+  {
+    "id": "f02_083_01",
+    "caption": "マスコンクリートの構造イメージ",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6262.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_083_01.svg"
+  }
+]

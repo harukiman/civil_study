@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 240" font-family="sans-serif">
+  <!-- Title -->
+  <text x="140" y="14" text-anchor="middle" font-size="11" font-weight="bold" fill="#2563eb">重力式コンクリートえん堤の施工順序</text>
+
+  <!-- Cross-section of dam showing block construction -->
+  <!-- Ground/bedrock -->
+  <rect x="20" y="160" width="240" height="20" fill="#d1fae5" stroke="#059669" stroke-width="1"/>
+  <text x="140" y="174" text-anchor="middle" font-size="8" fill="#059669">岩盤(基礎地盤)</text>
+
+  <!-- Dam body - blocks numbered -->
+  <!-- Bottom row (1st lift) -->
+  <rect x="60" y="135" width="40" height="25" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="80" y="151" text-anchor="middle" font-size="10" font-weight="bold" fill="#2563eb">1</text>
+
+  <rect x="100" y="135" width="40" height="25" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="120" y="151" text-anchor="middle" font-size="10" font-weight="bold" fill="#2563eb">2</text>
+
+  <rect x="140" y="135" width="40" height="25" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="160" y="151" text-anchor="middle" font-size="10" font-weight="bold" fill="#2563eb">3</text>
+
+  <rect x="180" y="135" width="40" height="25" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="200" y="151" text-anchor="middle" font-size="10" font-weight="bold" fill="#2563eb">4</text>
+
+  <!-- 2nd row -->
+  <rect x="70" y="110" width="45" height="25" fill="#bfdbfe" stroke="#2563eb" stroke-width="1"/>
+  <text x="92" y="126" text-anchor="middle" font-size="10" font-weight="bold" fill="#2563eb">5</text>
+
+  <rect x="115" y="110" width="45" height="25" fill="#bfdbfe" stroke="#2563eb" stroke-width="1"/>
+  <text x="137" y="126" text-anchor="middle" font-size="10" font-weight="bold" fill="#2563eb">6</text>
+
+  <rect x="160" y="110" width="45" height="25" fill="#bfdbfe" stroke="#2563eb" stroke-width="1"/>
+  <text x="182" y="126" text-anchor="middle" font-size="10" font-weight="bold" fill="#2563eb">7</text>
+
+  <!-- 3rd row -->
+  <rect x="85" y="85" width="50" height="25" fill="#93c5fd" stroke="#2563eb" stroke-width="1"/>
+  <text x="110" y="101" text-anchor="middle" font-size="10" font-weight="bold" fill="white">8</text>
+
+  <rect x="135" y="85" width="50" height="25" fill="#93c5fd" stroke="#2563eb" stroke-width="1"/>
+  <text x="160" y="101" text-anchor="middle" font-size="10" font-weight="bold" fill="white">9</text>
+
+  <!-- Top -->
+  <rect x="100" y="65" width="60" height="20" fill="#60a5fa" stroke="#2563eb" stroke-width="1"/>
+  <text x="130" y="79" text-anchor="middle" font-size="8" fill="white">堤頂</text>
+
+  <!-- Lift labels -->
+  <text x="40" y="150" text-anchor="middle" font-size="8" fill="#6b7280">1リフト</text>
+  <text x="40" y="125" text-anchor="middle" font-size="8" fill="#6b7280">2リフト</text>
+  <text x="40" y="100" text-anchor="middle" font-size="8" fill="#6b7280">3リフト</text>
+
+  <!-- Lift height dimension -->
+  <line x1="230" y1="135" x2="230" y2="160" stroke="#dc2626" stroke-width="1"/>
+  <line x1="227" y1="135" x2="233" y2="135" stroke="#dc2626" stroke-width="1"/>
+  <line x1="227" y1="160" x2="233" y2="160" stroke="#dc2626" stroke-width="1"/>
+  <text x="255" y="150" text-anchor="middle" font-size="8" fill="#dc2626">0.75~</text>
+  <text x="255" y="160" text-anchor="middle" font-size="8" fill="#dc2626">2.0m</text>
+
+  <!-- Arrow showing direction -->
+  <line x1="80" y1="43" x2="200" y2="43" stroke="#f59e0b" stroke-width="1.5"/>
+  <polygon points="195,40 195,46 200,43" fill="#f59e0b"/>
+  <text x="140" y="38" text-anchor="middle" font-size="8" fill="#f59e0b">えん堤軸方向の打設</text>
+
+  <!-- Block width -->
+  <text x="140" y="55" text-anchor="middle" font-size="8" fill="#6b7280">ブロック割: 9~15m</text>
+
+  <!-- Notes -->
+  <rect x="15" y="190" width="250" height="46" fill="#f0f9ff" stroke="#2563eb" stroke-width="1" rx="3"/>
+  <text x="140" y="204" text-anchor="middle" font-size="9" fill="#1e40af">施工順序: 1→2→3→4→5→... (横方向に打設)</text>
+  <text x="140" y="216" text-anchor="middle" font-size="9" fill="#1e40af">1リフトの高さ: 0.75~2.0m</text>
+  <text x="140" y="228" text-anchor="middle" font-size="9" fill="#1e40af">コンクリート打設は柱状工法で行う</text>
+</svg>

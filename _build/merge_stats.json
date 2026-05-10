@@ -1,0 +1,34 @@
+[
+  {
+    "chapter_id": "01_dobokuippan",
+    "pages": 31,
+    "terms": 536,
+    "figures": 28,
+    "tables": 15,
+    "problems": 54
+  },
+  {
+    "chapter_id": "02_sento_doboku",
+    "pages": 187,
+    "terms": 2398,
+    "figures": 153,
+    "tables": 35,
+    "problems": 247
+  },
+  {
+    "chapter_id": "03_houki",
+    "pages": 60,
+    "terms": 686,
+    "figures": 18,
+    "tables": 11,
+    "problems": 76
+  },
+  {
+    "chapter_id": "04_kyoutsuu",
+    "pages": 4,
+    "terms": 84,
+    "figures": 3,
+    "tables": 1,
+    "problems": 10
+  }
+]

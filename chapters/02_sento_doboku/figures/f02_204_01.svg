@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">脱線防止レール取付断面図</text>
+
+  <!-- 路盤 -->
+  <rect x="20" y="140" width="240" height="40" fill="#c9b89e" stroke="#333" stroke-width="0.5"/>
+  <text x="140" y="165" text-anchor="middle" font-size="10" fill="#333">路盤</text>
+
+  <!-- 道床バラスト -->
+  <polygon points="60,140 220,140 240,110 40,110" fill="#d4a574" stroke="#333" stroke-width="0.5"/>
+  <text x="140" y="130" text-anchor="middle" font-size="9" fill="#333">道床バラスト</text>
+
+  <!-- まくらぎ -->
+  <rect x="60" y="100" width="160" height="12" fill="#8B4513" stroke="#333" stroke-width="0.5"/>
+  <text x="140" y="109" text-anchor="middle" font-size="8" fill="#fff">まくらぎ</text>
+
+  <!-- 左レール（本線レール） -->
+  <rect x="85" y="85" width="6" height="16" fill="#333"/>
+  <rect x="80" y="82" width="16" height="5" fill="#333"/>
+  <rect x="82" y="97" width="12" height="4" fill="#333"/>
+  <text x="88" y="76" text-anchor="middle" font-size="8" fill="#333">本線レール</text>
+
+  <!-- 右レール（本線レール） -->
+  <rect x="189" y="85" width="6" height="16" fill="#333"/>
+  <rect x="184" y="82" width="16" height="5" fill="#333"/>
+  <rect x="186" y="97" width="12" height="4" fill="#333"/>
+  <text x="192" y="76" text-anchor="middle" font-size="8" fill="#333">本線レール</text>
+
+  <!-- 脱線防止レール（内側、赤で強調） -->
+  <rect x="115" y="87" width="5" height="14" fill="#dc2626"/>
+  <rect x="111" y="84" width="13" height="5" fill="#dc2626"/>
+  <rect x="112" y="98" width="11" height="3" fill="#dc2626"/>
+  <text x="118" y="76" text-anchor="middle" font-size="8" fill="#dc2626" font-weight="bold">脱線防止</text>
+  <text x="118" y="55" text-anchor="middle" font-size="8" fill="#dc2626" font-weight="bold">レール</text>
+
+  <!-- 矢印で示す -->
+  <line x1="118" y1="60" x2="118" y2="82" stroke="#dc2626" stroke-width="1"/>
+  <polygon points="118,84 115,78 121,78" fill="#dc2626"/>
+
+  <!-- 反対側の脱線防止レール -->
+  <rect x="162" y="87" width="5" height="14" fill="#dc2626"/>
+  <rect x="158" y="84" width="13" height="5" fill="#dc2626"/>
+  <rect x="159" y="98" width="11" height="3" fill="#dc2626"/>
+
+  <!-- 軌間の寸法線 -->
+  <line x1="88" y1="40" x2="192" y2="40" stroke="#2563eb" stroke-width="0.8"/>
+  <line x1="88" y1="37" x2="88" y2="43" stroke="#2563eb" stroke-width="0.8"/>
+  <line x1="192" y1="37" x2="192" y2="43" stroke="#2563eb" stroke-width="0.8"/>
+  <text x="140" y="38" text-anchor="middle" font-size="8" fill="#2563eb">軌間</text>
+
+  <!-- 注記 -->
+  <rect x="10" y="185" width="260" height="12" rx="2" fill="#fff3e0" stroke="#f59e0b" stroke-width="0.5"/>
+  <text x="140" y="194" text-anchor="middle" font-size="8" fill="#333">脱線防止レールは本線レールの反対側に取付け</text>
+</svg>

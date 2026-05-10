@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210">
+  <!-- 堤防の標準断面と各部名称 -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2563eb">堤防の標準断面と各部名称</text>
+
+  <!-- H.W.L line -->
+  <line x1="10" y1="95" x2="70" y2="95" stroke="#2563eb" stroke-width="0.8" stroke-dasharray="4,2"/>
+  <text x="12" y="92" font-family="sans-serif" font-size="8" fill="#2563eb">H.W.L</text>
+
+  <!-- Levee cross section -->
+  <polygon points="30,145 70,70 85,55 95,55 105,55 140,70 165,145" fill="#f59e0b" fill-opacity="0.2" stroke="#333" stroke-width="1.2"/>
+
+  <!-- Crown (天端) -->
+  <line x1="85" y1="55" x2="105" y2="55" stroke="#dc2626" stroke-width="2"/>
+  <text x="95" y="50" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#dc2626">天端</text>
+
+  <!-- 余裕高 -->
+  <line x1="75" y1="55" x2="75" y2="95" stroke="#059669" stroke-width="0.8"/>
+  <line x1="72" y1="55" x2="78" y2="55" stroke="#059669" stroke-width="0.5"/>
+  <line x1="72" y1="95" x2="78" y2="95" stroke="#059669" stroke-width="0.5"/>
+  <text x="62" y="78" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#059669" transform="rotate(-90,62,78)">余裕高</text>
+
+  <!-- 堤防高 -->
+  <line x1="170" y1="55" x2="170" y2="145" stroke="#2563eb" stroke-width="0.8"/>
+  <line x1="167" y1="55" x2="173" y2="55" stroke="#2563eb" stroke-width="0.5"/>
+  <line x1="167" y1="145" x2="173" y2="145" stroke="#2563eb" stroke-width="0.5"/>
+  <text x="180" y="100" font-family="sans-serif" font-size="8" fill="#2563eb">堤防高</text>
+
+  <!-- 表法肩 -->
+  <circle cx="78" cy="62" r="2" fill="#dc2626"/>
+  <line x1="78" y1="62" x2="45" y2="40" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="30" y="38" font-family="sans-serif" font-size="8" fill="#333">表法肩</text>
+
+  <!-- 裏法肩 -->
+  <circle cx="110" cy="62" r="2" fill="#dc2626"/>
+  <line x1="110" y1="62" x2="145" y2="40" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="135" y="38" font-family="sans-serif" font-size="8" fill="#333">裏法肩</text>
+
+  <!-- 表法 -->
+  <text x="50" y="95" font-family="sans-serif" font-size="9" fill="#333" transform="rotate(-40,50,95)">表法</text>
+
+  <!-- 裏法 -->
+  <text x="130" y="95" font-family="sans-serif" font-size="9" fill="#333" transform="rotate(40,130,95)">裏法</text>
+
+  <!-- 表小段 -->
+  <rect x="55" y="105" width="12" height="3" fill="#059669" fill-opacity="0.3" stroke="#059669" stroke-width="0.5"/>
+  <text x="50" y="118" font-family="sans-serif" font-size="7" fill="#059669">表小段</text>
+
+  <!-- 裏小段 -->
+  <rect x="128" y="105" width="12" height="3" fill="#059669" fill-opacity="0.3" stroke="#059669" stroke-width="0.5"/>
+  <text x="125" y="118" font-family="sans-serif" font-size="7" fill="#059669">裏小段</text>
+
+  <!-- 表法尻 -->
+  <circle cx="30" cy="145" r="2" fill="#dc2626"/>
+  <text x="18" y="155" font-family="sans-serif" font-size="8" fill="#333">表法尻</text>
+
+  <!-- 裏法尻 -->
+  <circle cx="165" cy="145" r="2" fill="#dc2626"/>
+  <text x="153" y="155" font-family="sans-serif" font-size="8" fill="#333">裏法尻</text>
+
+  <!-- 犬走り -->
+  <line x1="153" y1="140" x2="165" y2="145" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="148" y="137" font-family="sans-serif" font-size="7" fill="#f59e0b">犬走り</text>
+
+  <!-- Ground line -->
+  <line x1="5" y1="145" x2="270" y2="145" stroke="#333" stroke-width="1"/>
+
+  <!-- 堤外地 -->
+  <text x="20" y="165" font-family="sans-serif" font-size="9" fill="#2563eb">堤外地</text>
+  <!-- 堤防敷 -->
+  <line x1="30" y1="148" x2="165" y2="148" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="97" y="175" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">堤防敷</text>
+  <!-- 堤内地 -->
+  <text x="190" y="165" font-family="sans-serif" font-size="9" fill="#059669">堤内地</text>
+
+  <!-- Arrow indicators -->
+  <defs>
+    <marker id="arw" markerWidth="5" markerHeight="4" refX="4" refY="2" orient="auto">
+      <path d="M0,0 L5,2 L0,4" fill="#333"/>
+    </marker>
+  </defs>
+
+  <!-- Legend -->
+  <rect x="195" y="85" width="80" height="55" rx="3" fill="#f9fafb" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="235" y="97" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="bold" fill="#333">凡例</text>
+  <circle cx="205" cy="106" r="2" fill="#dc2626"/>
+  <text x="212" y="109" font-family="sans-serif" font-size="7" fill="#333">各部位の位置</text>
+  <line x1="200" y1="118" x2="213" y2="118" stroke="#2563eb" stroke-width="0.8" stroke-dasharray="3,2"/>
+  <text x="218" y="121" font-family="sans-serif" font-size="7" fill="#333">H.W.L</text>
+  <line x1="200" y1="130" x2="213" y2="130" stroke="#dc2626" stroke-width="2"/>
+  <text x="218" y="133" font-family="sans-serif" font-size="7" fill="#333">天端</text>
+</svg>

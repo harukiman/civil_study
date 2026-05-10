@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" font-family="sans-serif">
+  <text x="140" y="14" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">ハーフタイン式グラブバケット</text>
+  <!-- Bucket body -->
+  <g transform="translate(140,110)">
+    <!-- Hoist wire connection -->
+    <line x1="0" y1="-70" x2="0" y2="-40" stroke="#333" stroke-width="1.5"/>
+    <circle cx="0" cy="-40" r="3" fill="#6b7280" stroke="#333" stroke-width="0.8"/>
+    <!-- Upper frame -->
+    <rect x="-20" y="-40" width="40" height="10" fill="#6b7280" stroke="#333" stroke-width="1"/>
+    <!-- Arms/links -->
+    <line x1="-18" y1="-30" x2="-35" y2="20" stroke="#333" stroke-width="1.5"/>
+    <line x1="18" y1="-30" x2="35" y2="20" stroke="#333" stroke-width="1.5"/>
+    <!-- Bucket shells with half tines -->
+    <path d="M-35,20 L-40,50 L0,60 L40,50 L35,20" fill="#d4d4d4" stroke="#6b7280" stroke-width="1.5"/>
+    <!-- Half tines (teeth on edge) -->
+    <line x1="-38" y1="50" x2="-40" y2="62" stroke="#dc2626" stroke-width="2"/>
+    <line x1="-28" y1="55" x2="-30" y2="67" stroke="#dc2626" stroke-width="2"/>
+    <line x1="-18" y1="57" x2="-18" y2="69" stroke="#dc2626" stroke-width="2"/>
+    <line x1="-8" y1="59" x2="-8" y2="71" stroke="#dc2626" stroke-width="2"/>
+    <line x1="8" y1="59" x2="8" y2="71" stroke="#dc2626" stroke-width="2"/>
+    <line x1="18" y1="57" x2="18" y2="69" stroke="#dc2626" stroke-width="2"/>
+    <line x1="28" y1="55" x2="30" y2="67" stroke="#dc2626" stroke-width="2"/>
+    <line x1="38" y1="50" x2="40" y2="62" stroke="#dc2626" stroke-width="2"/>
+    <!-- Center line -->
+    <line x1="0" y1="-30" x2="0" y2="55" stroke="#6b7280" stroke-width="0.5" stroke-dasharray="3,2"/>
+  </g>
+  <!-- Labels -->
+  <text x="140" y="50" text-anchor="middle" font-size="8" fill="#333">吊りワイヤ</text>
+  <text x="85" y="175" font-size="8" fill="#dc2626">爪(タイン)</text>
+  <line x1="103" y1="175" x2="115" y2="175" stroke="#dc2626" stroke-width="0.5"/>
+  <!-- Features note -->
+  <text x="200" y="90" font-size="8" fill="#6b7280">プレート刃に爪をつけた</text>
+  <text x="200" y="102" font-size="8" fill="#6b7280">もの。N値20程度以下の</text>
+  <text x="200" y="114" font-size="8" fill="#6b7280">土砂に用いる</text>
+</svg>

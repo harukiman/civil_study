@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 240">
+  <rect width="280" height="240" fill="white"/>
+
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#333">鉄筋構造物の場合の打込み配置図</text>
+
+  <!-- Structure outline (cross-section of RC wall/column) -->
+  <rect x="40" y="35" width="200" height="160" fill="#6b7280" fill-opacity="0.08" stroke="#333" stroke-width="1.5"/>
+
+  <!-- Rebar grid (vertical) -->
+  <g stroke="#2563eb" stroke-width="1.5">
+    <line x1="65" y1="40" x2="65" y2="190"/>
+    <line x1="100" y1="40" x2="100" y2="190"/>
+    <line x1="140" y1="40" x2="140" y2="190"/>
+    <line x1="180" y1="40" x2="180" y2="190"/>
+    <line x1="215" y1="40" x2="215" y2="190"/>
+  </g>
+
+  <!-- Rebar grid (horizontal) -->
+  <g stroke="#2563eb" stroke-width="1.5">
+    <line x1="45" y1="55" x2="235" y2="55"/>
+    <line x1="45" y1="85" x2="235" y2="85"/>
+    <line x1="45" y1="115" x2="235" y2="115"/>
+    <line x1="45" y1="145" x2="235" y2="145"/>
+    <line x1="45" y1="175" x2="235" y2="175"/>
+  </g>
+
+  <!-- Concrete placement layers with arrows -->
+  <!-- Layer 1 (bottom) -->
+  <rect x="45" y="155" width="190" height="32" fill="#059669" fill-opacity="0.1" stroke="#059669" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="255" y="172" font-family="sans-serif" font-size="8" fill="#059669">1層目</text>
+
+  <!-- Layer 2 -->
+  <rect x="45" y="123" width="190" height="32" fill="#059669" fill-opacity="0.15" stroke="#059669" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="255" y="140" font-family="sans-serif" font-size="8" fill="#059669">2層目</text>
+
+  <!-- Layer 3 -->
+  <rect x="45" y="91" width="190" height="32" fill="#059669" fill-opacity="0.2" stroke="#059669" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="255" y="108" font-family="sans-serif" font-size="8" fill="#059669">3層目</text>
+
+  <!-- Vibrator positions -->
+  <g fill="#dc2626">
+    <circle cx="82" cy="100" r="4" fill-opacity="0.5"/>
+    <circle cx="120" cy="100" r="4" fill-opacity="0.5"/>
+    <circle cx="160" cy="100" r="4" fill-opacity="0.5"/>
+    <circle cx="198" cy="100" r="4" fill-opacity="0.5"/>
+  </g>
+
+  <!-- Vibrator symbol (internal vibrator) -->
+  <rect x="78" y="88" width="8" height="25" fill="none" stroke="#dc2626" stroke-width="1.5" rx="2"/>
+  <rect x="116" y="88" width="8" height="25" fill="none" stroke="#dc2626" stroke-width="1.5" rx="2"/>
+  <rect x="156" y="88" width="8" height="25" fill="none" stroke="#dc2626" stroke-width="1.5" rx="2"/>
+  <rect x="194" y="88" width="8" height="25" fill="none" stroke="#dc2626" stroke-width="1.5" rx="2"/>
+
+  <!-- Spacing annotations -->
+  <line x1="82" y1="80" x2="120" y2="80" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="82" y1="77" x2="82" y2="83" stroke="#f59e0b" stroke-width="0.8"/>
+  <line x1="120" y1="77" x2="120" y2="83" stroke="#f59e0b" stroke-width="0.8"/>
+  <text x="101" y="77" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#f59e0b">50cm以下</text>
+
+  <!-- Labels -->
+  <text x="140" y="210" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#2563eb">鉄筋</text>
+  <text x="140" y="225" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#dc2626">バイブレータ（内部振動機）挿入位置</text>
+  <text x="82" y="45" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#6b7280">先に打設した層に10cm程度挿入</text>
+
+  <!-- Arrow showing insertion into previous layer -->
+  <line x1="82" y1="113" x2="82" y2="125" stroke="#dc2626" stroke-width="1" stroke-dasharray="2,2"/>
+  <polygon points="79,125 82,130 85,125" fill="#dc2626"/>
+</svg>

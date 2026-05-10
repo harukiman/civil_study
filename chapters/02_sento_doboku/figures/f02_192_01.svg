@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" font-family="sans-serif">
+  <defs>
+    <marker id="arr192" markerWidth="6" markerHeight="4" refX="6" refY="2" orient="auto">
+      <path d="M0,0 L6,2 L0,4" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <text x="140" y="14" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">ケーソン据付けの概念図</text>
+  <!-- Water -->
+  <rect x="10" y="60" width="260" height="110" fill="#dbeafe" opacity="0.3"/>
+  <line x1="10" y1="60" x2="270" y2="60" stroke="#2563eb" stroke-width="1"/>
+  <text x="15" y="57" font-size="8" fill="#2563eb">水面</text>
+  <!-- Sea bed -->
+  <rect x="10" y="170" width="260" height="30" fill="#e8dcc8" stroke="#6b7280" stroke-width="0.5"/>
+  <!-- Rubble mound -->
+  <polygon points="60,170 80,150 200,150 220,170" fill="#d4d4d4" stroke="#6b7280" stroke-width="1"/>
+  <text x="140" y="165" text-anchor="middle" font-size="8" fill="#6b7280">捨石マウンド</text>
+  <!-- Caisson being sunk (Phase 1 - floating) -->
+  <rect x="30" y="40" width="50" height="35" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" opacity="0.5"/>
+  <text x="55" y="60" text-anchor="middle" font-size="7" fill="#6b7280">浮遊</text>
+  <!-- Caisson being sunk (Phase 2 - sinking) -->
+  <rect x="105" y="80" width="50" height="35" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" opacity="0.7"/>
+  <text x="130" y="100" text-anchor="middle" font-size="7" fill="#6b7280">沈降中</text>
+  <!-- Water injection arrows -->
+  <line x1="115" y1="70" x2="115" y2="82" stroke="#2563eb" stroke-width="0.8" marker-end="url(#arr192b)"/>
+  <line x1="145" y1="70" x2="145" y2="82" stroke="#2563eb" stroke-width="0.8" marker-end="url(#arr192b)"/>
+  <text x="130" y="67" text-anchor="middle" font-size="7" fill="#2563eb">注水</text>
+  <defs>
+    <marker id="arr192b" markerWidth="5" markerHeight="3" refX="5" refY="1.5" orient="auto">
+      <path d="M0,0 L5,1.5 L0,3" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <!-- Caisson settled (Phase 3 - on mound) -->
+  <rect x="170" y="115" width="50" height="35" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+  <line x1="185" y1="115" x2="185" y2="150" stroke="#6b7280" stroke-width="0.5"/>
+  <line x1="205" y1="115" x2="205" y2="150" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="195" y="137" text-anchor="middle" font-size="7" fill="#333">据付完了</text>
+  <!-- Progression arrows -->
+  <path d="M82,55 L100,75" stroke="#dc2626" stroke-width="1" marker-end="url(#arr192)"/>
+  <path d="M157,95 L168,115" stroke="#dc2626" stroke-width="1" marker-end="url(#arr192)"/>
+  <!-- Upper concrete label -->
+  <rect x="165" y="105" width="60" height="10" fill="#9ca3af" stroke="#6b7280" stroke-width="0.8"/>
+  <text x="195" y="113" text-anchor="middle" font-size="6" fill="#333">上部コンクリート</text>
+  <!-- Step labels -->
+  <text x="55" y="35" text-anchor="middle" font-size="8" fill="#dc2626">(1)曳航</text>
+  <text x="130" y="75" text-anchor="middle" font-size="8" fill="#dc2626">(2)注水沈設</text>
+  <text x="195" y="100" text-anchor="middle" font-size="8" fill="#dc2626">(3)据付</text>
+</svg>

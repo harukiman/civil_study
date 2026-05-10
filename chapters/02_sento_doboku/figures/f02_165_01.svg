@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">全断面工法の断面図</text>
+
+  <!-- 地山 -->
+  <rect x="10" y="25" width="260" height="145" fill="#e5e7eb" rx="5"/>
+  <text x="25" y="42" font-size="8" fill="#6b7280">地山</text>
+
+  <!-- トンネル断面（全断面を一度に掘削） -->
+  <path d="M60,160 L60,90 Q60,45 140,45 Q220,45 220,90 L220,160 Z" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+
+  <!-- 掘削範囲を示す矢印 -->
+  <defs>
+    <marker id="arrowF" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <!-- 内部に「全断面」表示 -->
+  <text x="140" y="95" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">全断面</text>
+  <text x="140" y="112" text-anchor="middle" font-size="9" fill="#333">一度に掘削</text>
+
+  <!-- 掘削方向の矢印 -->
+  <path d="M140,130 L140,75" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arrowF)"/>
+  <path d="M140,130 L100,95" stroke="#dc2626" stroke-width="1" marker-end="url(#arrowF)"/>
+  <path d="M140,130 L180,95" stroke="#dc2626" stroke-width="1" marker-end="url(#arrowF)"/>
+
+  <!-- 断面形状パターン（下部に3種） -->
+  <text x="140" y="180" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">適用条件</text>
+  <text x="140" y="194" text-anchor="middle" font-size="8" fill="#6b7280">地質が良好で安定した地山に適用（3m程度の短い掘削長）</text>
+</svg>

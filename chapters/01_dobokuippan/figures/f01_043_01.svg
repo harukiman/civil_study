@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" font-family="sans-serif">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="13" font-weight="bold" fill="#2563eb">コンクリート材料</text>
+
+  <!-- Central box -->
+  <rect x="90" y="30" width="100" height="28" fill="#2563eb" rx="4"/>
+  <text x="140" y="49" text-anchor="middle" font-size="12" font-weight="bold" fill="white">コンクリート材料</text>
+
+  <!-- Lines from center to items -->
+  <!-- Left branch: セメント -->
+  <line x1="110" y1="58" x2="50" y2="85" stroke="#6b7280" stroke-width="1.5"/>
+  <rect x="10" y="80" width="80" height="24" fill="#dbeafe" stroke="#2563eb" stroke-width="1" rx="3"/>
+  <text x="50" y="96" text-anchor="middle" font-size="10" fill="#2563eb" font-weight="bold">セメント</text>
+  <text x="50" y="115" text-anchor="middle" font-size="9" fill="#6b7280">ポルトランド</text>
+  <text x="50" y="126" text-anchor="middle" font-size="9" fill="#6b7280">セメント等</text>
+
+  <!-- Center-left: 水 -->
+  <line x1="130" y1="58" x2="110" y2="85" stroke="#6b7280" stroke-width="1.5"/>
+  <rect x="80" y="80" width="60" height="24" fill="#dbeafe" stroke="#2563eb" stroke-width="1" rx="3"/>
+  <text x="110" y="96" text-anchor="middle" font-size="10" fill="#2563eb" font-weight="bold">水</text>
+  <text x="110" y="115" text-anchor="middle" font-size="9" fill="#6b7280">上水道水</text>
+
+  <!-- Center-right: 骨材 -->
+  <line x1="155" y1="58" x2="175" y2="85" stroke="#6b7280" stroke-width="1.5"/>
+  <rect x="145" y="80" width="60" height="24" fill="#dbeafe" stroke="#2563eb" stroke-width="1" rx="3"/>
+  <text x="175" y="96" text-anchor="middle" font-size="10" fill="#2563eb" font-weight="bold">骨材</text>
+  <text x="175" y="115" text-anchor="middle" font-size="9" fill="#6b7280">細骨材・粗骨材</text>
+
+  <!-- Right: 混和材料 -->
+  <line x1="175" y1="58" x2="235" y2="85" stroke="#6b7280" stroke-width="1.5"/>
+  <rect x="195" y="80" width="80" height="24" fill="#dbeafe" stroke="#2563eb" stroke-width="1" rx="3"/>
+  <text x="235" y="96" text-anchor="middle" font-size="10" fill="#2563eb" font-weight="bold">混和材料</text>
+
+  <!-- Sub-branches for 混和材料 -->
+  <line x1="220" y1="104" x2="200" y2="130" stroke="#6b7280" stroke-width="1"/>
+  <rect x="160" y="125" width="80" height="22" fill="#ecfdf5" stroke="#059669" stroke-width="1" rx="3"/>
+  <text x="200" y="140" text-anchor="middle" font-size="9" fill="#059669">混和材</text>
+
+  <line x1="250" y1="104" x2="260" y2="130" stroke="#6b7280" stroke-width="1"/>
+  <rect x="225" y="125" width="55" height="22" fill="#ecfdf5" stroke="#059669" stroke-width="1" rx="3"/>
+  <text x="252" y="140" text-anchor="middle" font-size="9" fill="#059669">混和剤</text>
+
+  <!-- Descriptions -->
+  <text x="200" y="158" text-anchor="middle" font-size="8" fill="#6b7280">フライアッシュ</text>
+  <text x="200" y="168" text-anchor="middle" font-size="8" fill="#6b7280">シリカフューム等</text>
+  <text x="252" y="158" text-anchor="middle" font-size="8" fill="#6b7280">AE剤</text>
+  <text x="252" y="168" text-anchor="middle" font-size="8" fill="#6b7280">減水剤等</text>
+
+  <!-- Bottom note -->
+  <rect x="15" y="185" width="250" height="30" fill="#fef3c7" stroke="#f59e0b" stroke-width="1" rx="3"/>
+  <text x="140" y="200" text-anchor="middle" font-size="9" fill="#92400e">混和材: 比較的多量に使用 (単位水量・セメント量を減少)</text>
+  <text x="140" y="211" text-anchor="middle" font-size="9" fill="#92400e">混和剤: ワーカビリティ・凍結融解抵抗性を改善</text>
+</svg>

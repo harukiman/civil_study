@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 300" font-family="sans-serif">
+  <!-- 下請混在現場の安全衛生管理組織図 -->
+  <text x="140" y="16" text-anchor="middle" font-size="11" fill="#333" font-weight="bold">下請混在現場の安全衛生管理組織</text>
+
+  <!-- 50人以上（左側） -->
+  <rect x="5" y="30" width="130" height="18" rx="3" fill="#2563eb"/>
+  <text x="70" y="43" text-anchor="middle" font-size="9" fill="#fff" font-weight="bold">50人以上：特定元方事業者</text>
+
+  <!-- 統括安全衛生責任者 -->
+  <rect x="10" y="55" width="120" height="22" rx="3" fill="#dc2626"/>
+  <text x="70" y="70" text-anchor="middle" font-size="9" fill="#fff" font-weight="bold">統括安全衛生責任者</text>
+
+  <!-- 元方安全衛生管理者 -->
+  <line x1="70" y1="77" x2="70" y2="85" stroke="#333" stroke-width="1"/>
+  <rect x="10" y="85" width="120" height="22" rx="3" fill="#f59e0b"/>
+  <text x="70" y="100" text-anchor="middle" font-size="9" fill="#fff" font-weight="bold">元方安全衛生管理者</text>
+
+  <!-- 50人未満（右側） -->
+  <rect x="145" y="30" width="130" height="18" rx="3" fill="#059669"/>
+  <text x="210" y="43" text-anchor="middle" font-size="9" fill="#fff" font-weight="bold">50人未満：行政指導</text>
+
+  <!-- 店社安全衛生管理者 -->
+  <rect x="150" y="55" width="120" height="22" rx="3" fill="#059669"/>
+  <text x="210" y="70" text-anchor="middle" font-size="9" fill="#fff" font-weight="bold">店社安全衛生管理者</text>
+
+  <!-- 下層：関係請負人 -->
+  <line x1="70" y1="107" x2="70" y2="122" stroke="#333" stroke-width="1.5"/>
+  <line x1="210" y1="77" x2="210" y2="122" stroke="#333" stroke-width="1.5"/>
+  <line x1="70" y1="122" x2="210" y2="122" stroke="#333" stroke-width="1.5"/>
+
+  <!-- 安全衛生責任者 -->
+  <rect x="70" y="128" width="140" height="22" rx="3" fill="#6b7280"/>
+  <text x="140" y="143" text-anchor="middle" font-size="10" fill="#fff" font-weight="bold">安全衛生責任者（下請）</text>
+
+  <!-- 協議組織 -->
+  <rect x="25" y="165" width="230" height="26" rx="4" fill="#fff" stroke="#dc2626" stroke-width="2"/>
+  <text x="140" y="182" text-anchor="middle" font-size="10" fill="#dc2626" font-weight="bold">協議組織（安全衛生協議会）</text>
+
+  <!-- 業務内容 -->
+  <rect x="10" y="202" width="260" height="90" rx="5" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+  <text x="140" y="218" text-anchor="middle" font-size="10" fill="#333" font-weight="bold">統括安全衛生責任者の業務</text>
+  <text x="20" y="235" font-size="9" fill="#333">1. 作業間の連絡・調整</text>
+  <text x="20" y="250" font-size="9" fill="#333">2. 協議組織の設置・運営</text>
+  <text x="20" y="265" font-size="9" fill="#333">3. 作業場所の巡視</text>
+  <text x="20" y="280" font-size="9" fill="#333">4. 関係請負人が行う安全衛生教育の指導・援助</text>
+</svg>

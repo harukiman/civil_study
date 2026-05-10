@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" font-family="sans-serif">
+  <text x="140" y="14" text-anchor="middle" font-size="10" font-weight="bold" fill="#333">有道床軌道の路盤断面図(詳細)</text>
+  <!-- Subgrade -->
+  <rect x="20" y="185" width="240" height="25" fill="#e8dcc8" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="200" text-anchor="middle" font-size="8" fill="#6b7280">路床（強化路床）</text>
+  <!-- Subballast / roadbed -->
+  <polygon points="35,185 45,165 235,165 245,185" fill="#d4c4a0" stroke="#6b7280" stroke-width="0.8"/>
+  <text x="140" y="178" text-anchor="middle" font-size="8" fill="#333">路盤</text>
+  <!-- Asphalt concrete layer in roadbed -->
+  <rect x="70" y="160" width="140" height="5" fill="#333" opacity="0.6" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="230" y="164" font-size="6" fill="#333">アスファルト</text>
+  <!-- Ballast layer -->
+  <polygon points="50,160 62,130 218,130 230,160" fill="#b0b0b0" stroke="#6b7280" stroke-width="1"/>
+  <circle cx="100" cy="145" r="2" fill="#9ca3af"/>
+  <circle cx="130" cy="148" r="2" fill="#9ca3af"/>
+  <circle cx="160" cy="143" r="2" fill="#9ca3af"/>
+  <circle cx="190" cy="147" r="2" fill="#9ca3af"/>
+  <text x="140" y="152" text-anchor="middle" font-size="8" fill="#333">道床（バラスト）</text>
+  <!-- Sleepers -->
+  <rect x="80" y="122" width="30" height="8" fill="#8B4513" stroke="#333" stroke-width="0.8"/>
+  <rect x="170" y="122" width="30" height="8" fill="#8B4513" stroke="#333" stroke-width="0.8"/>
+  <text x="140" y="128" text-anchor="middle" font-size="7" fill="#333">PCまくらぎ</text>
+  <!-- Rails -->
+  <rect x="88" y="115" width="5" height="7" fill="#333"/>
+  <rect x="187" y="115" width="5" height="7" fill="#333"/>
+  <line x1="85" y1="115" x2="96" y2="115" stroke="#333" stroke-width="2.5"/>
+  <line x1="184" y1="115" x2="195" y2="115" stroke="#333" stroke-width="2.5"/>
+  <text x="70" y="118" font-size="7" fill="#333">レール</text>
+  <!-- Dimensions -->
+  <!-- Ballast depth -->
+  <line x1="50" y1="122" x2="50" y2="160" stroke="#dc2626" stroke-width="0.5"/>
+  <line x1="47" y1="122" x2="53" y2="122" stroke="#dc2626" stroke-width="0.5"/>
+  <line x1="47" y1="160" x2="53" y2="160" stroke="#dc2626" stroke-width="0.5"/>
+  <text x="35" y="143" font-size="7" fill="#dc2626">道床厚</text>
+  <text x="35" y="152" font-size="7" fill="#dc2626">150mm</text>
+  <!-- Roadbed layers note -->
+  <rect x="15" y="30" width="110" height="60" rx="3" fill="#fff3cd" stroke="#f59e0b" stroke-width="1"/>
+  <text x="70" y="45" text-anchor="middle" font-size="8" fill="#333" font-weight="bold">路盤の種類</text>
+  <text x="20" y="58" font-size="7" fill="#333">- コンクリート路盤</text>
+  <text x="20" y="70" font-size="7" fill="#333">- アスファルト路盤</text>
+  <text x="20" y="82" font-size="7" fill="#333">- 砕石路盤</text>
+  <!-- Construction note -->
+  <rect x="155" y="30" width="110" height="50" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="210" y="45" text-anchor="middle" font-size="8" fill="#333" font-weight="bold">施工の留意点</text>
+  <text x="160" y="58" font-size="7" fill="#333">- 表面の平均の平坦度</text>
+  <text x="168" y="70" font-size="7" fill="#333">は15mm以内とする</text>
+</svg>

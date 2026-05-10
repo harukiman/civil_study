@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#333">内部振動機（棒型振動機）</text>
+
+  <!-- Formwork -->
+  <rect x="60" y="50" width="160" height="110" fill="#f5f0e0" stroke="#8B7355" stroke-width="1.5"/>
+  <text x="75" y="65" font-family="sans-serif" font-size="7" fill="#8B7355">型枠</text>
+
+  <!-- Concrete (poured) -->
+  <rect x="63" y="85" width="154" height="72" fill="#bbb" stroke="#999" stroke-width="0.5"/>
+
+  <!-- Rebar -->
+  <line x1="80" y1="55" x2="80" y2="155" stroke="#555" stroke-width="1.5"/>
+  <line x1="200" y1="55" x2="200" y2="155" stroke="#555" stroke-width="1.5"/>
+  <line x1="75" y1="100" x2="205" y2="100" stroke="#555" stroke-width="1"/>
+  <line x1="75" y1="130" x2="205" y2="130" stroke="#555" stroke-width="1"/>
+
+  <!-- Vibrator -->
+  <rect x="130" y="40" width="8" height="15" fill="#dc2626" stroke="#b91c1c" stroke-width="1" rx="2"/>
+  <text x="134" y="36" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#dc2626">モーター</text>
+
+  <!-- Vibrator shaft -->
+  <rect x="132" y="55" width="4" height="45" fill="#666" stroke="#444" stroke-width="0.5"/>
+
+  <!-- Vibrator head -->
+  <rect x="129" y="95" width="10" height="30" fill="#dc2626" stroke="#b91c1c" stroke-width="1" rx="3"/>
+
+  <!-- Vibration waves -->
+  <path d="M126,100 Q120,105 126,110" fill="none" stroke="#dc2626" stroke-width="0.8"/>
+  <path d="M122,98 Q114,105 122,112" fill="none" stroke="#dc2626" stroke-width="0.5"/>
+  <path d="M142,100 Q148,105 142,110" fill="none" stroke="#dc2626" stroke-width="0.8"/>
+  <path d="M146,98 Q154,105 146,112" fill="none" stroke="#dc2626" stroke-width="0.5"/>
+
+  <!-- Dimension: insertion depth -->
+  <line x1="230" y1="85" x2="230" y2="155" stroke="#2563eb" stroke-width="0.5"/>
+  <line x1="225" y1="85" x2="235" y2="85" stroke="#2563eb" stroke-width="0.5"/>
+  <line x1="225" y1="155" x2="235" y2="155" stroke="#2563eb" stroke-width="0.5"/>
+  <text x="248" y="120" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#2563eb">挿入</text>
+  <text x="248" y="130" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#2563eb">深さ</text>
+
+  <!-- Info box -->
+  <rect x="10" y="168" width="260" height="28" fill="#fff0f0" stroke="#dc2626" stroke-width="1" rx="3"/>
+  <text x="140" y="180" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#333">・下層に10cm程度挿入する</text>
+  <text x="140" y="192" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#333">・間隔は50cm以下、引抜きは徐々に行う</text>
+</svg>

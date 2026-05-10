@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">管きょの基礎の種類</text>
+
+  <!-- 1. 砂基礎・砕石基礎 -->
+  <text x="70" y="38" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">砂基礎・砕石基礎</text>
+  <!-- 管 -->
+  <circle cx="70" cy="75" r="20" fill="#fff" stroke="#333" stroke-width="1.5"/>
+  <circle cx="70" cy="75" r="16" fill="#e8f4f8" stroke="#333" stroke-width="0.5"/>
+  <!-- 基礎 -->
+  <rect x="35" y="90" width="70" height="18" fill="#f5deb3" stroke="#333" stroke-width="0.5"/>
+  <text x="70" y="103" text-anchor="middle" font-size="7" fill="#333">砂・砕石</text>
+
+  <!-- 2. ベットシート基礎 -->
+  <text x="210" y="38" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">ベットシート基礎</text>
+  <circle cx="210" cy="75" r="20" fill="#fff" stroke="#333" stroke-width="1.5"/>
+  <circle cx="210" cy="75" r="16" fill="#e8f4f8" stroke="#333" stroke-width="0.5"/>
+  <rect x="175" y="90" width="70" height="18" fill="#d1d5db" stroke="#333" stroke-width="0.5"/>
+  <text x="210" y="103" text-anchor="middle" font-size="7" fill="#333">シート</text>
+  <rect x="175" y="108" width="70" height="10" fill="#f5deb3" stroke="#333" stroke-width="0.5"/>
+  <text x="210" y="116" text-anchor="middle" font-size="6" fill="#333">ソイルセメント</text>
+
+  <!-- 3. はしご胴木基礎 -->
+  <text x="70" y="145" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">はしご胴木基礎</text>
+  <circle cx="70" cy="180" r="20" fill="#fff" stroke="#333" stroke-width="1.5"/>
+  <circle cx="70" cy="180" r="16" fill="#e8f4f8" stroke="#333" stroke-width="0.5"/>
+  <!-- 胴木 -->
+  <rect x="40" y="196" width="60" height="6" fill="#8B4513" stroke="#333" stroke-width="0.5"/>
+  <rect x="50" y="202" width="8" height="14" fill="#8B4513" stroke="#333" stroke-width="0.5"/>
+  <rect x="68" y="202" width="8" height="14" fill="#8B4513" stroke="#333" stroke-width="0.5"/>
+  <rect x="82" y="202" width="8" height="14" fill="#8B4513" stroke="#333" stroke-width="0.5"/>
+  <text x="70" y="228" text-anchor="middle" font-size="7" fill="#333">はしご状</text>
+
+  <!-- 4. コンクリート基礎（布基礎） -->
+  <text x="210" y="145" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">コンクリート基礎</text>
+  <circle cx="210" cy="180" r="20" fill="#fff" stroke="#333" stroke-width="1.5"/>
+  <circle cx="210" cy="180" r="16" fill="#e8f4f8" stroke="#333" stroke-width="0.5"/>
+  <!-- コンクリート巻き -->
+  <path d="M185,195 L185,175 Q185,165 195,160 L225,160 Q235,165 235,175 L235,195 Z" fill="#bdc3c7" fill-opacity="0.5" stroke="#333" stroke-width="0.5"/>
+  <rect x="180" y="195" width="60" height="12" fill="#bdc3c7" stroke="#333" stroke-width="0.5"/>
+  <text x="210" y="204" text-anchor="middle" font-size="7" fill="#333">布基礎</text>
+
+  <!-- 地盤区分の注記 -->
+  <rect x="15" y="245" width="250" height="28" rx="3" fill="#f9fafb" stroke="#ccc" stroke-width="0.5"/>
+  <text x="140" y="258" text-anchor="middle" font-size="8" fill="#333">硬質地盤→砂基礎、普通土→ベットシート基礎</text>
+  <text x="140" y="269" text-anchor="middle" font-size="8" fill="#333">軟弱地盤→はしご胴木基礎、コンクリート基礎</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
+  <rect width="280" height="200" fill="white"/>
+
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#333">吊金具の例</text>
+
+  <!-- Main lifting hook body -->
+  <!-- Shackle body -->
+  <path d="M100,60 L100,120 Q100,150 130,150 Q160,150 160,120 L160,60" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+
+  <!-- Pin through shackle -->
+  <line x1="90" y1="60" x2="170" y2="60" stroke="#333" stroke-width="3"/>
+  <circle cx="90" cy="60" r="4" fill="#6b7280" stroke="#333" stroke-width="1"/>
+  <circle cx="170" cy="60" r="4" fill="#6b7280" stroke="#333" stroke-width="1"/>
+
+  <!-- Web connection plate (top) -->
+  <rect x="115" y="35" width="30" height="28" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+  <text x="130" y="52" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">ウェブ</text>
+
+  <!-- Connection to structure above -->
+  <line x1="130" y1="35" x2="130" y2="25" stroke="#333" stroke-width="1.5"/>
+  <line x1="115" y1="25" x2="145" y2="25" stroke="#333" stroke-width="2"/>
+
+  <!-- Labels -->
+  <text x="130" y="170" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#2563eb">シャックル</text>
+
+  <!-- Bolt holes on pin -->
+  <circle cx="100" cy="60" r="2" fill="white" stroke="#333" stroke-width="0.5"/>
+  <circle cx="160" cy="60" r="2" fill="white" stroke="#333" stroke-width="0.5"/>
+
+  <!-- Rib/flange plate -->
+  <rect x="85" y="38" width="15" height="25" fill="#dc2626" fill-opacity="0.2" stroke="#dc2626" stroke-width="1"/>
+  <rect x="160" y="38" width="15" height="25" fill="#dc2626" fill-opacity="0.2" stroke="#dc2626" stroke-width="1"/>
+  <text x="75" y="52" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#dc2626">リブ</text>
+  <text x="185" y="52" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#dc2626">リブ</text>
+
+  <!-- Dimension arrows -->
+  <line x1="95" y1="135" x2="165" y2="135" stroke="#6b7280" stroke-width="0.5"/>
+  <line x1="95" y1="130" x2="95" y2="140" stroke="#6b7280" stroke-width="0.5"/>
+  <line x1="165" y1="130" x2="165" y2="140" stroke="#6b7280" stroke-width="0.5"/>
+
+  <!-- Additional annotation -->
+  <text x="200" y="90" font-family="sans-serif" font-size="9" fill="#333">吊金具は本体構造物と</text>
+  <text x="200" y="103" font-family="sans-serif" font-size="9" fill="#333">吊具とのせん断面に</text>
+  <text x="200" y="116" font-family="sans-serif" font-size="9" fill="#333">十分な余裕を持たせる</text>
+
+  <!-- Pin label -->
+  <text x="130" y="75" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">ピン</text>
+
+  <!-- Arrow to shackle -->
+  <line x1="130" y1="158" x2="130" y2="148" stroke="#2563eb" stroke-width="1"/>
+  <polygon points="127,148 130,142 133,148" fill="#2563eb"/>
+</svg>

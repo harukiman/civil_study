@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
+  <!-- 砂防えん堤の構造概要 -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2563eb">砂防えん堤の構造概要</text>
+
+  <!-- Mountain slopes -->
+  <polygon points="10,160 60,40 90,55 90,160" fill="#059669" fill-opacity="0.1" stroke="#059669" stroke-width="0.5"/>
+  <polygon points="190,160 190,55 220,40 270,160" fill="#059669" fill-opacity="0.1" stroke="#059669" stroke-width="0.5"/>
+
+  <!-- えん堤 (dam body) - gravity type -->
+  <polygon points="100,55 105,45 175,45 180,55 190,160 90,160" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1.2"/>
+  <text x="140" y="110" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333">えん堤本体</text>
+  <text x="140" y="123" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#6b7280">（重力式コンクリート）</text>
+
+  <!-- 水通し (spillway notch at top) -->
+  <rect x="120" y="42" width="40" height="8" fill="#2563eb" fill-opacity="0.2" stroke="#2563eb" stroke-width="1"/>
+  <text x="140" y="38" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#2563eb">水通し</text>
+
+  <!-- Water overflow -->
+  <path d="M140,50 Q145,55 142,65 Q140,75 145,80" fill="none" stroke="#2563eb" stroke-width="1"/>
+
+  <!-- Upstream sediment deposit -->
+  <polygon points="90,160 95,100 100,85 130,70 170,70 180,85 185,100 190,160" fill="#f59e0b" fill-opacity="0.1" stroke="#f59e0b" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="140" y="140" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#f59e0b">堆砂域</text>
+
+  <!-- Ground line -->
+  <line x1="10" y1="160" x2="270" y2="160" stroke="#333" stroke-width="1"/>
+
+  <!-- Flow direction -->
+  <defs>
+    <marker id="arw7" markerWidth="5" markerHeight="4" refX="4" refY="2" orient="auto">
+      <path d="M0,0 L5,2 L0,4" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <text x="50" y="30" font-family="sans-serif" font-size="8" fill="#2563eb">上流側</text>
+  <text x="220" y="30" font-family="sans-serif" font-size="8" fill="#2563eb">下流側</text>
+
+  <!-- Height label -->
+  <line x1="195" y1="45" x2="195" y2="160" stroke="#dc2626" stroke-width="0.8"/>
+  <line x1="192" y1="45" x2="198" y2="45" stroke="#dc2626" stroke-width="0.5"/>
+  <line x1="192" y1="160" x2="198" y2="160" stroke="#dc2626" stroke-width="0.5"/>
+  <text x="205" y="105" font-family="sans-serif" font-size="8" fill="#dc2626">えん堤高</text>
+
+  <!-- Key features -->
+  <rect x="10" y="168" width="260" height="28" rx="3" fill="#f0f7ff" stroke="#2563eb" stroke-width="0.5"/>
+  <text x="140" y="180" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#333">砂防えん堤：土砂の流出を抑制し、河床の安定を図る砂防施設の主要構造物</text>
+  <text x="140" y="192" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#6b7280">15m以上のものは砂防ダムと呼ばれる</text>
+</svg>

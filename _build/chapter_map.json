@@ -1,0 +1,284 @@
+{
+  "chapters": [
+    {
+      "chapter_id": "01_dobokuippan",
+      "title": "土木一般",
+      "chapter_num": 1,
+      "page_range": [26, 56],
+      "photo_range": ["IMG_6206.JPG", "IMG_6236.JPG"],
+      "photo_count": 31,
+      "section_outline": [
+        {
+          "section_id": "01_01",
+          "title": "土工",
+          "page_range": [26, 35],
+          "subsections": [
+            "土の状態と土量変化率(土量換算係数)",
+            "土工作業と建設機械",
+            "盛土の施工",
+            "軟弱地盤対策",
+            "土質試験(原位置試験及びサウンディング試験)",
+            "法面工",
+            "建設発生土"
+          ]
+        },
+        {
+          "section_id": "01_02",
+          "title": "コンクリート",
+          "page_range": [36, 44],
+          "subsections": [
+            "コンクリートの材料・配合",
+            "コンクリートの施工(打設・締固め)",
+            "養生",
+            "鉄筋の加工・組立"
+          ]
+        },
+        {
+          "section_id": "01_02_ex",
+          "title": "例題演習(コンクリート)",
+          "page_range": [45, 47]
+        },
+        {
+          "section_id": "01_03",
+          "title": "基礎工",
+          "page_range": [48, 54],
+          "subsections": [
+            "既製杭の施工",
+            "場所打ち杭",
+            "直接基礎",
+            "ニューマチックケーソン",
+            "土留め工",
+            "地中連続壁"
+          ]
+        },
+        {
+          "section_id": "01_03_ex",
+          "title": "例題演習(基礎工)",
+          "page_range": [55, 56]
+        }
+      ]
+    },
+    {
+      "chapter_id": "02_sento_doboku",
+      "title": "専門土木",
+      "chapter_num": 2,
+      "page_range": [57, 243],
+      "photo_range": ["IMG_6237.JPG", "IMG_6422.JPG"],
+      "photo_count": 185,
+      "note": "各セクション末に例題演習ページあり。セクション境界はPhase 3で精緻化",
+      "section_outline": [
+        {
+          "section_id": "02_01",
+          "title": "鋼構造物",
+          "page_range": [57, 73],
+          "subsections": [
+            "鋼材の種類・力学的性質及び加工",
+            "鋼道路橋の架設",
+            "溶接(開先形状・溶接検査)",
+            "高力ボルト接合"
+          ]
+        },
+        {
+          "section_id": "02_02",
+          "title": "コンクリート構造物",
+          "page_range": [74, 86],
+          "subsections": [
+            "鉄筋コンクリート構造物の施工",
+            "プレストレストコンクリート",
+            "コンクリート構造物の劣化と調査",
+            "コンクリート構造物の補修・補強及び解体"
+          ]
+        },
+        {
+          "section_id": "02_03",
+          "title": "河川",
+          "page_range": [87, 102],
+          "subsections": [
+            "河川堤防の種類と構造",
+            "河川護岸",
+            "河川工事の施工"
+          ]
+        },
+        {
+          "section_id": "02_04",
+          "title": "ダム",
+          "page_range": [103, 120],
+          "subsections": [
+            "ダムの種類",
+            "コンクリートダムの施工",
+            "フィルダムの施工",
+            "基礎岩盤の掘削と処理"
+          ]
+        },
+        {
+          "section_id": "02_05",
+          "title": "道路・舗装",
+          "page_range": [121, 148],
+          "subsections": [
+            "アスファルト舗装道路",
+            "アスファルト舗装の施工",
+            "コンクリート舗装",
+            "舗装の補修"
+          ]
+        },
+        {
+          "section_id": "02_06",
+          "title": "トンネル",
+          "page_range": [149, 170],
+          "subsections": [
+            "山岳トンネルの施工",
+            "NATM工法",
+            "シールド工法",
+            "開削トンネル"
+          ],
+          "confidence": "approximate"
+        },
+        {
+          "section_id": "02_07",
+          "title": "海岸・港湾",
+          "page_range": [171, 195],
+          "subsections": [
+            "防波堤の種類と構造",
+            "港湾工事の施工",
+            "海岸保全施設"
+          ],
+          "confidence": "approximate"
+        },
+        {
+          "section_id": "02_08",
+          "title": "鉄道・地下構造物",
+          "page_range": [196, 215],
+          "subsections": [
+            "鉄道の軌道",
+            "鉄道営業線近接工事",
+            "地下構造物の施工"
+          ],
+          "confidence": "approximate"
+        },
+        {
+          "section_id": "02_09",
+          "title": "塗装・鋼構造物の防食",
+          "page_range": [216, 225],
+          "subsections": [
+            "塗装の施工",
+            "塗料の品質・管理"
+          ],
+          "confidence": "approximate"
+        },
+        {
+          "section_id": "02_10",
+          "title": "上下水道・推進工法・薬液注入工法等",
+          "page_range": [226, 243],
+          "subsections": [
+            "上下水道の施工",
+            "推進工法",
+            "薬液注入工法",
+            "地下埋設物の保安管理"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "03_houki",
+      "title": "法規",
+      "chapter_num": 3,
+      "page_range": [244, 303],
+      "photo_range": ["IMG_6423.JPG", "IMG_6481.JPG"],
+      "photo_count": 59,
+      "section_outline": [
+        {
+          "section_id": "03_01",
+          "title": "労働基準法",
+          "page_range": [244, 250]
+        },
+        {
+          "section_id": "03_02",
+          "title": "労働安全衛生法",
+          "page_range": [251, 262]
+        },
+        {
+          "section_id": "03_03",
+          "title": "建設業法",
+          "page_range": [263, 270]
+        },
+        {
+          "section_id": "03_04",
+          "title": "道路関係法",
+          "page_range": [271, 278]
+        },
+        {
+          "section_id": "03_05",
+          "title": "河川法",
+          "page_range": [279, 283],
+          "confidence": "approximate"
+        },
+        {
+          "section_id": "03_06",
+          "title": "建築基準法",
+          "page_range": [284, 286],
+          "confidence": "approximate"
+        },
+        {
+          "section_id": "03_07",
+          "title": "火薬類取締法",
+          "page_range": [287, 289],
+          "confidence": "approximate"
+        },
+        {
+          "section_id": "03_08",
+          "title": "騒音規制法",
+          "page_range": [290, 295]
+        },
+        {
+          "section_id": "03_09",
+          "title": "振動規制法",
+          "page_range": [296, 297]
+        },
+        {
+          "section_id": "03_10",
+          "title": "港則法・海洋汚染防止法・海上衝突予防法",
+          "page_range": [298, 303]
+        }
+      ]
+    },
+    {
+      "chapter_id": "04_kyoutsuu",
+      "title": "共通工学",
+      "chapter_num": 4,
+      "page_range": [304, 307],
+      "photo_range": ["IMG_6482.JPG", "IMG_6485.JPG"],
+      "photo_count": 4,
+      "note": "撮影枚数が少なく不完全な可能性あり",
+      "section_outline": [
+        {
+          "section_id": "04_01",
+          "title": "測量",
+          "page_range": [304, 307],
+          "subsections": [
+            "水準測量",
+            "トータルステーション(TS)",
+            "GNSS測量"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "05_seko_kanri",
+      "title": "施工管理法",
+      "chapter_num": 5,
+      "page_range": null,
+      "photo_range": null,
+      "photo_count": 0,
+      "note": "撮影漏れにより写真なし。テキスト記載の通り不完全"
+    }
+  ],
+  "summary": {
+    "total_pages": 282,
+    "total_photos": 280,
+    "unique_photos": 279,
+    "duplicate_photos": 1,
+    "spread_photos": 3,
+    "chapters_with_content": 4,
+    "chapters_missing": 1
+  }
+}

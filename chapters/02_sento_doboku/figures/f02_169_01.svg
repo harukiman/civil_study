@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">覆工コンクリートの打設範囲</text>
+
+  <!-- 左側：側壁部 -->
+  <text x="75" y="35" text-anchor="middle" font-size="10" font-weight="bold" fill="#2563eb">側壁部の打設</text>
+
+  <!-- トンネル断面 -->
+  <path d="M20,175 L20,85 Q20,40 75,40 Q130,40 130,85 L130,175" fill="#f3f4f6" stroke="#6b7280" stroke-width="1"/>
+
+  <!-- 側壁部（着色） -->
+  <rect x="20" y="105" width="15" height="70" fill="#2563eb" opacity="0.25" stroke="#2563eb" stroke-width="1"/>
+  <rect x="115" y="105" width="15" height="70" fill="#2563eb" opacity="0.25" stroke="#2563eb" stroke-width="1"/>
+  <text x="15" y="140" font-size="7" fill="#2563eb" transform="rotate(-90,15,140)">側壁(SL)</text>
+  <text x="140" y="140" font-size="7" fill="#2563eb" transform="rotate(90,140,140)">側壁(SL)</text>
+
+  <!-- アーチ部は未打設 -->
+  <text x="75" y="70" text-anchor="middle" font-size="8" fill="#6b7280">アーチ部</text>
+  <text x="75" y="80" text-anchor="middle" font-size="7" fill="#6b7280">(後打ち)</text>
+
+  <!-- 打設高さ -->
+  <line x1="6" y1="105" x2="14" y2="105" stroke="#dc2626" stroke-width="0.5"/>
+  <line x1="6" y1="175" x2="14" y2="175" stroke="#dc2626" stroke-width="0.5"/>
+  <line x1="10" y1="105" x2="10" y2="175" stroke="#dc2626" stroke-width="1"/>
+  <text x="5" y="145" font-size="6" fill="#dc2626" transform="rotate(-90,5,145)">SL高さ</text>
+
+  <!-- 右側：アーチ部 -->
+  <text x="210" y="35" text-anchor="middle" font-size="10" font-weight="bold" fill="#dc2626">アーチ部の打設</text>
+
+  <!-- トンネル断面 -->
+  <path d="M155,175 L155,85 Q155,40 210,40 Q265,40 265,85 L265,175" fill="#f3f4f6" stroke="#6b7280" stroke-width="1"/>
+
+  <!-- 側壁部（打設済み） -->
+  <rect x="155" y="105" width="15" height="70" fill="#d1d5db" stroke="#6b7280" stroke-width="0.5"/>
+  <rect x="250" y="105" width="15" height="70" fill="#d1d5db" stroke="#6b7280" stroke-width="0.5"/>
+
+  <!-- アーチ部（着色） -->
+  <path d="M155,105 L155,85 Q155,40 210,40 Q265,40 265,85 L265,105" fill="#dc2626" opacity="0.2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="210" y="78" text-anchor="middle" font-size="8" font-weight="bold" fill="#dc2626">アーチ部</text>
+  <text x="210" y="90" text-anchor="middle" font-size="7" fill="#dc2626">(後打ち)</text>
+
+  <!-- SL打設済みラベル -->
+  <text x="210" y="145" text-anchor="middle" font-size="7" fill="#6b7280">側壁打設済</text>
+
+  <!-- 打設順序の説明 -->
+  <rect x="15" y="185" width="250" height="30" rx="4" fill="#fff7ed" stroke="#f59e0b" stroke-width="0.5"/>
+  <text x="140" y="198" text-anchor="middle" font-size="8" fill="#333">打設順序: (1)側壁部 → (2)アーチ部</text>
+  <text x="140" y="210" text-anchor="middle" font-size="8" fill="#333">側壁は左右同時、アーチは中心に向かって打設</text>
+</svg>

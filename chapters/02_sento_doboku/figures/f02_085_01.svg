@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 240">
+  <!-- 鉄筋のフックの種類 -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2563eb">鉄筋のフックの種類</text>
+
+  <!-- 半円形フック (180度) -->
+  <g transform="translate(50, 55)">
+    <text x="0" y="-12" font-family="sans-serif" font-size="10" font-weight="bold" fill="#333">半円形フック</text>
+    <line x1="0" y1="0" x2="0" y2="50" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+    <path d="M0,0 A15,15 0 1,1 0,-30" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+    <line x1="0" y1="-30" x2="0" y2="-20" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+    <text x="20" y="-10" font-family="sans-serif" font-size="9" fill="#dc2626">180°</text>
+    <text x="-5" y="65" font-family="sans-serif" font-size="9" fill="#6b7280">4d以上</text>
+    <text x="-5" y="75" font-family="sans-serif" font-size="8" fill="#6b7280">かつ60mm以上</text>
+  </g>
+
+  <!-- 直角フック (90度) -->
+  <g transform="translate(150, 55)">
+    <text x="0" y="-12" font-family="sans-serif" font-size="10" font-weight="bold" fill="#333">直角フック</text>
+    <line x1="0" y1="0" x2="0" y2="50" stroke="#059669" stroke-width="3" stroke-linecap="round"/>
+    <path d="M0,0 A12,12 0 0,1 12,-12" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round"/>
+    <line x1="12" y1="-12" x2="40" y2="-12" stroke="#059669" stroke-width="3" stroke-linecap="round"/>
+    <text x="15" y="-20" font-family="sans-serif" font-size="9" fill="#dc2626">90°</text>
+    <text x="15" y="5" font-family="sans-serif" font-size="9" fill="#6b7280">6d以上</text>
+    <text x="15" y="15" font-family="sans-serif" font-size="8" fill="#6b7280">かつ60mm以上</text>
+  </g>
+
+  <!-- 鋭角フック (135度) -->
+  <g transform="translate(50, 170)">
+    <text x="0" y="-12" font-family="sans-serif" font-size="10" font-weight="bold" fill="#333">鋭角フック</text>
+    <line x1="0" y1="0" x2="0" y2="50" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+    <path d="M0,0 A12,12 0 0,1 8,-9" fill="none" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+    <line x1="8" y1="-9" x2="25" y2="-35" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+    <text x="20" y="-10" font-family="sans-serif" font-size="9" fill="#dc2626">135°</text>
+    <text x="-5" y="65" font-family="sans-serif" font-size="9" fill="#6b7280">4d以上</text>
+    <text x="-5" y="75" font-family="sans-serif" font-size="8" fill="#6b7280">かつ60mm以上</text>
+  </g>
+
+  <!-- Table of values -->
+  <g transform="translate(130, 150)">
+    <text x="0" y="0" font-family="sans-serif" font-size="10" font-weight="bold" fill="#333">曲げ内半径の基準</text>
+    <rect x="0" y="8" width="130" height="18" fill="#2563eb" stroke="#333" stroke-width="0.5"/>
+    <text x="35" y="21" text-anchor="middle" font-family="sans-serif" font-size="8" fill="white">鉄筋の種類</text>
+    <text x="100" y="21" text-anchor="middle" font-family="sans-serif" font-size="8" fill="white">曲げ内半径</text>
+    <rect x="0" y="26" width="70" height="16" fill="#f0f0f0" stroke="#333" stroke-width="0.5"/>
+    <rect x="70" y="26" width="60" height="16" fill="#f0f0f0" stroke="#333" stroke-width="0.5"/>
+    <text x="35" y="37" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#333">SR235</text>
+    <text x="100" y="37" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#333">2d</text>
+    <rect x="0" y="42" width="70" height="16" fill="white" stroke="#333" stroke-width="0.5"/>
+    <rect x="70" y="42" width="60" height="16" fill="white" stroke="#333" stroke-width="0.5"/>
+    <text x="35" y="53" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#333">SD295A,B</text>
+    <text x="100" y="53" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#333">2.5d</text>
+    <rect x="0" y="58" width="70" height="16" fill="#f0f0f0" stroke="#333" stroke-width="0.5"/>
+    <rect x="70" y="58" width="60" height="16" fill="#f0f0f0" stroke="#333" stroke-width="0.5"/>
+    <text x="35" y="69" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#333">SD345</text>
+    <text x="100" y="69" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#333">2.5d</text>
+  </g>
+</svg>

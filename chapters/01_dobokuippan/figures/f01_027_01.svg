@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 320">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#333">建設機械の種類</text>
+
+  <!-- ブルドーザ -->
+  <g transform="translate(10,25)">
+    <rect x="0" y="0" width="120" height="70" fill="#fff8f0" stroke="#d4a574" stroke-width="1" rx="3"/>
+    <!-- Body -->
+    <rect x="30" y="20" width="50" height="22" fill="#f59e0b" rx="2"/>
+    <rect x="25" y="30" width="10" height="12" fill="#f59e0b"/>
+    <!-- Blade -->
+    <rect x="15" y="22" width="5" height="24" fill="#6b7280" rx="1"/>
+    <!-- Tracks -->
+    <rect x="28" y="42" width="55" height="8" fill="#444" rx="3"/>
+    <text x="60" y="64" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333" font-weight="bold">ブルドーザ</text>
+  </g>
+
+  <!-- スクレープドーザ -->
+  <g transform="translate(145,25)">
+    <rect x="0" y="0" width="125" height="70" fill="#fff8f0" stroke="#d4a574" stroke-width="1" rx="3"/>
+    <rect x="30" y="18" width="55" height="20" fill="#f59e0b" rx="2"/>
+    <rect x="22" y="28" width="15" height="14" fill="#f59e0b"/>
+    <path d="M22,42 L18,38 L18,30 L22,28" fill="#6b7280"/>
+    <rect x="28" y="40" width="60" height="8" fill="#444" rx="3"/>
+    <text x="62" y="64" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333" font-weight="bold">スクレープドーザ</text>
+  </g>
+
+  <!-- 被牽引式スクレーパ -->
+  <g transform="translate(10,100)">
+    <rect x="0" y="0" width="120" height="70" fill="#fff8f0" stroke="#d4a574" stroke-width="1" rx="3"/>
+    <!-- Tractor -->
+    <rect x="15" y="18" width="25" height="18" fill="#f59e0b" rx="2"/>
+    <rect x="13" y="36" width="30" height="7" fill="#444" rx="3"/>
+    <!-- Scraper bowl -->
+    <line x1="40" y1="27" x2="50" y2="27" stroke="#6b7280" stroke-width="1.5"/>
+    <path d="M50,20 L80,20 L80,38 L50,38 Z" fill="#f59e0b" stroke="#d4a574"/>
+    <circle cx="85" cy="38" r="5" fill="#444"/>
+    <text x="60" y="64" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#333" font-weight="bold">被牽引式スクレーパ</text>
+  </g>
+
+  <!-- 自走式スクレーパ -->
+  <g transform="translate(145,100)">
+    <rect x="0" y="0" width="125" height="70" fill="#fff8f0" stroke="#d4a574" stroke-width="1" rx="3"/>
+    <rect x="15" y="18" width="30" height="18" fill="#f59e0b" rx="2"/>
+    <path d="M45,20 L85,20 L85,38 L45,38 Z" fill="#f59e0b" stroke="#d4a574"/>
+    <circle cx="25" cy="40" r="5" fill="#444"/>
+    <circle cx="90" cy="38" r="5" fill="#444"/>
+    <text x="62" y="64" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#333" font-weight="bold">自走式スクレーパ</text>
+  </g>
+
+  <!-- ショベル系掘削機（バックホウ） -->
+  <g transform="translate(10,175)">
+    <rect x="0" y="0" width="120" height="80" fill="#fff8f0" stroke="#d4a574" stroke-width="1" rx="3"/>
+    <!-- Body -->
+    <rect x="35" y="35" width="40" height="16" fill="#f59e0b" rx="2"/>
+    <!-- Cab -->
+    <rect x="55" y="25" width="18" height="15" fill="#87CEEB" stroke="#f59e0b" rx="1"/>
+    <!-- Tracks -->
+    <rect x="30" y="51" width="50" height="8" fill="#444" rx="3"/>
+    <!-- Boom & arm -->
+    <line x1="50" y1="32" x2="30" y2="15" stroke="#f59e0b" stroke-width="3"/>
+    <line x1="30" y1="15" x2="18" y2="35" stroke="#f59e0b" stroke-width="2.5"/>
+    <!-- Bucket -->
+    <path d="M14,35 L22,35 L24,45 L12,45 Z" fill="#6b7280"/>
+    <text x="60" y="72" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#333" font-weight="bold">ショベル系掘削機</text>
+  </g>
+
+  <!-- ダンプトラック -->
+  <g transform="translate(145,175)">
+    <rect x="0" y="0" width="125" height="80" fill="#fff8f0" stroke="#d4a574" stroke-width="1" rx="3"/>
+    <!-- Cab -->
+    <rect x="70" y="22" width="22" height="20" fill="#87CEEB" stroke="#6b7280" rx="2"/>
+    <!-- Body/bed -->
+    <rect x="18" y="20" width="55" height="22" fill="#6b7280" rx="1"/>
+    <!-- Wheels -->
+    <circle cx="30" cy="48" r="6" fill="#444"/>
+    <circle cx="50" cy="48" r="6" fill="#444"/>
+    <circle cx="80" cy="48" r="6" fill="#444"/>
+    <!-- Chassis -->
+    <line x1="18" y1="45" x2="92" y2="45" stroke="#555" stroke-width="2"/>
+    <text x="62" y="72" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333" font-weight="bold">ダンプトラック</text>
+  </g>
+
+  <!-- Distance table -->
+  <rect x="10" y="262" width="260" height="54" fill="#f8f8f8" stroke="#ddd" stroke-width="1" rx="3"/>
+  <text x="140" y="277" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#333">運搬距離の目安</text>
+  <text x="20" y="292" font-family="sans-serif" font-size="8" fill="#555">ブルドーザ: 60m以下 | スクレープドーザ: 40~250m</text>
+  <text x="20" y="304" font-family="sans-serif" font-size="8" fill="#555">被牽引式: 60~400m | 自走式: 200~1,200m</text>
+  <text x="20" y="316" font-family="sans-serif" font-size="8" fill="#555">ショベル+ダンプ: 100m以上</text>
+</svg>

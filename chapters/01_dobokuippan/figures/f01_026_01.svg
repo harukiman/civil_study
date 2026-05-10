@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <defs>
+    <pattern id="soil" patternUnits="userSpaceOnUse" width="6" height="6">
+      <circle cx="2" cy="2" r="1" fill="#8B7355"/>
+      <circle cx="5" cy="5" r="0.8" fill="#8B7355"/>
+    </pattern>
+  </defs>
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#333">土の状態と土量変化率</text>
+
+  <!-- 地山 (Natural ground) -->
+  <rect x="15" y="35" width="65" height="55" fill="#D2B48C" stroke="#8B7355" stroke-width="1.5" rx="2"/>
+  <text x="47" y="60" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333">地山</text>
+  <text x="47" y="75" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#555">V = 1</text>
+
+  <!-- ほぐした土 (Loosened soil) - larger -->
+  <rect x="105" y="28" width="75" height="65" fill="#E8D5B7" stroke="#8B7355" stroke-width="1.5" rx="2"/>
+  <text x="142" y="55" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333">ほぐした土</text>
+  <text x="142" y="72" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#555">V = L</text>
+  <text x="142" y="85" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#dc2626">(L &gt; 1)</text>
+
+  <!-- 締固めた土 (Compacted soil) - smaller -->
+  <rect x="205" y="45" width="60" height="45" fill="#A0855B" stroke="#8B7355" stroke-width="1.5" rx="2"/>
+  <text x="235" y="64" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#fff">締固めた土</text>
+  <text x="235" y="78" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#fff">V = C</text>
+  <text x="235" y="88" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#ffe0e0">(C &lt; 1)</text>
+
+  <!-- Arrows -->
+  <path d="M 82 60 L 103 55" stroke="#2563eb" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 182 65 L 203 65" stroke="#2563eb" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <!-- Labels on arrows -->
+  <text x="92" y="50" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#2563eb">掘削</text>
+  <text x="192" y="58" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#2563eb">締固め</text>
+
+  <!-- Formula section -->
+  <line x1="10" y1="108" x2="270" y2="108" stroke="#ccc" stroke-width="0.5"/>
+  <text x="140" y="122" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#333">土量変化率（土量換算係数）</text>
+
+  <!-- L formula -->
+  <text x="20" y="142" font-family="sans-serif" font-size="10" fill="#2563eb" font-weight="bold">L (ほぐし率)</text>
+  <text x="20" y="156" font-family="sans-serif" font-size="10" fill="#333">= ほぐした土量 / 地山の土量</text>
+
+  <!-- C formula -->
+  <text x="20" y="176" font-family="sans-serif" font-size="10" fill="#059669" font-weight="bold">C (締固め率)</text>
+  <text x="20" y="190" font-family="sans-serif" font-size="10" fill="#333">= 締固めた土量 / 地山の土量</text>
+
+  <!-- Conversion table -->
+  <rect x="10" y="200" width="260" height="16" fill="#f0f0f0" rx="2"/>
+  <text x="140" y="212" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#dc2626" font-weight="bold">※ L, Cは常に地山を1とした場合の関係を理解する</text>
+</svg>

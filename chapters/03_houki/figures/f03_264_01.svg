@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" font-family="sans-serif">
+  <!-- 建設業の許可が不要な工事 -->
+  <text x="140" y="18" text-anchor="middle" font-size="12" fill="#333" font-weight="bold">建設業の許可が不要な工事</text>
+
+  <!-- 家のイラスト -->
+  <polygon points="140,45 100,75 180,75" fill="#dc2626" stroke="#333" stroke-width="1"/>
+  <rect x="110" y="75" width="60" height="45" fill="#fef3c7" stroke="#333" stroke-width="1"/>
+  <rect x="128" y="90" width="14" height="20" fill="#6b7280" stroke="#333" stroke-width="0.5"/>
+  <rect x="114" y="82" width="12" height="12" fill="#dbeafe" stroke="#333" stroke-width="0.5"/>
+  <rect x="154" y="82" width="12" height="12" fill="#dbeafe" stroke="#333" stroke-width="0.5"/>
+
+  <!-- 地面 -->
+  <line x1="80" y1="120" x2="200" y2="120" stroke="#059669" stroke-width="2"/>
+
+  <!-- 不要条件1：建築一式 -->
+  <rect x="10" y="135" width="125" height="38" rx="5" fill="#2563eb"/>
+  <text x="72" y="152" text-anchor="middle" font-size="10" fill="#fff" font-weight="bold">建築一式工事</text>
+  <text x="72" y="166" text-anchor="middle" font-size="10" fill="#fff">1,500万円未満</text>
+
+  <!-- 不要条件2：その他 -->
+  <rect x="145" y="135" width="125" height="38" rx="5" fill="#059669"/>
+  <text x="207" y="152" text-anchor="middle" font-size="10" fill="#fff" font-weight="bold">その他の工事</text>
+  <text x="207" y="166" text-anchor="middle" font-size="10" fill="#fff">500万円未満</text>
+
+  <!-- または -->
+  <rect x="85" y="180" width="110" height="30" rx="5" fill="#fff" stroke="#f59e0b" stroke-width="2"/>
+  <text x="140" y="194" text-anchor="middle" font-size="9" fill="#333">建築一式で延べ面積</text>
+  <text x="140" y="206" text-anchor="middle" font-size="10" fill="#dc2626" font-weight="bold">150m&#178;未満の木造住宅</text>
+
+  <!-- バツ印 -->
+  <text x="32" y="55" font-size="22" fill="#dc2626" font-weight="bold">&#10007;</text>
+  <text x="30" y="72" font-size="9" fill="#dc2626">許可不要</text>
+</svg>

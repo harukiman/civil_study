@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
+  <rect width="280" height="200" fill="white"/>
+
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#333">接合母材の厚さが異なる場合の処理（図1）</text>
+  <text x="140" y="30" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#2563eb">フィラー（填材）を用いる方法</text>
+
+  <!-- Thick member (left) -->
+  <rect x="30" y="60" width="110" height="50" fill="#6b7280" fill-opacity="0.4" stroke="#333" stroke-width="1.5"/>
+  <text x="85" y="90" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333">厚い部材</text>
+
+  <!-- Thin member (right) -->
+  <rect x="140" y="72" width="110" height="26" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1.5"/>
+  <text x="195" y="90" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333">薄い部材</text>
+
+  <!-- Filler plate on top of thin member -->
+  <rect x="140" y="60" width="60" height="12" fill="#f59e0b" fill-opacity="0.4" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="170" y="55" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#f59e0b">フィラー</text>
+
+  <!-- Top gusset/splice plate -->
+  <rect x="95" y="44" width="100" height="16" fill="#2563eb" fill-opacity="0.2" stroke="#2563eb" stroke-width="1"/>
+  <text x="145" y="42" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#2563eb">当て板（ガセット）</text>
+
+  <!-- Bottom gusset plate -->
+  <rect x="95" y="98" width="100" height="16" fill="#2563eb" fill-opacity="0.2" stroke="#2563eb" stroke-width="1"/>
+
+  <!-- Bolts -->
+  <rect x="110" y="40" width="6" height="78" fill="#6b7280" stroke="#333" stroke-width="0.5"/>
+  <rect x="106" y="37" width="14" height="5" fill="#333"/>
+  <rect x="106" y="116" width="14" height="5" fill="#333"/>
+
+  <rect x="170" y="40" width="6" height="78" fill="#6b7280" stroke="#333" stroke-width="0.5"/>
+  <rect x="166" y="37" width="14" height="5" fill="#333"/>
+  <rect x="166" y="116" width="14" height="5" fill="#333"/>
+
+  <!-- Dimension annotations -->
+  <!-- Thick side -->
+  <line x1="25" y1="60" x2="25" y2="110" stroke="#dc2626" stroke-width="0.8"/>
+  <line x1="22" y1="60" x2="28" y2="60" stroke="#dc2626" stroke-width="0.8"/>
+  <line x1="22" y1="110" x2="28" y2="110" stroke="#dc2626" stroke-width="0.8"/>
+  <text x="18" y="88" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#dc2626" transform="rotate(-90,18,88)">厚い</text>
+
+  <!-- Thin side -->
+  <line x1="255" y1="72" x2="255" y2="98" stroke="#dc2626" stroke-width="0.8"/>
+  <line x1="252" y1="72" x2="258" y2="72" stroke="#dc2626" stroke-width="0.8"/>
+  <line x1="252" y1="98" x2="258" y2="98" stroke="#dc2626" stroke-width="0.8"/>
+  <text x="265" y="88" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#dc2626" transform="rotate(-90,265,88)">薄い</text>
+
+  <!-- Note -->
+  <text x="140" y="145" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">フィラーで接合厚さを揃える</text>
+  <text x="140" y="160" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#dc2626">フィラーは2枚以上重ねて用いてはならない</text>
+</svg>

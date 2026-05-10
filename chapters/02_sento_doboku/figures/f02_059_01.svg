@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <!-- Background -->
+  <rect width="280" height="220" fill="white"/>
+
+  <!-- Title -->
+  <text x="140" y="18" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#333">応力―ひずみ曲線</text>
+
+  <!-- Axes -->
+  <line x1="45" y1="195" x2="45" y2="30" stroke="#333" stroke-width="1.5"/>
+  <line x1="45" y1="195" x2="265" y2="195" stroke="#333" stroke-width="1.5"/>
+
+  <!-- Axis arrows -->
+  <polygon points="45,30 42,38 48,38" fill="#333"/>
+  <polygon points="265,195 257,192 257,198" fill="#333"/>
+
+  <!-- Axis labels -->
+  <text x="25" y="110" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#333" transform="rotate(-90,25,110)">応力 (σ)</text>
+  <text x="155" y="215" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#333">ひずみ (ε)</text>
+
+  <!-- Stress-strain curve for mild steel (SS400) -->
+  <!-- Elastic region -->
+  <path d="M45,195 L80,105" stroke="#dc2626" stroke-width="2" fill="none"/>
+  <!-- Yield plateau -->
+  <path d="M80,105 L82,100 L84,108 L88,100 L92,108 L100,105 L120,105" stroke="#dc2626" stroke-width="2" fill="none"/>
+  <!-- Strain hardening -->
+  <path d="M120,105 Q160,50 195,55" stroke="#dc2626" stroke-width="2" fill="none"/>
+  <!-- Necking and fracture -->
+  <path d="M195,55 Q210,53 215,55 Q230,65 240,80" stroke="#dc2626" stroke-width="2" fill="none"/>
+
+  <!-- Fracture point X -->
+  <text x="242" y="78" font-family="sans-serif" font-size="12" fill="#dc2626" font-weight="bold">×</text>
+
+  <!-- Dashed lines for key points -->
+  <!-- Upper yield point -->
+  <line x1="45" y1="100" x2="82" y2="100" stroke="#6b7280" stroke-width="0.7" stroke-dasharray="3,2"/>
+  <text x="10" y="103" font-family="sans-serif" font-size="9" fill="#333">上降伏点</text>
+
+  <!-- Lower yield point -->
+  <line x1="45" y1="108" x2="84" y2="108" stroke="#6b7280" stroke-width="0.7" stroke-dasharray="3,2"/>
+  <text x="10" y="116" font-family="sans-serif" font-size="9" fill="#333">下降伏点</text>
+
+  <!-- Tensile strength -->
+  <line x1="45" y1="53" x2="215" y2="53" stroke="#6b7280" stroke-width="0.7" stroke-dasharray="3,2"/>
+  <text x="10" y="56" font-family="sans-serif" font-size="9" fill="#333">引張強さ</text>
+
+  <!-- Region labels -->
+  <text x="58" y="170" font-family="sans-serif" font-size="9" fill="#2563eb">弾性域</text>
+  <text x="95" y="130" font-family="sans-serif" font-size="9" fill="#2563eb">降伏棚</text>
+  <text x="145" y="85" font-family="sans-serif" font-size="9" fill="#2563eb">ひずみ硬化</text>
+  <text x="218" y="100" font-family="sans-serif" font-size="9" fill="#2563eb">破断</text>
+
+  <!-- Proportional limit line (extended) -->
+  <line x1="45" y1="195" x2="120" y2="75" stroke="#6b7280" stroke-width="0.5" stroke-dasharray="4,3"/>
+
+  <!-- Note -->
+  <text x="140" y="42" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#6b7280">（軟鋼 SS400 の例）</text>
+</svg>

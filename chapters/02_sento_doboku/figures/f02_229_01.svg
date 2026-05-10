@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" font-family="sans-serif">
+  <text x="140" y="14" text-anchor="middle" font-size="10" font-weight="bold" fill="#333">管渠の合流する場合の中心交角と曲線半径</text>
+
+  <!-- 左図：Y字合流 -->
+  <text x="80" y="38" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">合流角度</text>
+
+  <!-- 本管（垂直方向） -->
+  <line x1="80" y1="50" x2="80" y2="150" stroke="#333" stroke-width="3"/>
+  <text x="92" y="145" font-size="8" fill="#333">本管</text>
+
+  <!-- 合流管（斜め） -->
+  <line x1="80" y1="80" x2="40" y2="50" stroke="#2563eb" stroke-width="3"/>
+  <text x="30" y="48" font-size="8" fill="#2563eb">支管</text>
+
+  <!-- 角度表示 -->
+  <path d="M80,95 A15,15 0 0,0 68,83" fill="none" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="60" y="100" font-size="9" fill="#dc2626" font-weight="bold">θ</text>
+
+  <!-- 右図：曲線合流 -->
+  <text x="200" y="38" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">曲線半径</text>
+
+  <!-- 本管 -->
+  <line x1="200" y1="60" x2="200" y2="150" stroke="#333" stroke-width="3"/>
+
+  <!-- 合流管（曲線で接続） -->
+  <path d="M160,50 Q160,90 200,90" fill="none" stroke="#2563eb" stroke-width="3"/>
+
+  <!-- 曲線半径 R -->
+  <line x1="160" y1="90" x2="200" y2="90" stroke="#dc2626" stroke-width="0.8" stroke-dasharray="3,2"/>
+  <text x="180" y="85" text-anchor="middle" font-size="9" fill="#dc2626" font-weight="bold">R</text>
+
+  <!-- R >= 内径の5倍以上 -->
+  <rect x="20" y="165" width="240" height="40" rx="3" fill="#fee2e2" stroke="#dc2626" stroke-width="0.5"/>
+  <text x="140" y="180" text-anchor="middle" font-size="9" fill="#333">合流する場合の中心交角：60度以下</text>
+  <text x="140" y="195" text-anchor="middle" font-size="9" fill="#dc2626" font-weight="bold">曲線半径 R ≧ 内径の5倍以上</text>
+</svg>

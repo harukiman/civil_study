@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" font-family="sans-serif">
+  <!-- Title -->
+  <text x="140" y="15" text-anchor="middle" font-size="11" font-weight="bold" fill="#2563eb">ウェルポイント工法計画図</text>
+
+  <defs>
+    <marker id="arr3" markerWidth="6" markerHeight="4" refX="5" refY="2" orient="auto">
+      <path d="M0,0 L6,2 L0,4" fill="#333"/>
+    </marker>
+    <marker id="arr3b" markerWidth="6" markerHeight="4" refX="5" refY="2" orient="auto">
+      <path d="M0,0 L6,2 L0,4" fill="#2563eb"/>
+    </marker>
+    <pattern id="ground3" patternUnits="userSpaceOnUse" width="8" height="8">
+      <line x1="0" y1="8" x2="8" y2="0" stroke="#6b7280" stroke-width="0.5"/>
+    </pattern>
+    <pattern id="water3" patternUnits="userSpaceOnUse" width="10" height="6">
+      <path d="M0,3 Q2.5,1 5,3 Q7.5,5 10,3" fill="none" stroke="#2563eb" stroke-width="0.4" opacity="0.4"/>
+    </pattern>
+  </defs>
+
+  <!-- ====== Top: Cross-section diagram ====== -->
+  <text x="140" y="30" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">断面図</text>
+
+  <!-- Ground surface -->
+  <line x1="15" y1="55" x2="265" y2="55" stroke="#6b7280" stroke-width="1.2"/>
+  <rect x="15" y="48" width="250" height="7" fill="url(#ground3)" opacity="0.4"/>
+
+  <!-- Soil body -->
+  <rect x="15" y="55" width="250" height="85" fill="#f5f0e0" stroke="none"/>
+
+  <!-- Original water table (before dewatering) -->
+  <path d="M15,80 Q70,78 140,80 Q210,82 265,80" fill="none" stroke="#2563eb" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="268" y="78" font-size="7" fill="#2563eb" text-anchor="end">元の地下水位</text>
+
+  <!-- Lowered water table (after dewatering) - curved down in center -->
+  <path d="M15,80 Q50,82 80,100 Q140,125 200,100 Q230,82 265,80" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="140" y="133" text-anchor="middle" font-size="7" fill="#2563eb">低下した地下水位</text>
+
+  <!-- Water zone (below lowered water table) -->
+  <path d="M15,80 Q50,82 80,100 Q140,125 200,100 Q230,82 265,80 L265,140 L15,140 Z" fill="url(#water3)" opacity="0.3"/>
+
+  <!-- Trench in center -->
+  <rect x="105" y="55" width="70" height="55" fill="#fff" stroke="#333" stroke-width="1"/>
+  <text x="140" y="85" text-anchor="middle" font-size="8" fill="#333">掘削部</text>
+
+  <!-- Well points (left side) -->
+  <g>
+    <line x1="80" y1="40" x2="80" y2="120" stroke="#059669" stroke-width="2"/>
+    <circle cx="80" cy="120" r="3" fill="#059669"/>
+    <text x="80" y="37" text-anchor="middle" font-size="6" fill="#059669">WP</text>
+    <!-- Strainer -->
+    <line x1="78" y1="105" x2="82" y2="105" stroke="#059669" stroke-width="0.5"/>
+    <line x1="78" y1="110" x2="82" y2="110" stroke="#059669" stroke-width="0.5"/>
+    <line x1="78" y1="115" x2="82" y2="115" stroke="#059669" stroke-width="0.5"/>
+  </g>
+
+  <!-- Well points (right side) -->
+  <g>
+    <line x1="200" y1="40" x2="200" y2="120" stroke="#059669" stroke-width="2"/>
+    <circle cx="200" cy="120" r="3" fill="#059669"/>
+    <text x="200" y="37" text-anchor="middle" font-size="6" fill="#059669">WP</text>
+    <line x1="198" y1="105" x2="202" y2="105" stroke="#059669" stroke-width="0.5"/>
+    <line x1="198" y1="110" x2="202" y2="110" stroke="#059669" stroke-width="0.5"/>
+    <line x1="198" y1="115" x2="202" y2="115" stroke="#059669" stroke-width="0.5"/>
+  </g>
+
+  <!-- Header pipe (horizontal at top connecting WPs) -->
+  <rect x="40" y="42" width="90" height="4" rx="2" fill="#059669" stroke="#047857" stroke-width="0.5"/>
+  <rect x="150" y="42" width="90" height="4" rx="2" fill="#059669" stroke="#047857" stroke-width="0.5"/>
+
+  <!-- Pump -->
+  <rect x="30" y="35" width="16" height="16" rx="2" fill="#dc2626" stroke="#991b1b" stroke-width="0.8"/>
+  <text x="38" y="46" text-anchor="middle" font-size="5" fill="#fff">P</text>
+  <text x="38" y="31" text-anchor="middle" font-size="7" fill="#dc2626">ポンプ</text>
+
+  <!-- Discharge arrow from pump -->
+  <line x1="30" y1="43" x2="18" y2="43" stroke="#2563eb" stroke-width="1.2" marker-end="url(#arr3b)"/>
+  <text x="15" y="40" text-anchor="end" font-size="6" fill="#2563eb">排水</text>
+
+  <!-- Header pipe label -->
+  <text x="140" y="41" text-anchor="middle" font-size="7" fill="#059669">ヘッダーパイプ</text>
+
+  <!-- Depth dimensions -->
+  <line x1="270" y1="55" x2="270" y2="80" stroke="#333" stroke-width="0.5"/>
+  <text x="275" y="70" font-size="6" fill="#333">0.5m</text>
+  <line x1="270" y1="80" x2="270" y2="120" stroke="#333" stroke-width="0.5"/>
+
+  <!-- Spacing dimension -->
+  <line x1="80" y1="145" x2="200" y2="145" stroke="#333" stroke-width="0.5" marker-start="url(#arr3)" marker-end="url(#arr3)"/>
+  <text x="140" y="153" text-anchor="middle" font-size="7" fill="#333">WP間隔 1.0〜2.0m</text>
+
+  <!-- ====== Bottom: Plan view ====== -->
+  <text x="140" y="172" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">平面図</text>
+
+  <!-- Excavation area (rectangle) -->
+  <rect x="80" y="180" width="120" height="50" fill="#fff" stroke="#333" stroke-width="1.2"/>
+  <text x="140" y="208" text-anchor="middle" font-size="8" fill="#333">掘削範囲</text>
+
+  <!-- Well points around perimeter -->
+  <!-- Top row -->
+  <circle cx="90" cy="178" r="2.5" fill="#059669"/>
+  <circle cx="110" cy="178" r="2.5" fill="#059669"/>
+  <circle cx="130" cy="178" r="2.5" fill="#059669"/>
+  <circle cx="150" cy="178" r="2.5" fill="#059669"/>
+  <circle cx="170" cy="178" r="2.5" fill="#059669"/>
+  <circle cx="190" cy="178" r="2.5" fill="#059669"/>
+  <!-- Bottom row -->
+  <circle cx="90" cy="232" r="2.5" fill="#059669"/>
+  <circle cx="110" cy="232" r="2.5" fill="#059669"/>
+  <circle cx="130" cy="232" r="2.5" fill="#059669"/>
+  <circle cx="150" cy="232" r="2.5" fill="#059669"/>
+  <circle cx="170" cy="232" r="2.5" fill="#059669"/>
+  <circle cx="190" cy="232" r="2.5" fill="#059669"/>
+
+  <!-- Header pipe lines (plan) -->
+  <line x1="85" y1="178" x2="195" y2="178" stroke="#059669" stroke-width="1.5"/>
+  <line x1="85" y1="232" x2="195" y2="232" stroke="#059669" stroke-width="1.5"/>
+
+  <!-- Pump (plan) -->
+  <rect x="60" y="175" width="10" height="8" rx="1" fill="#dc2626" stroke="#991b1b" stroke-width="0.5"/>
+  <text x="65" y="181" text-anchor="middle" font-size="5" fill="#fff">P</text>
+  <line x1="70" y1="179" x2="85" y2="179" stroke="#059669" stroke-width="1"/>
+
+  <rect x="60" y="229" width="10" height="8" rx="1" fill="#dc2626" stroke="#991b1b" stroke-width="0.5"/>
+  <text x="65" y="235" text-anchor="middle" font-size="5" fill="#fff">P</text>
+  <line x1="70" y1="233" x2="85" y2="233" stroke="#059669" stroke-width="1"/>
+
+  <!-- Legend -->
+  <circle cx="220" cy="185" r="2.5" fill="#059669"/>
+  <text x="226" y="188" font-size="7" fill="#333">ウェルポイント</text>
+  <rect x="217" y="195" width="6" height="6" rx="1" fill="#dc2626"/>
+  <text x="226" y="201" font-size="7" fill="#333">ポンプ</text>
+
+  <!-- WP spacing note -->
+  <text x="140" y="252" text-anchor="middle" font-size="8" fill="#6b7280">※WPは掘削範囲から0.5〜1.0m離して配置</text>
+</svg>

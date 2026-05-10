@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">フォアポーリングの施工図</text>
+
+  <!-- 地山 -->
+  <path d="M10,170 L10,60 Q10,20 140,20 Q270,20 270,60 L270,170" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1"/>
+
+  <!-- トンネル断面（掘削済み部分） -->
+  <path d="M40,165 L40,75 Q40,35 140,35 Q240,35 240,75 L240,165" fill="#fff" stroke="#6b7280" stroke-width="1.5"/>
+
+  <!-- 切羽（前方の面） -->
+  <path d="M100,165 L100,80 Q100,50 140,50 Q180,50 180,80 L180,165" fill="#d1d5db" stroke="#333" stroke-width="1.5"/>
+  <text x="140" y="115" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">切羽</text>
+
+  <!-- フォアポーリング（鋼管・鋼棒を斜め上方に打設） -->
+  <line x1="100" y1="55" x2="50" y2="35" stroke="#dc2626" stroke-width="2"/>
+  <line x1="120" y1="50" x2="70" y2="25" stroke="#dc2626" stroke-width="2"/>
+  <line x1="140" y1="48" x2="100" y2="22" stroke="#dc2626" stroke-width="2"/>
+  <line x1="160" y1="50" x2="210" y2="25" stroke="#dc2626" stroke-width="2"/>
+  <line x1="180" y1="55" x2="230" y2="35" stroke="#dc2626" stroke-width="2"/>
+
+  <!-- フォアポーリングの先端プレート -->
+  <circle cx="50" cy="35" r="2" fill="#dc2626"/>
+  <circle cx="70" cy="25" r="2" fill="#dc2626"/>
+  <circle cx="100" cy="22" r="2" fill="#dc2626"/>
+  <circle cx="210" cy="25" r="2" fill="#dc2626"/>
+  <circle cx="230" cy="35" r="2" fill="#dc2626"/>
+
+  <!-- ラベル -->
+  <line x1="105" y1="22" x2="130" y2="14" stroke="#dc2626" stroke-width="0.5"/>
+  <text x="155" y="14" font-size="8" fill="#dc2626">フォアポーリング</text>
+
+  <!-- 長さ寸法 -->
+  <text x="70" y="45" font-size="7" fill="#dc2626">L=5m程度</text>
+
+  <!-- 掘削方向矢印 -->
+  <defs>
+    <marker id="arrowFP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <path d="M230,120 L190,120" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrowFP)"/>
+  <text x="220" y="115" font-size="7" fill="#2563eb">掘削方向</text>
+
+  <!-- 角度 -->
+  <path d="M100,65 Q95,55 90,50" fill="none" stroke="#f59e0b" stroke-width="0.5"/>
+  <text x="82" y="60" font-size="7" fill="#f59e0b">θ</text>
+
+  <!-- 説明 -->
+  <rect x="15" y="172" width="250" height="24" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="0.5"/>
+  <text x="140" y="183" text-anchor="middle" font-size="8" fill="#333">天端から斜め前方に鋼管等を打ち込み</text>
+  <text x="140" y="193" text-anchor="middle" font-size="8" fill="#333">切羽前方の地山を補強する天端部の安定対策</text>
+</svg>

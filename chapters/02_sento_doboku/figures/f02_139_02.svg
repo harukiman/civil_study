@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" font-family="sans-serif" font-size="10">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">横膨張目地</text>
+
+  <!-- Cross-section view -->
+  <text x="140" y="35" text-anchor="middle" fill="#6b7280" font-size="9">【断面図】</text>
+
+  <!-- Concrete slab left -->
+  <rect x="20" y="60" width="100" height="60" fill="#d1d5db" stroke="#6b7280" stroke-width="1"/>
+  <text x="70" y="95" text-anchor="middle" fill="#374151" font-size="9">コンクリート版</text>
+
+  <!-- Concrete slab right -->
+  <rect x="160" y="60" width="100" height="60" fill="#d1d5db" stroke="#6b7280" stroke-width="1"/>
+  <text x="210" y="95" text-anchor="middle" fill="#374151" font-size="9">コンクリート版</text>
+
+  <!-- Expansion joint gap (wider than contraction) -->
+  <rect x="120" y="60" width="40" height="60" fill="white" stroke="#dc2626" stroke-width="1"/>
+
+  <!-- Sealant at top -->
+  <rect x="122" y="60" width="36" height="12" fill="#1f2937"/>
+  <text x="140" y="55" text-anchor="middle" fill="#1f2937" font-size="7">注入目地材</text>
+
+  <!-- Expansion board / filler -->
+  <rect x="135" y="72" width="10" height="48" fill="#f59e0b" stroke="#b45309" stroke-width="0.5"/>
+  <text x="140" y="100" text-anchor="middle" fill="#b45309" font-size="6" transform="rotate(90,140,100)">目地板</text>
+
+  <!-- Dowel bar (one side free to slide) -->
+  <rect x="80" y="85" width="100" height="4" rx="1" fill="#dc2626" stroke="#991b1b" stroke-width="0.5"/>
+  <text x="140" y="82" text-anchor="middle" fill="#dc2626" font-size="8" font-weight="bold">ダウエルバー</text>
+
+  <!-- Sliding cap on one end -->
+  <rect x="170" y="83" width="12" height="8" rx="1" fill="white" stroke="#dc2626" stroke-width="0.8"/>
+  <text x="195" y="82" fill="#dc2626" font-size="6">キャップ（滑動）</text>
+
+  <!-- Cross bar -->
+  <rect x="85" y="100" width="90" height="3" rx="1" fill="#059669"/>
+  <text x="140" y="110" text-anchor="middle" fill="#059669" font-size="7">クロスバー D13</text>
+
+  <!-- Expansion arrows -->
+  <line x1="100" y1="45" x2="118" y2="45" stroke="#f59e0b" stroke-width="1"/>
+  <polygon points="118,45 113,41 113,49" fill="#f59e0b"/>
+  <line x1="180" y1="45" x2="162" y2="45" stroke="#f59e0b" stroke-width="1"/>
+  <polygon points="162,45 167,41 167,49" fill="#f59e0b"/>
+  <text x="140" y="43" text-anchor="middle" fill="#f59e0b" font-size="7">膨張</text>
+
+  <!-- Base layer -->
+  <rect x="20" y="120" width="240" height="8" fill="#d4c8a8" stroke="#6b7280" stroke-width="0.5"/>
+
+  <!-- Notes -->
+  <rect x="20" y="138" width="240" height="55" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="152" text-anchor="middle" fill="#374151" font-size="8" font-weight="bold">横膨張目地の特徴</text>
+  <text x="140" y="165" text-anchor="middle" fill="#6b7280" font-size="8">温度変化によるコンクリート版の膨張を吸収</text>
+  <text x="140" y="178" text-anchor="middle" fill="#6b7280" font-size="8">ダウエルバーで荷重伝達しつつ滑動を許容</text>
+  <text x="140" y="190" text-anchor="middle" fill="#dc2626" font-size="7">横収縮目地と横膨張目地の間隔は版厚による</text>
+</svg>

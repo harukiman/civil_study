@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" font-family="sans-serif">
+  <!-- 火薬類の混包禁止イラスト -->
+  <text x="140" y="18" text-anchor="middle" font-size="12" fill="#333" font-weight="bold">火薬類の混包等の禁止</text>
+  <text x="140" y="33" text-anchor="middle" font-size="9" fill="#6b7280">（火薬類取締法第30条）</text>
+
+  <!-- 左：正しい例 -->
+  <rect x="10" y="45" width="120" height="120" rx="5" fill="#f0fdf4" stroke="#059669" stroke-width="1.5"/>
+  <text x="70" y="62" text-anchor="middle" font-size="10" fill="#059669" font-weight="bold">&#10003; 正しい包装</text>
+
+  <!-- 箱1（火薬のみ） -->
+  <rect x="25" y="72" width="45" height="30" rx="3" fill="#dc2626" opacity="0.2" stroke="#dc2626" stroke-width="1"/>
+  <text x="47" y="91" text-anchor="middle" font-size="8" fill="#dc2626" font-weight="bold">火薬</text>
+
+  <!-- 箱2（雷管のみ） -->
+  <rect x="75" y="72" width="45" height="30" rx="3" fill="#f59e0b" opacity="0.2" stroke="#f59e0b" stroke-width="1"/>
+  <text x="97" y="91" text-anchor="middle" font-size="8" fill="#f59e0b" font-weight="bold">雷管</text>
+
+  <text x="70" y="122" text-anchor="middle" font-size="8" fill="#333">別々に包装する</text>
+  <text x="70" y="135" text-anchor="middle" font-size="8" fill="#059669">火薬と雷管を分離</text>
+  <text x="70" y="155" text-anchor="middle" font-size="10" fill="#059669" font-weight="bold">OK</text>
+
+  <!-- 右：NG例 -->
+  <rect x="150" y="45" width="120" height="120" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="210" y="62" text-anchor="middle" font-size="10" fill="#dc2626" font-weight="bold">&#10007; 混包は禁止</text>
+
+  <!-- 混合箱 -->
+  <rect x="170" y="72" width="80" height="40" rx="3" fill="#6b7280" opacity="0.15" stroke="#6b7280" stroke-width="1"/>
+  <rect x="175" y="77" width="25" height="15" rx="2" fill="#dc2626" opacity="0.3"/>
+  <text x="187" y="88" text-anchor="middle" font-size="7" fill="#dc2626">火薬</text>
+  <rect x="205" y="77" width="25" height="15" rx="2" fill="#f59e0b" opacity="0.3"/>
+  <text x="217" y="88" text-anchor="middle" font-size="7" fill="#f59e0b">雷管</text>
+  <text x="195" y="102" text-anchor="middle" font-size="7" fill="#6b7280">同一箱に混入</text>
+
+  <!-- バツ印 -->
+  <line x1="170" y1="70" x2="250" y2="115" stroke="#dc2626" stroke-width="2.5"/>
+  <line x1="250" y1="70" x2="170" y2="115" stroke="#dc2626" stroke-width="2.5"/>
+
+  <text x="210" y="135" text-anchor="middle" font-size="8" fill="#dc2626" font-weight="bold">火薬類でないように</text>
+  <text x="210" y="148" text-anchor="middle" font-size="8" fill="#dc2626" font-weight="bold">みせかけてはならない</text>
+  <text x="210" y="158" text-anchor="middle" font-size="10" fill="#dc2626" font-weight="bold">NG</text>
+
+  <!-- 下部注意事項 -->
+  <rect x="15" y="175" width="250" height="38" rx="5" fill="#fff3cd" stroke="#f59e0b" stroke-width="1"/>
+  <text x="140" y="191" text-anchor="middle" font-size="9" fill="#333">火薬類は、他の物と混合し、または火薬類でないように</text>
+  <text x="140" y="205" text-anchor="middle" font-size="9" fill="#dc2626" font-weight="bold">みせかけてはならない</text>
+</svg>

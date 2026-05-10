@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" font-family="sans-serif">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="13" font-weight="bold" fill="#2563eb">スランプ試験</text>
+
+  <!-- Slump cone outline (before removal) dashed -->
+  <polygon points="105,35 175,35 165,130 115,130" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5,3"/>
+
+  <!-- Slumped concrete -->
+  <path d="M90,130 Q95,65 140,70 Q185,65 190,130 Z" fill="#d1d5db" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="140" y="110" text-anchor="middle" font-size="10" fill="#374151">コンクリート</text>
+
+  <!-- Top dimension: 10cm -->
+  <line x1="105" y1="28" x2="175" y2="28" stroke="#2563eb" stroke-width="1"/>
+  <line x1="105" y1="25" x2="105" y2="35" stroke="#2563eb" stroke-width="1"/>
+  <line x1="175" y1="25" x2="175" y2="35" stroke="#2563eb" stroke-width="1"/>
+  <text x="140" y="25" text-anchor="middle" font-size="10" fill="#2563eb">10cm</text>
+
+  <!-- Height dimension: 30cm -->
+  <line x1="78" y1="35" x2="78" y2="130" stroke="#2563eb" stroke-width="1"/>
+  <line x1="74" y1="35" x2="82" y2="35" stroke="#2563eb" stroke-width="1"/>
+  <line x1="74" y1="130" x2="82" y2="130" stroke="#2563eb" stroke-width="1"/>
+  <text x="73" y="86" text-anchor="middle" font-size="10" fill="#2563eb" transform="rotate(-90,73,86)">30cm</text>
+
+  <!-- Bottom dimension: 20cm -->
+  <line x1="115" y1="138" x2="165" y2="138" stroke="#2563eb" stroke-width="1"/>
+  <line x1="115" y1="130" x2="115" y2="142" stroke="#2563eb" stroke-width="1"/>
+  <line x1="165" y1="130" x2="165" y2="142" stroke="#2563eb" stroke-width="1"/>
+  <text x="140" y="150" text-anchor="middle" font-size="10" fill="#2563eb">20cm</text>
+
+  <!-- Slump measurement -->
+  <line x1="205" y1="35" x2="205" y2="70" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="202,68 208,68 205,73" fill="#dc2626"/>
+  <line x1="198" y1="35" x2="212" y2="35" stroke="#dc2626" stroke-width="1"/>
+  <line x1="198" y1="70" x2="212" y2="70" stroke="#dc2626" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="242" y="50" text-anchor="middle" font-size="11" font-weight="bold" fill="#dc2626">スランプ</text>
+  <text x="242" y="63" text-anchor="middle" font-size="10" fill="#dc2626">(cm)</text>
+
+  <!-- Base plate -->
+  <rect x="70" y="130" width="140" height="5" fill="#6b7280" rx="1"/>
+
+  <!-- Table: Slump tolerance -->
+  <rect x="15" y="162" width="250" height="52" fill="#f0f9ff" stroke="#2563eb" stroke-width="1" rx="3"/>
+  <line x1="15" y1="178" x2="265" y2="178" stroke="#2563eb" stroke-width="0.5"/>
+  <line x1="15" y1="194" x2="265" y2="194" stroke="#2563eb" stroke-width="0.5"/>
+  <line x1="85" y1="162" x2="85" y2="214" stroke="#2563eb" stroke-width="0.5"/>
+  <line x1="130" y1="162" x2="130" y2="214" stroke="#2563eb" stroke-width="0.5"/>
+  <line x1="175" y1="162" x2="175" y2="214" stroke="#2563eb" stroke-width="0.5"/>
+  <line x1="220" y1="162" x2="220" y2="214" stroke="#2563eb" stroke-width="0.5"/>
+  <text x="50" y="174" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">スランプ</text>
+  <text x="107" y="174" text-anchor="middle" font-size="9" fill="#374151">2.5</text>
+  <text x="152" y="174" text-anchor="middle" font-size="9" fill="#374151">5/6.5</text>
+  <text x="197" y="174" text-anchor="middle" font-size="9" fill="#374151">8~18</text>
+  <text x="242" y="174" text-anchor="middle" font-size="9" fill="#374151">21</text>
+  <text x="50" y="190" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">許容差</text>
+  <text x="107" y="190" text-anchor="middle" font-size="9" fill="#374151">+/-1</text>
+  <text x="152" y="190" text-anchor="middle" font-size="9" fill="#374151">+/-1.5</text>
+  <text x="197" y="190" text-anchor="middle" font-size="9" fill="#374151">+/-2.5</text>
+  <text x="242" y="190" text-anchor="middle" font-size="9" fill="#374151">+/-1.5</text>
+  <text x="140" y="210" text-anchor="middle" font-size="9" fill="#6b7280">(単位: cm)</text>
+</svg>

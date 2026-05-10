@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" font-family="sans-serif" font-size="10">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">もたれ式コンクリート擁壁の用いられる例</text>
+
+  <!-- Mountain slope -->
+  <path d="M10,30 L80,30 L180,100 L260,170 L260,190 L10,190 Z" fill="#e8e4d8" stroke="none"/>
+
+  <!-- Slope surface line -->
+  <path d="M80,30 L260,170" stroke="#059669" stroke-width="1.5"/>
+  <text x="60" y="28" fill="#059669" font-size="8">切土面</text>
+
+  <!-- Retaining wall - leaning against slope -->
+  <path d="M155,90 L170,90 L180,170 L145,170 Z" fill="#d1d5db" stroke="#6b7280" stroke-width="1.5"/>
+
+  <!-- Wall label -->
+  <text x="162" y="135" text-anchor="middle" fill="#374151" font-size="7" transform="rotate(5,162,135)">もたれ式</text>
+  <text x="162" y="145" text-anchor="middle" fill="#374151" font-size="7" transform="rotate(5,162,145)">擁壁</text>
+
+  <!-- Ground level at base -->
+  <line x1="10" y1="170" x2="260" y2="170" stroke="#6b7280" stroke-width="1"/>
+
+  <!-- Road surface -->
+  <rect x="10" y="163" width="135" height="7" fill="#4b5563" rx="1"/>
+  <text x="77" y="160" text-anchor="middle" fill="#374151" font-size="8">道路</text>
+
+  <!-- Contact with slope -->
+  <line x1="170" y1="90" x2="210" y2="75" stroke="#f59e0b" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="220" y="72" fill="#f59e0b" font-size="7">地山に</text>
+  <text x="220" y="82" fill="#f59e0b" font-size="7">もたれかかる</text>
+
+  <!-- Drain holes -->
+  <circle cx="158" cy="120" r="2" fill="#2563eb"/>
+  <circle cx="162" cy="140" r="2" fill="#2563eb"/>
+  <circle cx="155" cy="155" r="2" fill="#2563eb"/>
+  <line x1="165" y1="140" x2="195" y2="140" stroke="#2563eb" stroke-width="0.5"/>
+  <text x="197" y="143" fill="#2563eb" font-size="7">排水孔</text>
+
+  <!-- Foundation -->
+  <rect x="138" y="170" width="50" height="12" fill="#9ca3af" stroke="#6b7280" stroke-width="1"/>
+  <text x="163" y="179" text-anchor="middle" fill="white" font-size="7">基礎</text>
+
+  <!-- Note -->
+  <rect x="10" y="186" width="260" height="12" rx="2" fill="#fef2f2" stroke="#dc2626" stroke-width="0.5"/>
+  <text x="140" y="195" text-anchor="middle" fill="#dc2626" font-size="7">背面地盤が比較的良好な場合に用いる。薄い壁体で小さな壁体で済む</text>
+</svg>

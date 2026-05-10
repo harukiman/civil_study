@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#333">コンクリートの打込み</text>
+
+  <!-- Formwork -->
+  <rect x="40" y="35" width="200" height="130" fill="#f5f0e0" stroke="#8B7355" stroke-width="2"/>
+
+  <!-- Rebar -->
+  <line x1="60" y1="40" x2="60" y2="160" stroke="#555" stroke-width="1.5"/>
+  <line x1="220" y1="40" x2="220" y2="160" stroke="#555" stroke-width="1.5"/>
+
+  <!-- Layer 1 (bottom) - already set -->
+  <rect x="43" y="125" width="194" height="37" fill="#aaa" stroke="#888" stroke-width="0.5"/>
+  <text x="140" y="148" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#555">先に打込んだ層</text>
+
+  <!-- Layer 2 (current) -->
+  <rect x="43" y="85" width="194" height="40" fill="#ccc" stroke="#bbb" stroke-width="0.5"/>
+  <text x="140" y="108" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#555">新しい層</text>
+
+  <!-- Vibrator going through both layers -->
+  <rect x="135" y="55" width="4" height="5" fill="#dc2626" rx="1"/>
+  <rect x="134" y="60" width="6" height="8" fill="#dc2626" rx="1"/>
+  <rect x="135" y="68" width="4" height="45" fill="#666"/>
+  <rect x="133" y="110" width="8" height="22" fill="#dc2626" rx="2"/>
+  <!-- Vibration -->
+  <path d="M130,115 Q124,120 130,125" fill="none" stroke="#dc2626" stroke-width="0.7"/>
+  <path d="M144,115 Q150,120 144,125" fill="none" stroke="#dc2626" stroke-width="0.7"/>
+
+  <!-- Height dimension -->
+  <line x1="250" y1="85" x2="250" y2="125" stroke="#2563eb" stroke-width="0.5"/>
+  <line x1="245" y1="85" x2="255" y2="85" stroke="#2563eb" stroke-width="0.5"/>
+  <line x1="245" y1="125" x2="255" y2="125" stroke="#2563eb" stroke-width="0.5"/>
+  <text x="262" y="108" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#2563eb">1層</text>
+
+  <!-- Pour direction arrow -->
+  <path d="M100,45 L100,82" stroke="#059669" stroke-width="1.5" fill="none" marker-end="url(#arrowG)"/>
+  <defs>
+    <marker id="arrowG" markerWidth="6" markerHeight="4" refX="5" refY="2" orient="auto">
+      <path d="M0,0 L6,2 L0,4" fill="#059669"/>
+    </marker>
+  </defs>
+  <text x="100" y="42" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#059669">打込み</text>
+
+  <!-- Horizontal label -->
+  <text x="140" y="82" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#dc2626">水平に打込む</text>
+
+  <!-- 10cm overlap -->
+  <line x1="25" y1="115" x2="25" y2="132" stroke="#f59e0b" stroke-width="0.5"/>
+  <line x1="22" y1="115" x2="28" y2="115" stroke="#f59e0b" stroke-width="0.5"/>
+  <line x1="22" y1="132" x2="28" y2="132" stroke="#f59e0b" stroke-width="0.5"/>
+  <text x="18" y="126" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#f59e0b" transform="rotate(-90,18,126)">10cm</text>
+
+  <!-- Info box -->
+  <rect x="10" y="175" width="260" height="40" fill="#f0f7ff" stroke="#2563eb" stroke-width="1" rx="3"/>
+  <text x="20" y="190" font-family="sans-serif" font-size="8" fill="#333">・1層の高さ: 40~50cm以下（1.5m以下で打込み）</text>
+  <text x="20" y="203" font-family="sans-serif" font-size="8" fill="#333">・2層以上の場合: 外気温25℃で2.5時間以内に打重ね</text>
+</svg>

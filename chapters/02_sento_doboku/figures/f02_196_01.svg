@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" font-family="sans-serif">
+  <text x="140" y="14" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">ホールタイン式グラブバケット</text>
+  <!-- Bucket body -->
+  <g transform="translate(140,110)">
+    <!-- Hoist wire connection -->
+    <line x1="0" y1="-70" x2="0" y2="-40" stroke="#333" stroke-width="1.5"/>
+    <circle cx="0" cy="-40" r="3" fill="#6b7280" stroke="#333" stroke-width="0.8"/>
+    <!-- Upper frame -->
+    <rect x="-22" y="-40" width="44" height="10" fill="#6b7280" stroke="#333" stroke-width="1"/>
+    <!-- Arms/links -->
+    <line x1="-20" y1="-30" x2="-38" y2="15" stroke="#333" stroke-width="1.5"/>
+    <line x1="20" y1="-30" x2="38" y2="15" stroke="#333" stroke-width="1.5"/>
+    <!-- Bucket shells (no plate, only tines) -->
+    <path d="M-38,15 L-42,40 L0,50 L42,40 L38,15" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+    <!-- Full tines (long teeth throughout) -->
+    <line x1="-40" y1="40" x2="-44" y2="58" stroke="#dc2626" stroke-width="2.5"/>
+    <line x1="-30" y1="44" x2="-33" y2="62" stroke="#dc2626" stroke-width="2.5"/>
+    <line x1="-20" y1="47" x2="-22" y2="65" stroke="#dc2626" stroke-width="2.5"/>
+    <line x1="-10" y1="49" x2="-10" y2="67" stroke="#dc2626" stroke-width="2.5"/>
+    <line x1="0" y1="50" x2="0" y2="68" stroke="#dc2626" stroke-width="2.5"/>
+    <line x1="10" y1="49" x2="10" y2="67" stroke="#dc2626" stroke-width="2.5"/>
+    <line x1="20" y1="47" x2="22" y2="65" stroke="#dc2626" stroke-width="2.5"/>
+    <line x1="30" y1="44" x2="33" y2="62" stroke="#dc2626" stroke-width="2.5"/>
+    <line x1="40" y1="40" x2="44" y2="58" stroke="#dc2626" stroke-width="2.5"/>
+    <!-- Cross bars -->
+    <line x1="-38" y1="20" x2="38" y2="20" stroke="#6b7280" stroke-width="0.8"/>
+    <line x1="-40" y1="32" x2="40" y2="32" stroke="#6b7280" stroke-width="0.8"/>
+  </g>
+  <!-- Labels -->
+  <text x="140" y="50" text-anchor="middle" font-size="8" fill="#333">吊りワイヤ</text>
+  <text x="80" y="180" font-size="8" fill="#dc2626">全面爪(タイン)</text>
+  <!-- Features note -->
+  <text x="200" y="85" font-size="8" fill="#6b7280">一体型の爪のもので</text>
+  <text x="200" y="97" font-size="8" fill="#6b7280">重量も大きく、N値</text>
+  <text x="200" y="109" font-size="8" fill="#6b7280">20以上の硬土盤に</text>
+  <text x="200" y="121" font-size="8" fill="#6b7280">用いる</text>
+</svg>

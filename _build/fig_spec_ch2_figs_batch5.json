@@ -1,0 +1,152 @@
+[
+  {
+    "id": "f02_180_01",
+    "caption": "緩傾斜堤の構造例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6360.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_180_01.svg"
+  },
+  {
+    "id": "f02_181_01",
+    "caption": "消波工と堤防の構造例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6361.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_181_01.svg"
+  },
+  {
+    "id": "f02_182_01",
+    "caption": "突堤の断面図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6362.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_182_01.svg"
+  },
+  {
+    "id": "f02_183_01",
+    "caption": "離岸堤とトンボロの形成",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6363.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_183_01.svg"
+  },
+  {
+    "id": "f02_183_02",
+    "caption": "ヘッドランドと人工リーフの配置図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6363.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_183_02.svg"
+  },
+  {
+    "id": "f02_187_01",
+    "caption": "直立堤（ケーソン式）の断面図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6367.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_187_01.svg"
+  },
+  {
+    "id": "f02_188_01",
+    "caption": "傾斜堤の断面図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6368.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_188_01.svg"
+  },
+  {
+    "id": "f02_188_02",
+    "caption": "混成堤の断面図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6368.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_188_02.svg"
+  },
+  {
+    "id": "f02_188_03",
+    "caption": "消波ブロック被覆堤の断面図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6368.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_188_03.svg"
+  },
+  {
+    "id": "f02_190_01",
+    "caption": "コンクリート単塊式直立堤の構造例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6370.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_190_01.svg"
+  },
+  {
+    "id": "f02_191_01",
+    "caption": "吊り下ろし方式によるケーソンの進水",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6371.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_191_01.svg"
+  },
+  {
+    "id": "f02_191_02",
+    "caption": "ケーソン曳航の様子",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6371.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_191_02.svg"
+  },
+  {
+    "id": "f02_192_01",
+    "caption": "ケーソン据付けの概念図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6372.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_192_01.svg"
+  },
+  {
+    "id": "f02_193_01",
+    "caption": "重力式(ケーソン式)係船岸の構造例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6373.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_193_01.svg"
+  },
+  {
+    "id": "f02_193_02",
+    "caption": "矢板式係船岸の構造例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6373.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_193_02.svg"
+  },
+  {
+    "id": "f02_194_01",
+    "caption": "横桟橋式係船岸の構造例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6374.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_194_01.svg"
+  },
+  {
+    "id": "f02_194_02",
+    "caption": "ポンプ浚渫船の構造",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6374.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_194_02.svg"
+  },
+  {
+    "id": "f02_195_01",
+    "caption": "グラブ浚渫船の構造",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6375.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_195_01.svg"
+  },
+  {
+    "id": "f02_195_02",
+    "caption": "プレート式グラブバケット",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6375.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_195_02.svg"
+  },
+  {
+    "id": "f02_195_03",
+    "caption": "ハーフタイン式グラブバケット",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6375.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_195_03.svg"
+  },
+  {
+    "id": "f02_196_01",
+    "caption": "ホールタイン式グラブバケット",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6376.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_196_01.svg"
+  },
+  {
+    "id": "f02_196_02",
+    "caption": "ポリップ式グラブバケット",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6376.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_196_02.svg"
+  },
+  {
+    "id": "f02_199_01",
+    "caption": "標準的な盛土及び切土の断面図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6379.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_199_01.svg"
+  },
+  {
+    "id": "f02_201_01",
+    "caption": "有道床軌道の路盤の断面図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6381.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_201_01.svg"
+  },
+  {
+    "id": "f02_202_01",
+    "caption": "有道床軌道の路盤断面図(詳細)",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6382.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_202_01.svg"
+  }
+]

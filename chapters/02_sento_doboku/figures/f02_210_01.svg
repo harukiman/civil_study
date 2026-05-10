@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">密閉型シールドの例（土圧式）</text>
+
+  <!-- 地山 -->
+  <rect x="0" y="30" width="280" height="165" fill="#e8d5b7" stroke="none"/>
+  <text x="20" y="50" font-size="9" fill="#8B4513">地山</text>
+
+  <!-- トンネル断面 -->
+  <rect x="80" y="60" width="180" height="100" fill="#fff" stroke="none"/>
+  <path d="M80,60 L80,160" stroke="#333" stroke-width="1"/>
+
+  <!-- カッターフェイス -->
+  <line x1="80" y1="60" x2="80" y2="160" stroke="#dc2626" stroke-width="3"/>
+  <text x="68" y="115" text-anchor="end" font-size="8" fill="#dc2626" font-weight="bold" transform="rotate(-90,68,115)">カッターフェイス</text>
+
+  <!-- カッターチャンバー -->
+  <rect x="82" y="65" width="40" height="90" fill="#d4a574" fill-opacity="0.5" stroke="#333" stroke-width="0.5"/>
+  <text x="102" y="105" text-anchor="middle" font-size="7" fill="#333">カッター</text>
+  <text x="102" y="115" text-anchor="middle" font-size="7" fill="#333">チャンバー</text>
+  <text x="102" y="125" text-anchor="middle" font-size="7" fill="#dc2626">（土砂充満）</text>
+
+  <!-- 隔壁 -->
+  <line x1="122" y1="60" x2="122" y2="160" stroke="#2563eb" stroke-width="2"/>
+  <text x="122" y="55" text-anchor="middle" font-size="8" fill="#2563eb" font-weight="bold">隔壁</text>
+
+  <!-- スクリューコンベヤ -->
+  <rect x="122" y="130" width="60" height="12" fill="#f59e0b" stroke="#333" stroke-width="0.5" rx="2"/>
+  <text x="152" y="139" text-anchor="middle" font-size="7" fill="#333">スクリューコンベヤ</text>
+
+  <!-- シールドジャッキ -->
+  <rect x="130" y="70" width="50" height="8" fill="#6b7280" stroke="#333" stroke-width="0.5"/>
+  <text x="155" y="77" text-anchor="middle" font-size="7" fill="#fff">シールドジャッキ</text>
+
+  <rect x="130" y="82" width="50" height="8" fill="#6b7280" stroke="#333" stroke-width="0.5"/>
+
+  <!-- セグメント -->
+  <rect x="185" y="60" width="15" height="100" fill="#bdc3c7" stroke="#333" stroke-width="0.5"/>
+  <text x="192" y="115" text-anchor="middle" font-size="7" fill="#333" transform="rotate(-90,192,115)">セグメント</text>
+
+  <!-- 既設セグメント（トンネル壁） -->
+  <rect x="200" y="58" width="60" height="5" fill="#9ca3af" stroke="#333" stroke-width="0.5"/>
+  <rect x="200" y="157" width="60" height="5" fill="#9ca3af" stroke="#333" stroke-width="0.5"/>
+
+  <!-- 排土 -->
+  <line x1="182" y1="136" x2="210" y2="136" stroke="#059669" stroke-width="1.5"/>
+  <polygon points="210,136 204,133 204,139" fill="#059669"/>
+  <text x="220" y="139" font-size="7" fill="#059669">排土</text>
+
+  <!-- 掘進方向 -->
+  <line x1="60" y1="110" x2="30" y2="110" stroke="#dc2626" stroke-width="1.5"/>
+  <polygon points="30,110 37,106 37,114" fill="#dc2626"/>
+  <text x="45" y="108" font-size="8" fill="#dc2626">掘進方向</text>
+
+  <!-- テール部ラベル -->
+  <text x="240" y="50" font-size="8" fill="#333">テール部</text>
+  <line x1="240" y1="53" x2="240" y2="58" stroke="#333" stroke-width="0.5"/>
+</svg>

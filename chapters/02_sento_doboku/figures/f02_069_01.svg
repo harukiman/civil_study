@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 300">
+  <rect width="280" height="300" fill="white"/>
+
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#333">開先形状の種類</text>
+
+  <!-- Row 1 -->
+  <!-- I形開先 -->
+  <g transform="translate(20,30)">
+    <rect x="0" y="5" width="25" height="40" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <rect x="28" y="5" width="25" height="40" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <line x1="25" y1="5" x2="28" y2="5" stroke="#dc2626" stroke-width="1.5"/>
+    <line x1="25" y1="45" x2="28" y2="45" stroke="#dc2626" stroke-width="1.5"/>
+    <text x="26" y="60" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">I形開先</text>
+  </g>
+
+  <!-- V形開先 -->
+  <g transform="translate(90,30)">
+    <rect x="0" y="5" width="25" height="40" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <rect x="28" y="5" width="25" height="40" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <polygon points="25,5 28,5 26,25" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="0.8"/>
+    <text x="26" y="60" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">V形開先</text>
+  </g>
+
+  <!-- X形開先 -->
+  <g transform="translate(160,30)">
+    <rect x="0" y="5" width="25" height="40" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <rect x="28" y="5" width="25" height="40" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <polygon points="25,5 28,5 26,20" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="0.8"/>
+    <polygon points="25,45 28,45 26,30" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="0.8"/>
+    <text x="26" y="60" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">X形開先</text>
+  </g>
+
+  <!-- Row 2 -->
+  <!-- レ形開先 -->
+  <g transform="translate(20,100)">
+    <rect x="0" y="5" width="25" height="40" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <rect x="25" y="5" width="28" height="40" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <polygon points="25,5 25,45 15,5" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="0.8"/>
+    <text x="26" y="60" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">レ形開先</text>
+  </g>
+
+  <!-- K形開先 -->
+  <g transform="translate(90,100)">
+    <rect x="0" y="5" width="25" height="40" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <rect x="25" y="5" width="28" height="40" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <polygon points="25,5 25,22 15,5" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="0.8"/>
+    <polygon points="25,45 25,28 15,45" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="0.8"/>
+    <text x="26" y="60" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">K形開先</text>
+  </g>
+
+  <!-- U形開先 -->
+  <g transform="translate(160,100)">
+    <rect x="0" y="5" width="25" height="40" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <rect x="28" y="5" width="25" height="40" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <path d="M25,5 Q24,20 26,25 Q28,20 28,5" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="0.8"/>
+    <text x="26" y="60" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">U形開先</text>
+  </g>
+
+  <!-- Row 3 -->
+  <!-- J形開先 -->
+  <g transform="translate(20,170)">
+    <rect x="0" y="5" width="25" height="40" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <rect x="25" y="5" width="28" height="40" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <path d="M25,5 Q20,15 25,25" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="0.8"/>
+    <text x="26" y="60" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">J形開先</text>
+  </g>
+
+  <!-- H形開先 -->
+  <g transform="translate(90,170)">
+    <rect x="0" y="5" width="25" height="40" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <rect x="28" y="5" width="25" height="40" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <path d="M25,5 Q24,14 26,18 Q28,14 28,5" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="0.8"/>
+    <path d="M25,45 Q24,36 26,32 Q28,36 28,45" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="0.8"/>
+    <text x="26" y="60" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">H形開先</text>
+  </g>
+
+  <!-- 両面J形開先 -->
+  <g transform="translate(160,170)">
+    <rect x="0" y="5" width="25" height="40" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <rect x="25" y="5" width="28" height="40" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <path d="M25,5 Q20,12 25,20" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="0.8"/>
+    <path d="M25,45 Q20,38 25,30" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="0.8"/>
+    <text x="26" y="60" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">両面J形</text>
+  </g>
+
+  <!-- Table header -->
+  <text x="140" y="260" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#6b7280">標準適用板厚の目安</text>
+  <text x="140" y="275" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">I形:t&#8804;13mm V形:13&#8804;t&#8804;22mm X形:22&#8804;t レ形:9&#8804;t&#8804;19mm</text>
+  <text x="140" y="290" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">U形:~100mm H形:裏はつりで高強度 両面J形:~40mm</text>
+</svg>

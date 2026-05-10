@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
+  <!-- 床止め工の構造図 -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2563eb">床止め工の構造図</text>
+
+  <!-- River flow direction -->
+  <defs>
+    <marker id="arw5" markerWidth="6" markerHeight="4" refX="5" refY="2" orient="auto">
+      <path d="M0,0 L6,2 L0,4" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <line x1="30" y1="35" x2="250" y2="35" stroke="#2563eb" stroke-width="1" marker-end="url(#arw5)"/>
+  <text x="140" y="30" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#2563eb">流水方向</text>
+
+  <!-- Water surface -->
+  <path d="M20,60 Q40,57 60,60 Q80,63 100,60 Q120,57 140,60 Q160,63 180,60 Q200,57 220,60 Q240,63 260,60" fill="none" stroke="#2563eb" stroke-width="0.8"/>
+
+  <!-- Upstream river bed (higher) -->
+  <rect x="20" y="90" width="80" height="20" fill="#f59e0b" fill-opacity="0.15" stroke="#333" stroke-width="0.5"/>
+  <text x="60" y="103" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#333">上流側河床</text>
+
+  <!-- 床止め本体 (weir structure) -->
+  <rect x="100" y="70" width="20" height="40" fill="#6b7280" stroke="#333" stroke-width="1"/>
+  <text x="110" y="95" text-anchor="middle" font-family="sans-serif" font-size="7" fill="white" transform="rotate(-90,110,95)">床止め本体</text>
+
+  <!-- Water falling over weir -->
+  <path d="M120,70 Q130,75 125,90 Q122,100 130,110" fill="none" stroke="#2563eb" stroke-width="1"/>
+
+  <!-- 水叩き (apron) -->
+  <rect x="120" y="110" width="60" height="8" fill="#2563eb" fill-opacity="0.2" stroke="#2563eb" stroke-width="0.8"/>
+  <text x="150" y="117" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#2563eb">水叩き（エプロン）</text>
+
+  <!-- Downstream river bed (lower) -->
+  <rect x="180" y="100" width="80" height="20" fill="#f59e0b" fill-opacity="0.15" stroke="#333" stroke-width="0.5"/>
+  <text x="220" y="113" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#333">下流側河床</text>
+
+  <!-- 根固工 (toe protection downstream) -->
+  <circle cx="185" cy="118" r="4" fill="#059669" fill-opacity="0.3" stroke="#059669" stroke-width="0.8"/>
+  <circle cx="193" cy="120" r="4" fill="#059669" fill-opacity="0.3" stroke="#059669" stroke-width="0.8"/>
+  <circle cx="200" cy="118" r="3" fill="#059669" fill-opacity="0.3" stroke="#059669" stroke-width="0.8"/>
+  <text x="193" y="135" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#059669">根固工</text>
+
+  <!-- 護床工 -->
+  <rect x="200" y="117" width="50" height="5" fill="#059669" fill-opacity="0.15" stroke="#059669" stroke-width="0.5"/>
+  <text x="225" y="135" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#059669">護床工</text>
+
+  <!-- Drop height -->
+  <line x1="95" y1="90" x2="95" y2="110" stroke="#dc2626" stroke-width="0.8"/>
+  <line x1="92" y1="90" x2="98" y2="90" stroke="#dc2626" stroke-width="0.5"/>
+  <line x1="92" y1="110" x2="98" y2="110" stroke="#dc2626" stroke-width="0.5"/>
+  <text x="82" y="103" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#dc2626">落差</text>
+
+  <!-- Ground -->
+  <line x1="20" y1="120" x2="260" y2="120" stroke="#333" stroke-width="0.5"/>
+
+  <!-- Description -->
+  <rect x="15" y="145" width="250" height="48" rx="3" fill="#f0f7ff" stroke="#2563eb" stroke-width="0.5"/>
+  <text x="140" y="158" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="bold" fill="#2563eb">床止め工の目的</text>
+  <text x="25" y="170" font-family="sans-serif" font-size="8" fill="#333">・河床の洗掘を防止し、河床の安定を図る</text>
+  <text x="25" y="182" font-family="sans-serif" font-size="8" fill="#333">・水位差を設けて流速を制御する構造物</text>
+</svg>

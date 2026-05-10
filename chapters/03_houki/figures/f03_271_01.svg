@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" font-family="sans-serif">
+  <!-- 道路占用工事のイラスト -->
+  <text x="140" y="18" text-anchor="middle" font-size="12" fill="#333" font-weight="bold">道路の占用と使用</text>
+
+  <!-- 道路 -->
+  <rect x="30" y="100" width="220" height="60" fill="#6b7280"/>
+  <line x1="140" y1="100" x2="140" y2="160" stroke="#fff" stroke-width="2" stroke-dasharray="8,6"/>
+
+  <!-- 歩道左 -->
+  <rect x="10" y="100" width="20" height="60" fill="#e5e7eb" stroke="#333" stroke-width="0.5"/>
+
+  <!-- 歩道右 -->
+  <rect x="250" y="100" width="20" height="60" fill="#e5e7eb" stroke="#333" stroke-width="0.5"/>
+
+  <!-- 工事エリア -->
+  <rect x="55" y="108" width="60" height="44" rx="2" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4,2"/>
+  <text x="85" y="134" text-anchor="middle" font-size="9" fill="#f59e0b" font-weight="bold">工事区域</text>
+
+  <!-- カラーコーン -->
+  <polygon points="50,152 47,140 53,140" fill="#dc2626" stroke="#333" stroke-width="0.5"/>
+  <polygon points="120,152 117,140 123,140" fill="#dc2626" stroke="#333" stroke-width="0.5"/>
+
+  <!-- 作業員 -->
+  <circle cx="85" cy="85" r="10" fill="#f59e0b" stroke="#333" stroke-width="1"/>
+  <!-- ヘルメット -->
+  <path d="M75 82 Q85 72 95 82" fill="#fff" stroke="#333" stroke-width="0.8"/>
+  <circle cx="82" cy="84" r="1.2" fill="#333"/>
+  <circle cx="88" cy="84" r="1.2" fill="#333"/>
+
+  <!-- 道路管理者の許可 -->
+  <rect x="5" y="35" width="115" height="50" rx="5" fill="#2563eb"/>
+  <text x="62" y="52" text-anchor="middle" font-size="10" fill="#fff" font-weight="bold">道路占用の許可</text>
+  <text x="62" y="66" text-anchor="middle" font-size="9" fill="#fff">道路管理者</text>
+  <text x="62" y="79" text-anchor="middle" font-size="8" fill="#fff">（道路法第32条）</text>
+
+  <!-- 所轄警察署長の許可 -->
+  <rect x="155" y="35" width="120" height="50" rx="5" fill="#dc2626"/>
+  <text x="215" y="52" text-anchor="middle" font-size="10" fill="#fff" font-weight="bold">道路使用の許可</text>
+  <text x="215" y="66" text-anchor="middle" font-size="9" fill="#fff">所轄警察署長</text>
+  <text x="215" y="79" text-anchor="middle" font-size="8" fill="#fff">（道路交通法第77条）</text>
+
+  <!-- 両方必要の注意 -->
+  <rect x="50" y="170" width="180" height="50" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="140" y="188" text-anchor="middle" font-size="10" fill="#dc2626" font-weight="bold">道路占用工事には両方必要</text>
+  <text x="140" y="202" text-anchor="middle" font-size="9" fill="#333">占用許可の申請書は道路管理者を</text>
+  <text x="140" y="214" text-anchor="middle" font-size="9" fill="#333">経由して警察署長に提出</text>
+</svg>

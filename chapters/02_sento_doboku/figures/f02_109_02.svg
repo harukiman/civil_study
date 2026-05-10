@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" font-family="sans-serif">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">床固工の方向</text>
+
+  <!-- River channel (top view) -->
+  <!-- Left bank -->
+  <path d="M20,40 Q60,50 100,55 Q140,60 180,58 Q220,56 260,50" fill="none" stroke="#059669" stroke-width="2"/>
+  <!-- Right bank -->
+  <path d="M20,130 Q60,120 100,115 Q140,110 180,112 Q220,114 260,120" fill="none" stroke="#059669" stroke-width="2"/>
+
+  <!-- Water flow area -->
+  <path d="M20,40 Q60,50 100,55 Q140,60 180,58 Q220,56 260,50 L260,120 Q220,114 180,112 Q140,110 100,115 Q60,120 20,130 Z" fill="#dbeafe" opacity="0.3"/>
+
+  <!-- Flow direction -->
+  <line x1="30" y1="85" x2="70" y2="85" stroke="#2563eb" stroke-width="1.5"/>
+  <polygon points="67,82 67,88 73,85" fill="#2563eb"/>
+  <text x="50" y="80" text-anchor="middle" font-size="8" fill="#2563eb">流水方向</text>
+
+  <!-- 床固工 (perpendicular to flow) -->
+  <line x1="140" y1="55" x2="140" y2="115" stroke="#dc2626" stroke-width="3"/>
+  <text x="140" y="130" text-anchor="middle" font-size="10" font-weight="bold" fill="#dc2626">床固工</text>
+
+  <!-- Direction indicator - perpendicular -->
+  <line x1="120" y1="85" x2="140" y2="85" stroke="#f59e0b" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="110" y="83" text-anchor="middle" font-size="7" fill="#f59e0b">直角</text>
+
+  <!-- Center line of flow -->
+  <line x1="30" y1="85" x2="250" y2="85" stroke="#6b7280" stroke-width="0.5" stroke-dasharray="5,3"/>
+  <text x="250" y="80" font-size="7" fill="#6b7280">流心</text>
+
+  <!-- Incorrect directions (X marks) -->
+  <!-- Angled line -->
+  <line x1="200" y1="50" x2="220" y2="115" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <text x="225" y="80" font-size="12" fill="#dc2626">X</text>
+  <text x="240" y="85" font-size="7" fill="#6b7280">斜め</text>
+
+  <!-- Notes -->
+  <rect x="15" y="145" width="250" height="48" fill="#f0f9ff" stroke="#2563eb" stroke-width="1" rx="3"/>
+  <text x="140" y="160" text-anchor="middle" font-size="9" fill="#1e40af">床固工の方向: 流心に対して直角に設置</text>
+  <text x="140" y="174" text-anchor="middle" font-size="9" fill="#1e40af">渓床の連続性を保つため段差を設ける</text>
+  <text x="140" y="188" text-anchor="middle" font-size="9" fill="#1e40af">渓床の縦横侵食の防止が目的</text>
+</svg>

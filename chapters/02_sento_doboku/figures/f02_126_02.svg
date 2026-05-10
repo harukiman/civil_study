@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 190" font-family="sans-serif" font-size="10">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">振動ローラ（ロードローラ）</text>
+
+  <!-- Machine body -->
+  <rect x="60" y="50" width="160" height="50" rx="5" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+
+  <!-- Cab -->
+  <rect x="130" y="30" width="60" height="30" rx="3" fill="#fbbf24" stroke="#b45309" stroke-width="1"/>
+  <rect x="140" y="35" width="40" height="18" rx="2" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.5"/>
+
+  <!-- Engine area -->
+  <rect x="65" y="55" width="55" height="35" rx="2" fill="#d97706" stroke="#b45309" stroke-width="0.5"/>
+  <line x1="75" y1="60" x2="75" y2="85" stroke="#b45309" stroke-width="0.5"/>
+  <line x1="85" y1="60" x2="85" y2="85" stroke="#b45309" stroke-width="0.5"/>
+  <line x1="95" y1="60" x2="95" y2="85" stroke="#b45309" stroke-width="0.5"/>
+  <line x1="105" y1="60" x2="105" y2="85" stroke="#b45309" stroke-width="0.5"/>
+
+  <!-- Front drum (振動輪) -->
+  <circle cx="85" cy="115" r="15" fill="#6b7280" stroke="#374151" stroke-width="2"/>
+  <circle cx="85" cy="115" r="8" fill="#9ca3af"/>
+  <circle cx="85" cy="115" r="3" fill="#6b7280"/>
+
+  <!-- Rear drum -->
+  <circle cx="195" cy="115" r="15" fill="#6b7280" stroke="#374151" stroke-width="2"/>
+  <circle cx="195" cy="115" r="8" fill="#9ca3af"/>
+  <circle cx="195" cy="115" r="3" fill="#6b7280"/>
+
+  <!-- Ground surface -->
+  <line x1="20" y1="130" x2="260" y2="130" stroke="#374151" stroke-width="1.5"/>
+  <rect x="20" y="130" width="240" height="10" fill="#e5e7eb"/>
+
+  <!-- Vibration indicators -->
+  <path d="M75,125 L72,128 L78,128 Z" fill="#dc2626"/>
+  <path d="M85,125 L82,128 L88,128 Z" fill="#dc2626"/>
+  <path d="M95,125 L92,128 L98,128 Z" fill="#dc2626"/>
+  <text x="85" y="98" text-anchor="middle" fill="#dc2626" font-size="7">振動</text>
+
+  <!-- Vibration wave lines -->
+  <path d="M60,135 Q65,132 70,135 Q75,138 80,135 Q85,132 90,135 Q95,138 100,135 Q105,132 110,135" fill="none" stroke="#dc2626" stroke-width="0.8"/>
+
+  <!-- Labels -->
+  <line x1="85" y1="100" x2="45" y2="80" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="25" y="78" fill="#6b7280" font-size="8">振動輪</text>
+
+  <line x1="195" y1="100" x2="240" y2="85" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="242" y="83" fill="#6b7280" font-size="8">駆動輪</text>
+
+  <!-- Direction arrow -->
+  <line x1="30" y1="115" x2="55" y2="115" stroke="#2563eb" stroke-width="1.5"/>
+  <polygon points="55,115 48,111 48,119" fill="#2563eb"/>
+  <text x="30" y="110" fill="#2563eb" font-size="7">進行方向</text>
+
+  <!-- Notes -->
+  <rect x="20" y="148" width="240" height="35" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="160" text-anchor="middle" fill="#6b7280" font-size="8">路盤の締固めに使用</text>
+  <text x="140" y="172" text-anchor="middle" fill="#6b7280" font-size="8">振動と自重で効率よく締め固める</text>
+  <text x="140" y="182" text-anchor="middle" fill="#dc2626" font-size="7">仕上がり厚：10〜20cm / 15cm以下を標準</text>
+</svg>

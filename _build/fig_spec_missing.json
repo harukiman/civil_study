@@ -1,0 +1,116 @@
+[
+  {
+    "id": "f01_041_01",
+    "caption": "スランプ試験",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6221.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_041_01.svg"
+  },
+  {
+    "id": "f01_043_01",
+    "caption": "コンクリート材料",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6223.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_043_01.svg"
+  },
+  {
+    "id": "f01_047_01",
+    "caption": "ひび割れパターン図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6227.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_047_01.svg"
+  },
+  {
+    "id": "f01_049_01",
+    "caption": "各工法の施工イメージ図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6229.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_049_01.svg"
+  },
+  {
+    "id": "f01_050_01",
+    "caption": "場所打ち杭4工法の施工イメージ図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6230.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_050_01.svg"
+  },
+  {
+    "id": "f01_051_01",
+    "caption": "直接基礎の断面図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6231.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_051_01.svg"
+  },
+  {
+    "id": "f01_052_01",
+    "caption": "ニューマチックケーソンの構造断面図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6232.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_052_01.svg"
+  },
+  {
+    "id": "f01_053_01",
+    "caption": "土留工の各形式",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6233.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_053_01.svg"
+  },
+  {
+    "id": "f01_054_01",
+    "caption": "地中連続壁基礎の施工図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6234.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_054_01.svg"
+  },
+  {
+    "id": "f02_106_01",
+    "caption": "重力式コンクリートえん堤各部の名称（正面図・側面図）",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6285.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_106_01.svg"
+  },
+  {
+    "id": "f02_106_02",
+    "caption": "垂直壁の構造",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6285.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_106_02.svg"
+  },
+  {
+    "id": "f02_107_01",
+    "caption": "重力式コンクリートえん堤の施工順序",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6286.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_107_01.svg"
+  },
+  {
+    "id": "f02_107_02",
+    "caption": "砂防えん堤の基礎部施工図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6286.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_107_02.svg"
+  },
+  {
+    "id": "f02_109_01",
+    "caption": "渓流保全工の全体図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6288.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_109_01.svg"
+  },
+  {
+    "id": "f02_109_02",
+    "caption": "床固工の方向",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6288.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_109_02.svg"
+  },
+  {
+    "id": "f02_110_01",
+    "caption": "砂防の全般的な分類体系図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6289.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_110_01.svg"
+  },
+  {
+    "id": "f02_112_01",
+    "caption": "地すべり防止工の主な工種配置図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6291.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_112_01.svg"
+  },
+  {
+    "id": "f02_178_02",
+    "caption": "根固工の構造例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6358.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_178_02.svg"
+  },
+  {
+    "id": "f02_235_01",
+    "caption": "注入材の混合方法",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6415.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_235_01.svg"
+  }
+]

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">トンネル断面と支保構造</text>
+
+  <!-- 地山の外郭 -->
+  <path d="M15,190 L15,80 Q15,15 140,15 Q265,15 265,80 L265,190" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1"/>
+  <text x="25" y="32" font-size="8" fill="#6b7280">地山</text>
+
+  <!-- ロックボルト（放射状） -->
+  <line x1="140" y1="35" x2="140" y2="18" stroke="#059669" stroke-width="2"/>
+  <circle cx="140" cy="18" r="2" fill="#059669"/>
+  <line x1="95" y1="45" x2="75" y2="25" stroke="#059669" stroke-width="2"/>
+  <circle cx="75" cy="25" r="2" fill="#059669"/>
+  <line x1="185" y1="45" x2="205" y2="25" stroke="#059669" stroke-width="2"/>
+  <circle cx="205" cy="25" r="2" fill="#059669"/>
+  <line x1="45" y1="90" x2="22" y2="78" stroke="#059669" stroke-width="2"/>
+  <circle cx="22" cy="78" r="2" fill="#059669"/>
+  <line x1="235" y1="90" x2="258" y2="78" stroke="#059669" stroke-width="2"/>
+  <circle cx="258" cy="78" r="2" fill="#059669"/>
+
+  <!-- 吹付けコンクリート -->
+  <path d="M45,185 L45,85 Q45,35 140,35 Q235,35 235,85 L235,185" fill="none" stroke="#2563eb" stroke-width="4" opacity="0.5"/>
+
+  <!-- 覆工コンクリート -->
+  <path d="M55,185 L55,90 Q55,42 140,42 Q225,42 225,90 L225,185" fill="#fff" stroke="#333" stroke-width="2"/>
+
+  <!-- 内空ラベル -->
+  <text x="140" y="100" text-anchor="middle" font-size="10" fill="#333">内空</text>
+
+  <!-- インバート -->
+  <path d="M55,185 Q140,200 225,185" fill="#d1d5db" stroke="#333" stroke-width="1.5"/>
+  <text x="140" y="195" text-anchor="middle" font-size="8" fill="#333">インバート</text>
+
+  <!-- ラベル引出し線 -->
+  <!-- 覆工 -->
+  <line x1="225" y1="120" x2="250" y2="110" stroke="#333" stroke-width="0.5"/>
+  <text x="252" y="108" font-size="7" fill="#333">覆工</text>
+  <text x="252" y="117" font-size="7" fill="#333">コンクリート</text>
+
+  <!-- 吹付け -->
+  <line x1="235" y1="85" x2="255" y2="65" stroke="#2563eb" stroke-width="0.5"/>
+  <text x="248" y="55" font-size="7" fill="#2563eb">吹付け</text>
+  <text x="248" y="64" font-size="7" fill="#2563eb">コンクリート</text>
+
+  <!-- ロックボルトラベル -->
+  <text x="250" y="38" font-size="7" fill="#059669">ロックボルト</text>
+
+  <!-- 防水シートの位置 -->
+  <path d="M50,185 L50,88 Q50,38 140,38 Q230,38 230,88 L230,185" fill="none" stroke="#f59e0b" stroke-width="1" stroke-dasharray="4"/>
+  <text x="30" y="75" font-size="7" fill="#f59e0b">防水</text>
+  <text x="30" y="84" font-size="7" fill="#f59e0b">シート</text>
+</svg>

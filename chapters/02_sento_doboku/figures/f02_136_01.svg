@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" font-family="sans-serif" font-size="10">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">コンクリート舗装版の構造</text>
+
+  <!-- Layers from top -->
+  <!-- コンクリート版 -->
+  <rect x="40" y="35" width="200" height="30" fill="#d1d5db" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="140" y="54" text-anchor="middle" fill="#374151" font-size="10" font-weight="bold">コンクリート版</text>
+
+  <!-- アスファルト中間層 (optional) -->
+  <rect x="40" y="65" width="200" height="12" fill="#374151" stroke="#1f2937" stroke-width="0.5"/>
+  <text x="140" y="74" text-anchor="middle" fill="white" font-size="7">アスファルト中間層</text>
+
+  <!-- 上層路盤 -->
+  <rect x="35" y="77" width="210" height="25" fill="#9ca3af" stroke="#6b7280" stroke-width="1"/>
+  <text x="140" y="93" text-anchor="middle" fill="#1f2937" font-size="9">上層路盤</text>
+
+  <!-- 下層路盤 -->
+  <rect x="30" y="102" width="220" height="25" fill="#d4c8a8" stroke="#6b7280" stroke-width="1"/>
+  <text x="140" y="118" text-anchor="middle" fill="#1f2937" font-size="9">下層路盤</text>
+
+  <!-- 路床 -->
+  <rect x="25" y="127" width="230" height="25" fill="#f5f0e6" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="143" text-anchor="middle" fill="#6b7280" font-size="9">路床</text>
+
+  <!-- Labels on right -->
+  <path d="M245,35 L252,35 L252,65 L245,65" fill="none" stroke="#dc2626" stroke-width="1"/>
+  <text x="258" y="50" fill="#dc2626" font-size="7">版</text>
+
+  <path d="M250,77 L257,77 L257,127 L250,127" fill="none" stroke="#059669" stroke-width="1"/>
+  <text x="263" y="102" fill="#059669" font-size="7">路盤</text>
+
+  <!-- Comparison table -->
+  <rect x="15" y="160" width="250" height="65" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="173" text-anchor="middle" fill="#374151" font-size="9" font-weight="bold">コンクリート舗装版の種類</text>
+
+  <!-- Table rows -->
+  <line x1="15" y1="178" x2="265" y2="178" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="65" y="190" text-anchor="middle" fill="#2563eb" font-size="8">普通コンクリート版</text>
+  <text x="175" y="190" text-anchor="middle" fill="#6b7280" font-size="7">フレッシュコンクリート使用</text>
+
+  <line x1="15" y1="195" x2="265" y2="195" stroke="#6b7280" stroke-width="0.3"/>
+  <text x="65" y="207" text-anchor="middle" fill="#059669" font-size="8">連続鉄筋コンクリート版</text>
+  <text x="175" y="207" text-anchor="middle" fill="#6b7280" font-size="7">横目地が不要</text>
+
+  <line x1="15" y1="212" x2="265" y2="212" stroke="#6b7280" stroke-width="0.3"/>
+  <text x="65" y="222" text-anchor="middle" fill="#dc2626" font-size="8">転圧コンクリート版</text>
+  <text x="175" y="222" text-anchor="middle" fill="#6b7280" font-size="7">アスファルトフィニッシャで施工</text>
+</svg>

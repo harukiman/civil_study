@@ -1,0 +1,17 @@
+/* Print styles */
+@media print {
+  .site-header,
+  .page-nav,
+  .bookmark-btn,
+  .search-box,
+  .quiz-choices li { cursor: default; }
+
+  body { font-size: 12pt; color: #000; background: #fff; }
+  .container { max-width: 100%; padding: 0; }
+  .page-content { box-shadow: none; padding: 0; }
+  .term-link { background: none; border-bottom: 1px solid #999; }
+  .term-popover { border: 1px solid #ccc; }
+  .callout { border: 1px solid #ccc; }
+  a { color: #000; }
+  .figure img, .figure svg { max-width: 80%; }
+}

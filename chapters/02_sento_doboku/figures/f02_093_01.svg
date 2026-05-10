@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <!-- 護岸の構造（標準断面図） -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2563eb">護岸の構造（標準断面図）</text>
+
+  <!-- Levee body -->
+  <polygon points="40,180 80,60 120,40 160,40 200,60 240,180" fill="#f59e0b" fill-opacity="0.15" stroke="#333" stroke-width="1"/>
+  <text x="140" y="120" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333">堤防</text>
+
+  <!-- 法覆工 (slope protection) on river side -->
+  <line x1="50" y1="170" x2="90" y2="65" stroke="#2563eb" stroke-width="3"/>
+  <text x="45" y="110" font-family="sans-serif" font-size="9" fill="#2563eb" transform="rotate(-60,45,110)">法覆工</text>
+
+  <!-- 基礎工 (foundation) -->
+  <rect x="35" y="175" width="30" height="10" fill="#6b7280" stroke="#333" stroke-width="0.8"/>
+  <text x="50" y="198" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#6b7280">基礎工</text>
+
+  <!-- 根固工 (toe protection) -->
+  <ellipse cx="25" cy="180" rx="12" ry="6" fill="#059669" fill-opacity="0.3" stroke="#059669" stroke-width="1"/>
+  <text x="12" y="195" font-family="sans-serif" font-size="8" fill="#059669">根固工</text>
+
+  <!-- 天端工 -->
+  <line x1="120" y1="40" x2="160" y2="40" stroke="#dc2626" stroke-width="2"/>
+  <text x="140" y="35" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#dc2626">天端工</text>
+
+  <!-- 天端保護工 -->
+  <rect x="115" y="38" width="50" height="4" fill="#dc2626" fill-opacity="0.2" stroke="#dc2626" stroke-width="0.5"/>
+
+  <!-- 裏法 label -->
+  <text x="210" y="110" font-family="sans-serif" font-size="9" fill="#6b7280" transform="rotate(60,210,110)">裏法</text>
+
+  <!-- Water level -->
+  <line x1="5" y1="100" x2="55" y2="100" stroke="#2563eb" stroke-width="0.8" stroke-dasharray="4,2"/>
+  <text x="8" y="96" font-family="sans-serif" font-size="7" fill="#2563eb">H.W.L</text>
+
+  <line x1="5" y1="150" x2="45" y2="150" stroke="#2563eb" stroke-width="0.8" stroke-dasharray="4,2"/>
+  <text x="8" y="146" font-family="sans-serif" font-size="7" fill="#2563eb">L.W.L</text>
+
+  <!-- 高水護岸 bracket -->
+  <line x1="15" y1="65" x2="15" y2="100" stroke="#dc2626" stroke-width="1"/>
+  <line x1="12" y1="65" x2="18" y2="65" stroke="#dc2626" stroke-width="0.5"/>
+  <line x1="12" y1="100" x2="18" y2="100" stroke="#dc2626" stroke-width="0.5"/>
+  <text x="8" y="85" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#dc2626" transform="rotate(-90,8,85)">高水護岸</text>
+
+  <!-- 低水護岸 bracket -->
+  <line x1="15" y1="100" x2="15" y2="170" stroke="#059669" stroke-width="1"/>
+  <line x1="12" y1="170" x2="18" y2="170" stroke="#059669" stroke-width="0.5"/>
+  <text x="8" y="140" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#059669" transform="rotate(-90,8,140)">低水護岸</text>
+
+  <!-- Ground -->
+  <line x1="5" y1="180" x2="275" y2="180" stroke="#333" stroke-width="1"/>
+
+  <!-- 堤外地 / 堤内地 -->
+  <text x="20" y="210" font-family="sans-serif" font-size="9" fill="#2563eb">堤外地（河川側）</text>
+  <text x="190" y="210" font-family="sans-serif" font-size="9" fill="#059669">堤内地（居住側）</text>
+
+  <!-- Detailed labels -->
+  <g transform="translate(170, 55)">
+    <rect x="0" y="0" width="95" height="60" rx="3" fill="#f9fafb" stroke="#6b7280" stroke-width="0.5"/>
+    <text x="48" y="14" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="bold" fill="#333">護岸の構成</text>
+    <text x="5" y="26" font-family="sans-serif" font-size="7" fill="#2563eb">■ 法覆工（のり面保護）</text>
+    <text x="5" y="37" font-family="sans-serif" font-size="7" fill="#6b7280">■ 基礎工（法覆工の支持）</text>
+    <text x="5" y="48" font-family="sans-serif" font-size="7" fill="#059669">■ 根固工（洗掘防止）</text>
+    <text x="5" y="57" font-family="sans-serif" font-size="7" fill="#dc2626">■ 天端保護工</text>
+  </g>
+</svg>

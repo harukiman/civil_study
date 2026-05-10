@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
+  <rect width="280" height="200" fill="white"/>
+
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#333">悪い突合せ溶接の形</text>
+
+  <!-- 1. のど厚不足 -->
+  <g transform="translate(10,35)">
+    <!-- Left plate -->
+    <rect x="0" y="20" width="30" height="30" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <!-- Right plate -->
+    <rect x="30" y="20" width="30" height="30" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <!-- Bad weld - insufficient throat (concave) -->
+    <path d="M28,20 Q30,25 32,20" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+    <path d="M28,50 Q30,45 32,50" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1"/>
+    <text x="30" y="68" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#dc2626">のど厚不足</text>
+  </g>
+
+  <!-- 2. 補強盛過大 -->
+  <g transform="translate(80,35)">
+    <rect x="0" y="20" width="30" height="30" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <rect x="30" y="20" width="30" height="30" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <!-- Bad weld - excessive reinforcement -->
+    <path d="M25,20 Q30,5 35,20" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+    <path d="M25,50 Q30,60 35,50" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1"/>
+    <text x="30" y="68" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#dc2626">補強盛過大</text>
+  </g>
+
+  <!-- 3. アンダカット -->
+  <g transform="translate(150,35)">
+    <rect x="0" y="20" width="30" height="30" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <rect x="30" y="20" width="30" height="30" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <!-- Weld with undercut -->
+    <path d="M26,20 Q30,10 34,20" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+    <!-- Undercut notches -->
+    <path d="M26,20 Q24,18 25,16" stroke="#333" stroke-width="1" fill="none"/>
+    <path d="M34,20 Q36,18 35,16" stroke="#333" stroke-width="1" fill="none"/>
+    <text x="30" y="68" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#dc2626">アンダカット</text>
+  </g>
+
+  <!-- 4. オーバラップ -->
+  <g transform="translate(220,35)">
+    <rect x="0" y="20" width="28" height="30" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <rect x="28" y="20" width="28" height="30" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <!-- Weld with overlap -->
+    <path d="M22,20 Q28,5 34,20" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+    <!-- Overlap droop -->
+    <path d="M22,20 Q20,22 22,24" fill="#dc2626" fill-opacity="0.2" stroke="#dc2626" stroke-width="0.8"/>
+    <path d="M34,20 Q36,22 34,24" fill="#dc2626" fill-opacity="0.2" stroke="#dc2626" stroke-width="0.8"/>
+    <text x="28" y="68" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#dc2626">オーバラップ</text>
+  </g>
+
+  <!-- Cross-section view label -->
+  <text x="140" y="120" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#6b7280">（突合せ溶接の断面図）</text>
+
+  <!-- Explanation -->
+  <rect x="20" y="130" width="240" height="55" fill="#f59e0b" fill-opacity="0.1" stroke="#f59e0b" stroke-width="1" rx="3"/>
+  <text x="140" y="148" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333">突合せ溶接は接合する2つの部材が</text>
+  <text x="140" y="163" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333">ほぼ同一面に位置する突合せ継手に用いる</text>
+  <text x="140" y="178" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#dc2626">これらの欠陥は外部きずに分類される</text>
+</svg>

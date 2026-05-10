@@ -1,0 +1,170 @@
+[
+  {
+    "id": "f01_026_01",
+    "caption": "土の状態（地山・ほぐした土量・締固めた土量）",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6206.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_026_01.svg"
+  },
+  {
+    "id": "f01_027_01",
+    "caption": "建設機械のイラスト",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_5D3F877B-E9AF-4CD4-9EB5-3306B2F855F6.jpeg",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_027_01.svg"
+  },
+  {
+    "id": "f01_029_01",
+    "caption": "各種軟弱地盤対策工法の概要図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6209.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_029_01.svg"
+  },
+  {
+    "id": "f01_029_02",
+    "caption": "サウンディング試験の種類",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6209.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_029_02.svg"
+  },
+  {
+    "id": "f01_030_01",
+    "caption": "法面保護工の構造例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6210.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_030_01.svg"
+  },
+  {
+    "id": "f01_031_01",
+    "caption": "モルタル吹付工とブロック張工の断面図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6211.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_031_01.svg"
+  },
+  {
+    "id": "f01_031_02",
+    "caption": "法面排水工の概要図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6211.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_031_02.svg"
+  },
+  {
+    "id": "f01_036_01",
+    "caption": "トラックアジテータ",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6216.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_036_01.svg"
+  },
+  {
+    "id": "f01_036_02",
+    "caption": "コンクリートポンプ",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6216.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_036_02.svg"
+  },
+  {
+    "id": "f01_037_01",
+    "caption": "バケット",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6217.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_037_01.svg"
+  },
+  {
+    "id": "f01_037_02",
+    "caption": "シュート",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6217.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_037_02.svg"
+  },
+  {
+    "id": "f01_037_03",
+    "caption": "内部振動機（棒型振動機）",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6217.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_037_03.svg"
+  },
+  {
+    "id": "f01_037_04",
+    "caption": "コンクリートの打込み",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6217.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_037_04.svg"
+  },
+  {
+    "id": "f01_038_01",
+    "caption": "コンクリートの締固め",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6218.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_038_01.svg"
+  },
+  {
+    "id": "f01_038_02",
+    "caption": "打継目の構造",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6218.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_038_02.svg"
+  },
+  {
+    "id": "f01_039_01",
+    "caption": "鉄筋の曲げ加工",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6219.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_039_01.svg"
+  },
+  {
+    "id": "f01_039_02",
+    "caption": "かぶりとスペーサー",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6219.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_039_02.svg"
+  },
+  {
+    "id": "f01_040_01",
+    "caption": "湿潤養生",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6220.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_040_01.svg"
+  },
+  {
+    "id": "f01_040_02",
+    "caption": "膜養生",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6220.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_040_02.svg"
+  },
+  {
+    "id": "f01_041_01",
+    "caption": "スランプ試験",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6221.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_041_01.svg"
+  },
+  {
+    "id": "f01_043_01",
+    "caption": "コンクリート材料",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6223.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_043_01.svg"
+  },
+  {
+    "id": "f01_047_01",
+    "caption": "ひび割れパターン図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6227.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_047_01.svg"
+  },
+  {
+    "id": "f01_049_01",
+    "caption": "各工法の施工イメージ図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6229.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_049_01.svg"
+  },
+  {
+    "id": "f01_050_01",
+    "caption": "場所打ち杭4工法の施工イメージ図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6230.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_050_01.svg"
+  },
+  {
+    "id": "f01_051_01",
+    "caption": "直接基礎の断面図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6231.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_051_01.svg"
+  },
+  {
+    "id": "f01_052_01",
+    "caption": "ニューマチックケーソンの構造断面図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6232.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_052_01.svg"
+  },
+  {
+    "id": "f01_053_01",
+    "caption": "土留工の各形式",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6233.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_053_01.svg"
+  },
+  {
+    "id": "f01_054_01",
+    "caption": "地中連続壁基礎の施工図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6234.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/01_dobokuippan/figures/f01_054_01.svg"
+  }
+]

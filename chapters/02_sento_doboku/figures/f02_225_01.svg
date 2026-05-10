@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">管の明示（例）</text>
+
+  <!-- 地表面 -->
+  <line x1="20" y1="50" x2="260" y2="50" stroke="#059669" stroke-width="1.5"/>
+  <text x="265" y="53" font-size="8" fill="#059669">GL</text>
+
+  <!-- 地盤 -->
+  <rect x="20" y="50" width="240" height="130" fill="#e8d5b7" fill-opacity="0.3" stroke="none"/>
+
+  <!-- 管 -->
+  <ellipse cx="140" cy="145" rx="25" ry="20" fill="#fff" stroke="#333" stroke-width="1.5"/>
+  <ellipse cx="140" cy="145" rx="20" ry="16" fill="#e5e7eb" stroke="#333" stroke-width="0.5"/>
+  <text x="140" y="149" text-anchor="middle" font-size="8" fill="#333">管</text>
+
+  <!-- 天端テープ（管頂上部の明示テープ） -->
+  <rect x="80" y="80" width="120" height="4" fill="#2563eb" stroke="#333" stroke-width="0.5"/>
+  <text x="210" y="83" font-size="8" fill="#2563eb" font-weight="bold">天端テープ</text>
+
+  <!-- 埋設表示テープ -->
+  <rect x="90" y="100" width="100" height="4" fill="#f59e0b" stroke="#333" stroke-width="0.5"/>
+  <text x="200" y="103" font-size="8" fill="#f59e0b" font-weight="bold">埋設表示テープ</text>
+
+  <!-- 土被り寸法 -->
+  <line x1="50" y1="50" x2="50" y2="125" stroke="#dc2626" stroke-width="0.8"/>
+  <line x1="47" y1="50" x2="53" y2="50" stroke="#dc2626" stroke-width="0.8"/>
+  <line x1="47" y1="125" x2="53" y2="125" stroke="#dc2626" stroke-width="0.8"/>
+  <text x="45" y="90" text-anchor="end" font-size="8" fill="#dc2626">土被り</text>
+
+  <!-- 管頂 -->
+  <line x1="115" y1="125" x2="165" y2="125" stroke="#333" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="175" y="128" font-size="7" fill="#333">管頂</text>
+
+  <!-- 注記 -->
+  <rect x="30" y="175" width="220" height="18" rx="3" fill="#f0f4ff" stroke="#2563eb" stroke-width="0.5"/>
+  <text x="140" y="188" text-anchor="middle" font-size="8" fill="#333">管路上部に天端テープ・埋設表示テープで明示</text>
+</svg>

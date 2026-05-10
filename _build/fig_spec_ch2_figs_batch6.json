@@ -1,0 +1,152 @@
+[
+  {
+    "id": "f02_203_01",
+    "caption": "新標準での路盤の構造",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6383.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_203_01.svg"
+  },
+  {
+    "id": "f02_204_01",
+    "caption": "脱線防止レール取付断面図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6384.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_204_01.svg"
+  },
+  {
+    "id": "f02_204_02",
+    "caption": "水準変位の概念図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6384.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_204_02.svg"
+  },
+  {
+    "id": "f02_204_03",
+    "caption": "平面急曲線部のレール断面",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6384.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_204_03.svg"
+  },
+  {
+    "id": "f02_205_01",
+    "caption": "営業線近接工事の適用範囲図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6385.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_205_01.svg"
+  },
+  {
+    "id": "f02_209_01",
+    "caption": "シールドの外観図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6389.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_209_01.svg"
+  },
+  {
+    "id": "f02_210_01",
+    "caption": "密閉型シールドの例(土圧式)",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6390.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_210_01.svg"
+  },
+  {
+    "id": "f02_211_01",
+    "caption": "泥水式シールドの例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6391.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_211_01.svg"
+  },
+  {
+    "id": "f02_213_01",
+    "caption": "土留工の構造例（鋼矢板天板工）",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6393.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_213_01.svg"
+  },
+  {
+    "id": "f02_214_01",
+    "caption": "土留めの支保工構造例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6394.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_214_01.svg"
+  },
+  {
+    "id": "f02_221_01",
+    "caption": "エアレススプレーの施行条件の例（上から見たところ）",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6401.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_221_01.svg"
+  },
+  {
+    "id": "f02_222_01",
+    "caption": "鋼橋の腐食しやすい位置の例",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6402.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_222_01.svg"
+  },
+  {
+    "id": "f02_225_01",
+    "caption": "管の明示（例）",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6405.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_225_01.svg"
+  },
+  {
+    "id": "f02_225_02",
+    "caption": "管の基礎と接合部の図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6405.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_225_02.svg"
+  },
+  {
+    "id": "f02_226_01",
+    "caption": "管きょの断面図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6406.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_226_01.svg"
+  },
+  {
+    "id": "f02_226_02",
+    "caption": "ケーブルからの取付管の断面",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6406.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_226_02.svg"
+  },
+  {
+    "id": "f02_227_01",
+    "caption": "管きょの断面形状",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6407.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_227_01.svg"
+  },
+  {
+    "id": "f02_228_01",
+    "caption": "管きょの基礎の種類",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6408.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_228_01.svg"
+  },
+  {
+    "id": "f02_229_01",
+    "caption": "管渠の合流する場合の中心交角と曲線半径",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6409.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_229_01.svg"
+  },
+  {
+    "id": "f02_229_02",
+    "caption": "接合方法の種類",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6409.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_229_02.svg"
+  },
+  {
+    "id": "f02_230_01",
+    "caption": "階段接合",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6410.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_230_01.svg"
+  },
+  {
+    "id": "f02_232_01",
+    "caption": "曲線状況と余掘り量",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6412.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_232_01.svg"
+  },
+  {
+    "id": "f02_233_01",
+    "caption": "ボーリング方式一重ケーシング方式概略図",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6413.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_233_01.svg"
+  },
+  {
+    "id": "f02_233_02",
+    "caption": "二重管ダブルパッカー注入方式",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6413.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_233_02.svg"
+  },
+  {
+    "id": "f02_235_01",
+    "caption": "注入材の混合方法",
+    "photo": "/Users/nekonaomichi/Desktop/管理/IMG_6415.JPG",
+    "out": "/Users/nekonaomichi/Desktop/civil_study/chapters/02_sento_doboku/figures/f02_235_01.svg"
+  }
+]

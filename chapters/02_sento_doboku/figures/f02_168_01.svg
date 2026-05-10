@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">トンネル覆工の断面図</text>
+
+  <!-- 地山 -->
+  <path d="M10,190 L10,70 Q10,10 140,10 Q270,10 270,70 L270,190" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1"/>
+
+  <!-- 掘削面 -->
+  <path d="M35,185 L35,80 Q35,30 140,30 Q245,30 245,80 L245,185" fill="#d1d5db" stroke="#6b7280" stroke-width="1"/>
+
+  <!-- 吹付けコンクリート -->
+  <path d="M42,185 L42,85 Q42,37 140,37 Q238,37 238,85 L238,185" fill="#9ca3af" stroke="#6b7280" stroke-width="1"/>
+  <text x="30" y="55" font-size="6" fill="#6b7280" transform="rotate(-80,30,55)">吹付け</text>
+
+  <!-- 防水シート -->
+  <path d="M48,185 L48,88 Q48,42 140,42 Q232,42 232,88 L232,185" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="3"/>
+
+  <!-- 覆工コンクリート -->
+  <path d="M55,185 L55,92 Q55,48 140,48 Q225,48 225,92 L225,185" fill="#fff" stroke="#333" stroke-width="2"/>
+
+  <!-- 内空空間 -->
+  <text x="140" y="110" text-anchor="middle" font-size="10" fill="#333">内空</text>
+
+  <!-- インバート -->
+  <path d="M55,185 Q140,200 225,185" fill="#d1d5db" stroke="#333" stroke-width="1.5"/>
+  <text x="140" y="197" text-anchor="middle" font-size="8" fill="#333">インバート</text>
+
+  <!-- 各層の引出しラベル -->
+  <line x1="245" y1="70" x2="265" y2="55" stroke="#9ca3af" stroke-width="0.5"/>
+  <text x="255" y="45" font-size="7" fill="#6b7280">地山</text>
+  <text x="255" y="53" font-size="7" fill="#6b7280">掘削面</text>
+
+  <line x1="238" y1="100" x2="260" y2="85" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="255" y="77" font-size="7" fill="#6b7280">吹付け</text>
+  <text x="255" y="85" font-size="7" fill="#6b7280">コンクリート</text>
+
+  <line x1="232" y1="115" x2="260" y2="105" stroke="#f59e0b" stroke-width="0.5"/>
+  <text x="255" y="100" font-size="7" fill="#f59e0b">防水シート</text>
+
+  <line x1="225" y1="130" x2="260" y2="125" stroke="#333" stroke-width="0.5"/>
+  <text x="255" y="118" font-size="7" fill="#333">覆工</text>
+  <text x="255" y="126" font-size="7" fill="#333">コンクリート</text>
+
+  <!-- 構造の順序 -->
+  <rect x="15" y="178" width="80" height="25" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="55" y="188" text-anchor="middle" font-size="7" fill="#333">外→内の順序:</text>
+  <text x="55" y="198" text-anchor="middle" font-size="6" fill="#333">地山→吹付→防水→覆工</text>
+</svg>

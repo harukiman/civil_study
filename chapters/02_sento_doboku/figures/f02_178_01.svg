@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">海岸堤防の形式の断面図</text>
+
+  <!-- 直立型 -->
+  <text x="70" y="38" text-anchor="middle" font-size="10" font-weight="bold" fill="#2563eb">直立型</text>
+  <!-- 地面 -->
+  <line x1="15" y1="90" x2="125" y2="90" stroke="#6b7280" stroke-width="1"/>
+  <!-- 堤防断面 -->
+  <rect x="45" y="55" width="50" height="35" fill="#d1d5db" stroke="#333" stroke-width="1.5"/>
+  <text x="70" y="76" text-anchor="middle" font-size="7" fill="#333">コンクリート</text>
+  <!-- 波の方向 -->
+  <path d="M20,70 Q30,65 35,70" stroke="#2563eb" stroke-width="1"/>
+  <text x="18" y="65" font-size="6" fill="#2563eb">波</text>
+
+  <!-- 傾斜型 -->
+  <text x="210" y="38" text-anchor="middle" font-size="10" font-weight="bold" fill="#dc2626">傾斜型</text>
+  <line x1="150" y1="90" x2="270" y2="90" stroke="#6b7280" stroke-width="1"/>
+  <!-- 台形の堤防 -->
+  <polygon points="175,90 185,55 235,55 245,90" fill="#d1d5db" stroke="#333" stroke-width="1.5"/>
+  <!-- 表面のスロープ -->
+  <line x1="175" y1="90" x2="185" y2="55" stroke="#dc2626" stroke-width="1"/>
+  <text x="170" y="75" font-size="7" fill="#dc2626" transform="rotate(-70,170,75)">傾斜面</text>
+  <path d="M157,75 Q165,70 170,75" stroke="#2563eb" stroke-width="1"/>
+  <text x="152" y="70" font-size="6" fill="#2563eb">波</text>
+
+  <!-- 混成型 -->
+  <text x="70" y="115" text-anchor="middle" font-size="10" font-weight="bold" fill="#059669">緩傾斜型</text>
+  <line x1="15" y1="175" x2="125" y2="175" stroke="#6b7280" stroke-width="1"/>
+  <!-- 緩い傾斜の堤防 -->
+  <polygon points="25,175 50,140 90,140 115,175" fill="#d1d5db" stroke="#333" stroke-width="1.5"/>
+  <!-- 傾斜面の角度を示す -->
+  <line x1="25" y1="175" x2="50" y2="140" stroke="#059669" stroke-width="1.5"/>
+  <text x="23" y="155" font-size="7" fill="#059669" transform="rotate(-52,23,155)">緩傾斜</text>
+  <path d="M18,160 Q24,155 28,160" stroke="#2563eb" stroke-width="1"/>
+
+  <!-- 混成堤 -->
+  <text x="210" y="115" text-anchor="middle" font-size="10" font-weight="bold" fill="#f59e0b">混成型（緩傾斜堤）</text>
+  <line x1="150" y1="175" x2="270" y2="175" stroke="#6b7280" stroke-width="1"/>
+  <!-- 下部が直立、上部が傾斜 -->
+  <rect x="190" y="155" width="40" height="20" fill="#9ca3af" stroke="#333" stroke-width="1"/>
+  <polygon points="180,175 190,155 230,155 240,175" fill="none" stroke="#333" stroke-width="0.5" stroke-dasharray="2"/>
+  <polygon points="190,155 200,130 220,130 230,155" fill="#d1d5db" stroke="#333" stroke-width="1.5"/>
+  <text x="210" y="148" text-anchor="middle" font-size="7" fill="#333">傾斜</text>
+  <text x="210" y="170" text-anchor="middle" font-size="7" fill="#333">直立部</text>
+
+  <!-- 説明 -->
+  <rect x="10" y="190" width="260" height="65" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="205" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">形式の選定</text>
+  <text x="140" y="218" text-anchor="middle" font-size="8" fill="#333">直立型：基礎地盤が良好な場合</text>
+  <text x="140" y="230" text-anchor="middle" font-size="8" fill="#333">傾斜型：波の打上げ高さを低減</text>
+  <text x="140" y="242" text-anchor="middle" font-size="8" fill="#333">緩傾斜型：親水性に優れる</text>
+  <text x="140" y="254" text-anchor="middle" font-size="8" fill="#333">表法勾配：直立（1:0.3以上）～ 緩傾斜（1:3以下）</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" font-family="sans-serif" font-size="10">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">暗渠工の断面構造</text>
+
+  <!-- Ground surface -->
+  <path d="M20,60 L260,60" stroke="#059669" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <text x="265" y="63" fill="#059669" font-size="8">地表面</text>
+
+  <!-- Trench outline -->
+  <rect x="80" y="60" width="120" height="100" fill="#f5f0e6" stroke="#6b7280" stroke-width="1"/>
+
+  <!-- Layers from top -->
+  <!-- 吸出し防止材 -->
+  <rect x="80" y="60" width="120" height="15" fill="#e5e7eb" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="71" text-anchor="middle" fill="#374151" font-size="8">吸出し防止材</text>
+
+  <!-- フィルター材 -->
+  <rect x="80" y="75" width="120" height="25" fill="#d4c8a8" stroke="#6b7280" stroke-width="0.5"/>
+  <pattern id="gravel" x="0" y="0" width="8" height="8" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.5" fill="#b8a88a"/>
+    <circle cx="6" cy="6" r="1" fill="#c4b494"/>
+  </pattern>
+  <rect x="80" y="75" width="120" height="25" fill="url(#gravel)" opacity="0.3"/>
+  <text x="140" y="91" text-anchor="middle" fill="#374151" font-size="8">フィルター材（砂利、砕石等）</text>
+
+  <!-- 暗渠管 (pipe) -->
+  <circle cx="140" cy="120" r="15" fill="white" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="140" cy="120" r="12" fill="none" stroke="#2563eb" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <text x="140" y="123" text-anchor="middle" fill="#2563eb" font-size="7">暗渠管</text>
+
+  <!-- 防水シート on bottom -->
+  <line x1="80" y1="155" x2="200" y2="155" stroke="#dc2626" stroke-width="2"/>
+  <text x="140" y="152" text-anchor="middle" fill="#dc2626" font-size="7">防水シート</text>
+
+  <!-- Dimension lines -->
+  <!-- Depth: 2m -->
+  <line x1="55" y1="60" x2="55" y2="160" stroke="#6b7280" stroke-width="0.5"/>
+  <line x1="50" y1="60" x2="60" y2="60" stroke="#6b7280" stroke-width="0.5"/>
+  <line x1="50" y1="160" x2="60" y2="160" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="45" y="115" text-anchor="middle" fill="#dc2626" font-size="9" font-weight="bold" transform="rotate(-90,45,115)">約2m</text>
+
+  <!-- Annotations -->
+  <line x1="205" y1="90" x2="230" y2="80" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="232" y="78" fill="#6b7280" font-size="7">集水機能</text>
+
+  <line x1="205" y1="155" x2="230" y2="165" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="232" y="168" fill="#6b7280" font-size="7">漏水防止</text>
+
+  <!-- Note -->
+  <rect x="20" y="172" width="240" height="22" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="0.5"/>
+  <text x="140" y="183" text-anchor="middle" fill="#dc2626" font-size="8">暗渠の長さ：1本あたり20m程度の直線</text>
+  <text x="140" y="192" text-anchor="middle" fill="#dc2626" font-size="8">深さ：地表から約2m</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">管の基礎と接合部の図</text>
+
+  <!-- 地盤断面 -->
+  <rect x="20" y="100" width="240" height="80" fill="#e8d5b7" fill-opacity="0.3" stroke="none"/>
+
+  <!-- 基礎（砂基礎） -->
+  <rect x="60" y="130" width="160" height="20" fill="#f5deb3" stroke="#333" stroke-width="0.5"/>
+  <text x="140" y="144" text-anchor="middle" font-size="9" fill="#333">砂基礎</text>
+
+  <!-- 管本体 -->
+  <ellipse cx="100" cy="115" rx="20" ry="18" fill="#e5e7eb" stroke="#333" stroke-width="1.5"/>
+  <ellipse cx="100" cy="115" rx="16" ry="14" fill="#fff" stroke="#333" stroke-width="0.5"/>
+
+  <ellipse cx="180" cy="115" rx="20" ry="18" fill="#e5e7eb" stroke="#333" stroke-width="1.5"/>
+  <ellipse cx="180" cy="115" rx="16" ry="14" fill="#fff" stroke="#333" stroke-width="0.5"/>
+
+  <!-- 接合部 -->
+  <rect x="118" y="100" width="24" height="30" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,2" rx="3"/>
+  <text x="130" y="85" text-anchor="middle" font-size="9" fill="#dc2626" font-weight="bold">接合部</text>
+  <line x1="130" y1="87" x2="130" y2="98" stroke="#dc2626" stroke-width="0.8"/>
+  <polygon points="130,100 127,94 133,94" fill="#dc2626"/>
+
+  <!-- 管ラベル -->
+  <text x="100" y="118" text-anchor="middle" font-size="8" fill="#333">管</text>
+  <text x="180" y="118" text-anchor="middle" font-size="8" fill="#333">管</text>
+
+  <!-- 伸縮継手の表示 -->
+  <rect x="117" y="105" width="6" height="20" fill="#2563eb" fill-opacity="0.5" stroke="#2563eb" stroke-width="0.5"/>
+  <rect x="139" y="105" width="6" height="20" fill="#2563eb" fill-opacity="0.5" stroke="#2563eb" stroke-width="0.5"/>
+
+  <!-- 基礎タイプの説明 -->
+  <rect x="20" y="160" width="240" height="34" rx="3" fill="#f9fafb" stroke="#ccc" stroke-width="0.5"/>
+  <text x="140" y="174" text-anchor="middle" font-size="8" fill="#333">基礎の種類：砂基礎、砕石基礎、</text>
+  <text x="140" y="186" text-anchor="middle" font-size="8" fill="#333">ソイルセメント基礎、コンクリート基礎等</text>
+</svg>

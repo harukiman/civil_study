@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" font-family="sans-serif" font-size="10">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">アスファルト舗装の構成例</text>
+
+  <!-- Pavement layers (cross-section) -->
+  <!-- 表層 -->
+  <rect x="50" y="35" width="180" height="22" fill="#1f2937" stroke="#374151" stroke-width="1"/>
+  <text x="140" y="50" text-anchor="middle" fill="white" font-size="10" font-weight="bold">表層</text>
+
+  <!-- 基層 -->
+  <rect x="50" y="57" width="180" height="22" fill="#374151" stroke="#4b5563" stroke-width="1"/>
+  <text x="140" y="72" text-anchor="middle" fill="white" font-size="10">基層</text>
+
+  <!-- Bracket for アスファルト混合物 -->
+  <path d="M235,35 L240,35 L240,79 L235,79" fill="none" stroke="#dc2626" stroke-width="1"/>
+  <text x="248" y="55" fill="#dc2626" font-size="8">アスファルト</text>
+  <text x="248" y="65" fill="#dc2626" font-size="8">混合物層</text>
+
+  <!-- 上層路盤 -->
+  <rect x="40" y="79" width="200" height="28" fill="#9ca3af" stroke="#6b7280" stroke-width="1"/>
+  <pattern id="crushed" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse">
+    <circle cx="3" cy="3" r="2" fill="#b0b0b0" opacity="0.5"/>
+    <circle cx="8" cy="8" r="1.5" fill="#a0a0a0" opacity="0.5"/>
+  </pattern>
+  <rect x="40" y="79" width="200" height="28" fill="url(#crushed)"/>
+  <text x="140" y="97" text-anchor="middle" fill="#1f2937" font-size="10">上層路盤</text>
+
+  <!-- 下層路盤 -->
+  <rect x="30" y="107" width="220" height="30" fill="#d4c8a8" stroke="#6b7280" stroke-width="1"/>
+  <text x="140" y="126" text-anchor="middle" fill="#1f2937" font-size="10">下層路盤</text>
+
+  <!-- Bracket for 路盤 -->
+  <path d="M255,79 L260,79 L260,137 L255,137" fill="none" stroke="#059669" stroke-width="1"/>
+  <text x="265" y="108" fill="#059669" font-size="8">路盤</text>
+
+  <!-- 路床 -->
+  <rect x="20" y="137" width="240" height="40" fill="#f5f0e6" stroke="#6b7280" stroke-width="1"/>
+  <pattern id="soil" x="0" y="0" width="12" height="12" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="4" r="1" fill="#c4b494" opacity="0.4"/>
+    <circle cx="10" cy="10" r="0.8" fill="#b8a88a" opacity="0.4"/>
+  </pattern>
+  <rect x="20" y="137" width="240" height="40" fill="url(#soil)"/>
+  <text x="140" y="161" text-anchor="middle" fill="#1f2937" font-size="10">路床</text>
+
+  <!-- Bracket for 路床 -->
+  <path d="M265,137 L270,137 L270,177 L265,177" fill="none" stroke="#f59e0b" stroke-width="1"/>
+  <text x="275" y="160" fill="#f59e0b" font-size="8">路床</text>
+
+  <!-- Dimension arrows / labels on left side -->
+  <text x="15" y="50" text-anchor="end" fill="#6b7280" font-size="7">3~5cm</text>
+  <text x="15" y="72" text-anchor="end" fill="#6b7280" font-size="7">3~5cm</text>
+  <text x="15" y="97" text-anchor="end" fill="#6b7280" font-size="7">10~15cm</text>
+  <text x="15" y="126" text-anchor="end" fill="#6b7280" font-size="7">15~30cm</text>
+
+  <!-- 路体 (subgrade) -->
+  <rect x="20" y="177" width="240" height="20" fill="#e8dcc8" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="190" text-anchor="middle" fill="#6b7280" font-size="9">路体（原地盤）</text>
+
+  <!-- Legend -->
+  <rect x="20" y="202" width="240" height="14" rx="2" fill="#f3f4f6" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="140" y="212" text-anchor="middle" fill="#6b7280" font-size="8">上から：表層→基層→上層路盤→下層路盤→路床</text>
+</svg>

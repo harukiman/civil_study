@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <rect width="280" height="220" fill="white"/>
+
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#333">悪いすみ肉溶接の形（s＝サイズ）</text>
+
+  <!-- 1. のど厚不足 -->
+  <g transform="translate(10,30)">
+    <!-- Plates -->
+    <rect x="0" y="35" width="40" height="10" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <rect x="18" y="0" width="10" height="35" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <!-- Bad weld - concave/insufficient -->
+    <path d="M18,35 Q12,20 8,35" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+    <!-- Size lines -->
+    <line x1="5" y1="37" x2="18" y2="37" stroke="#059669" stroke-width="0.5"/>
+    <text x="11" y="50" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#059669">S</text>
+    <text x="20" y="58" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#dc2626">のど厚不足</text>
+  </g>
+
+  <!-- 2. 補強盛過大 -->
+  <g transform="translate(65,30)">
+    <rect x="0" y="35" width="40" height="10" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <rect x="18" y="0" width="10" height="35" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <!-- Bad weld - convex/excessive -->
+    <path d="M18,35 Q5,10 0,35" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+    <line x1="0" y1="37" x2="18" y2="37" stroke="#059669" stroke-width="0.5"/>
+    <text x="9" y="50" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#059669">S</text>
+    <text x="18" y="58" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#dc2626">補強盛過大</text>
+  </g>
+
+  <!-- 3. アンダカット -->
+  <g transform="translate(120,30)">
+    <rect x="0" y="35" width="40" height="10" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <rect x="18" y="0" width="10" height="35" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <!-- Bad weld with undercut -->
+    <path d="M18,35 Q10,18 5,35" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+    <!-- Undercut notch at toe -->
+    <path d="M5,35 Q3,33 5,31" stroke="#333" stroke-width="1" fill="none"/>
+    <line x1="3" y1="37" x2="18" y2="37" stroke="#059669" stroke-width="0.5"/>
+    <text x="10" y="50" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#059669">S</text>
+    <text x="18" y="58" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#dc2626">アンダカット</text>
+  </g>
+
+  <!-- 4. オーバラップ -->
+  <g transform="translate(175,30)">
+    <rect x="0" y="35" width="40" height="10" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <rect x="18" y="0" width="10" height="35" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <!-- Bad weld with overlap -->
+    <path d="M18,35 Q8,15 -3,38" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+    <line x1="-3" y1="40" x2="18" y2="40" stroke="#059669" stroke-width="0.5"/>
+    <text x="8" y="53" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#059669">S</text>
+    <text x="18" y="61" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#dc2626">オーバラップ</text>
+  </g>
+
+  <!-- 5. 脚長不足 -->
+  <g transform="translate(230,30)">
+    <rect x="0" y="35" width="40" height="10" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <rect x="18" y="0" width="10" height="35" fill="#6b7280" fill-opacity="0.3" stroke="#333" stroke-width="1"/>
+    <!-- Bad weld - short leg -->
+    <path d="M18,35 Q15,28 12,35" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+    <line x1="12" y1="37" x2="18" y2="37" stroke="#059669" stroke-width="0.5"/>
+    <text x="15" y="50" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#059669">S</text>
+    <text x="18" y="58" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#dc2626">脚長不足</text>
+  </g>
+
+  <!-- Defect type classification -->
+  <rect x="15" y="110" width="250" height="95" fill="#f59e0b" fill-opacity="0.08" stroke="#f59e0b" stroke-width="1" rx="3"/>
+  <text x="140" y="130" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#dc2626" font-weight="bold">溶接の欠陥（外部きず）</text>
+  <text x="140" y="150" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333">ピット、のど厚不足、サイズ不足、</text>
+  <text x="140" y="165" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333">アンダカット、オーバラップ</text>
+  <text x="140" y="185" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#2563eb" font-weight="bold">溶接の欠陥（内部きず）</text>
+  <text x="140" y="200" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333">溶接割れ、疲労亀裂、ブローホール、スラグ巻込み</text>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "started_at": "2026-05-10T00:00:00+09:00",
+  "last_updated": "2026-05-10T15:30:00+09:00",
+  "phases": {
+    "phase_0_setup": {"status": "done"},
+    "phase_1_ordering": {"status": "done"},
+    "phase_2_chapter_map": {"status": "done"},
+    "phase_3_extraction": {"status": "done", "total_pages": 282, "total_terms": 3704},
+    "phase_4_glossary": {"status": "done", "glossary_entries": 2849},
+    "phase_5_figures": {"status": "done", "svg_count": 202},
+    "phase_6_quiz": {"status": "done", "total_questions": 406},
+    "phase_7_build": {"status": "done", "html_files": 291, "search_entries": 3497},
+    "phase_8_qa": {"status": "done", "broken_links": 0, "external_refs": 0, "missing_figures": 0}
+  },
+  "status": "COMPLETE",
+  "site_size_mb": 6.4
+}

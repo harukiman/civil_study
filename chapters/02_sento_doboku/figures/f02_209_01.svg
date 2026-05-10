@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">シールドの外観図</text>
+
+  <!-- シールド本体（円筒形を斜め方向から見た図） -->
+  <!-- 前面（カッターフェイス） -->
+  <ellipse cx="100" cy="110" rx="50" ry="60" fill="#e5e7eb" stroke="#333" stroke-width="1.5"/>
+
+  <!-- カッター部品（放射状の線） -->
+  <line x1="100" y1="50" x2="100" y2="170" stroke="#333" stroke-width="1"/>
+  <line x1="50" y1="110" x2="150" y2="110" stroke="#333" stroke-width="1"/>
+  <line x1="65" y1="68" x2="135" y2="152" stroke="#333" stroke-width="1"/>
+  <line x1="65" y1="152" x2="135" y2="68" stroke="#333" stroke-width="1"/>
+
+  <!-- カッタービット -->
+  <circle cx="100" cy="110" r="8" fill="#dc2626" stroke="#333" stroke-width="0.5"/>
+  <text x="100" y="113" text-anchor="middle" font-size="7" fill="#fff">中心</text>
+
+  <!-- 胴体部分 -->
+  <rect x="148" y="58" width="80" height="104" fill="#d1d5db" stroke="#333" stroke-width="1"/>
+  <!-- 上部アーチ -->
+  <path d="M148,58 Q188,30 228,58" fill="#bbb" stroke="#333" stroke-width="1"/>
+  <!-- 下部アーチ -->
+  <path d="M148,162 Q188,190 228,162" fill="#bbb" stroke="#333" stroke-width="1"/>
+
+  <!-- ラベル -->
+  <line x1="100" y1="45" x2="100" y2="30" stroke="#2563eb" stroke-width="0.8"/>
+  <text x="100" y="26" text-anchor="middle" font-size="9" fill="#2563eb" font-weight="bold">カッターフェイス</text>
+
+  <line x1="188" y1="55" x2="188" y2="35" stroke="#2563eb" stroke-width="0.8"/>
+  <text x="188" y="30" text-anchor="middle" font-size="9" fill="#2563eb" font-weight="bold">シールド胴体</text>
+
+  <!-- テール部 -->
+  <rect x="226" y="70" width="30" height="80" fill="#aaa" stroke="#333" stroke-width="1"/>
+  <text x="241" y="115" text-anchor="middle" font-size="8" fill="#333" transform="rotate(-90,241,115)">テール部</text>
+
+  <!-- 掘進方向 -->
+  <line x1="40" y1="110" x2="15" y2="110" stroke="#dc2626" stroke-width="1.5"/>
+  <polygon points="15,110 22,106 22,114" fill="#dc2626"/>
+  <text x="28" y="105" font-size="8" fill="#dc2626">掘進方向</text>
+</svg>

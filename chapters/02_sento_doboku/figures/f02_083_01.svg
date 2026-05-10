@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <rect width="280" height="220" fill="white"/>
+
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#333">マスコンクリートの構造イメージ</text>
+
+  <!-- Large concrete structure (mass concrete) -->
+  <rect x="40" y="40" width="200" height="130" fill="#6b7280" fill-opacity="0.15" stroke="#333" stroke-width="1.5"/>
+
+  <!-- Internal heat zone (center - hot) -->
+  <rect x="80" y="70" width="120" height="70" fill="#dc2626" fill-opacity="0.15" stroke="#dc2626" stroke-width="1" stroke-dasharray="3,2" rx="5"/>
+  <text x="140" y="100" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#dc2626" font-weight="bold">内部：高温</text>
+  <text x="140" y="115" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#dc2626">水和熱による温度上昇</text>
+
+  <!-- Surface zone (outer - cool) -->
+  <text x="55" y="55" font-family="sans-serif" font-size="9" fill="#2563eb">表面：低温</text>
+
+  <!-- Temperature gradient arrows -->
+  <!-- Heat arrows from center to surface -->
+  <line x1="140" y1="72" x2="140" y2="48" stroke="#dc2626" stroke-width="1.2"/>
+  <polygon points="137,48 140,42 143,48" fill="#dc2626"/>
+
+  <line x1="140" y1="138" x2="140" y2="162" stroke="#dc2626" stroke-width="1.2"/>
+  <polygon points="137,162 140,168 143,162" fill="#dc2626"/>
+
+  <line x1="82" y1="105" x2="48" y2="105" stroke="#dc2626" stroke-width="1.2"/>
+  <polygon points="48,102 42,105 48,108" fill="#dc2626"/>
+
+  <line x1="198" y1="105" x2="232" y2="105" stroke="#dc2626" stroke-width="1.2"/>
+  <polygon points="232,102 238,105 232,108" fill="#dc2626"/>
+
+  <!-- Crack indicators on surface -->
+  <g stroke="#dc2626" stroke-width="1.5">
+    <!-- Top surface cracks -->
+    <line x1="100" y1="38" x2="95" y2="45"/>
+    <line x1="160" y1="38" x2="165" y2="45"/>
+    <!-- Side cracks -->
+    <line x1="38" y1="80" x2="45" y2="75"/>
+    <line x1="38" y1="130" x2="45" y2="135"/>
+    <line x1="242" y1="80" x2="235" y2="75"/>
+    <line x1="242" y1="130" x2="235" y2="135"/>
+  </g>
+
+  <!-- Crack labels -->
+  <text x="140" y="35" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#dc2626">ひび割れ</text>
+
+  <!-- Pipe cooling concept -->
+  <path d="M90,85 L190,85" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <path d="M90,125 L190,125" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <text x="235" y="90" font-family="sans-serif" font-size="8" fill="#2563eb">パイプ</text>
+  <text x="235" y="100" font-family="sans-serif" font-size="8" fill="#2563eb">クーリング</text>
+
+  <!-- Temperature diagram (bottom) -->
+  <text x="140" y="185" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333" font-weight="bold">対策</text>
+  <text x="140" y="198" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">低熱セメント使用／パイプクーリング</text>
+  <text x="140" y="211" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">プレクーリング／打設温度管理</text>
+
+  <!-- Dimension note -->
+  <text x="55" y="175" font-family="sans-serif" font-size="8" fill="#6b7280">部材厚 80cm以上</text>
+</svg>

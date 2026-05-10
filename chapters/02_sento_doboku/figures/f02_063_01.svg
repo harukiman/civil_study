@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
+  <rect width="280" height="200" fill="white"/>
+
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#333">フローティングクレーン工法の例（概要図）</text>
+
+  <!-- Water -->
+  <rect x="0" y="145" width="280" height="55" fill="#2563eb" fill-opacity="0.08"/>
+  <path d="M0,145 Q15,140 30,145 Q45,150 60,145 Q75,140 90,145 Q105,150 120,145 Q135,140 150,145 Q165,150 180,145 Q195,140 210,145 Q225,150 240,145 Q255,140 270,145 L280,145" stroke="#2563eb" stroke-width="1" fill="none"/>
+  <text x="260" y="190" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#2563eb">水面</text>
+
+  <!-- Left pier -->
+  <rect x="30" y="70" width="16" height="125" fill="#6b7280" stroke="#333" stroke-width="1"/>
+  <rect x="25" y="65" width="26" height="8" fill="#6b7280" stroke="#333" stroke-width="1"/>
+
+  <!-- Right pier -->
+  <rect x="230" y="70" width="16" height="125" fill="#6b7280" stroke="#333" stroke-width="1"/>
+  <rect x="225" y="65" width="26" height="8" fill="#6b7280" stroke="#333" stroke-width="1"/>
+
+  <!-- Floating crane barge -->
+  <rect x="100" y="140" width="80" height="12" fill="#f59e0b" fill-opacity="0.3" stroke="#f59e0b" stroke-width="1.5"/>
+
+  <!-- Crane tower -->
+  <rect x="135" y="90" width="8" height="50" fill="#f59e0b" stroke="#333" stroke-width="1"/>
+  <!-- Crane boom -->
+  <line x1="139" y1="90" x2="100" y2="50" stroke="#f59e0b" stroke-width="2"/>
+  <line x1="139" y1="90" x2="175" y2="50" stroke="#f59e0b" stroke-width="2"/>
+  <!-- Cross -->
+  <line x1="100" y1="50" x2="175" y2="50" stroke="#f59e0b" stroke-width="1.5"/>
+
+  <!-- Lifting cables -->
+  <line x1="120" y1="50" x2="120" y2="58" stroke="#333" stroke-width="0.8"/>
+  <line x1="155" y1="50" x2="155" y2="58" stroke="#333" stroke-width="0.8"/>
+
+  <!-- Bridge girder being lifted -->
+  <rect x="105" y="58" width="65" height="10" fill="#2563eb" fill-opacity="0.3" stroke="#2563eb" stroke-width="1.5"/>
+
+  <!-- Already placed girder sections -->
+  <rect x="25" y="60" width="85" height="10" fill="#2563eb" fill-opacity="0.15" stroke="#2563eb" stroke-width="1" stroke-dasharray="3,2"/>
+  <rect x="165" y="60" width="95" height="10" fill="#2563eb" fill-opacity="0.15" stroke="#2563eb" stroke-width="1" stroke-dasharray="3,2"/>
+
+  <!-- Labels -->
+  <text x="140" y="160" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#f59e0b">フローティングクレーン</text>
+  <text x="140" y="42" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#2563eb">大ブロック桁</text>
+  <text x="38" y="130" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">橋脚</text>
+  <text x="238" y="130" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#333">橋脚</text>
+
+  <!-- Direction arrows -->
+  <line x1="100" y1="175" x2="60" y2="175" stroke="#6b7280" stroke-width="1"/>
+  <polygon points="60,172 53,175 60,178" fill="#6b7280"/>
+  <line x1="180" y1="175" x2="220" y2="175" stroke="#6b7280" stroke-width="1"/>
+  <polygon points="220,172 227,175 220,178" fill="#6b7280"/>
+  <text x="140" y="183" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#6b7280">移動</text>
+</svg>

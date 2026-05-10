@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" font-family="sans-serif">
+  <text x="140" y="14" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">ポリップ式グラブバケット</text>
+  <!-- Bucket body - orange peel type -->
+  <g transform="translate(140,105)">
+    <!-- Hoist wire -->
+    <line x1="0" y1="-70" x2="0" y2="-35" stroke="#333" stroke-width="1.5"/>
+    <circle cx="0" cy="-35" r="3" fill="#6b7280" stroke="#333" stroke-width="0.8"/>
+    <!-- Central hub -->
+    <circle cx="0" cy="-25" r="8" fill="#6b7280" stroke="#333" stroke-width="1"/>
+    <!-- Multiple petals (orange peel segments) -->
+    <!-- Petal 1 (left) -->
+    <path d="M-8,-20 Q-45,20 -35,55 Q-25,70 0,75" fill="none" stroke="#dc2626" stroke-width="2"/>
+    <!-- Petal 2 (right) -->
+    <path d="M8,-20 Q45,20 35,55 Q25,70 0,75" fill="none" stroke="#dc2626" stroke-width="2"/>
+    <!-- Petal 3 (left-front) -->
+    <path d="M-5,-22 Q-30,15 -22,50 Q-12,68 0,72" fill="none" stroke="#f59e0b" stroke-width="1.5"/>
+    <!-- Petal 4 (right-front) -->
+    <path d="M5,-22 Q30,15 22,50 Q12,68 0,72" fill="none" stroke="#f59e0b" stroke-width="1.5"/>
+    <!-- Petal 5 (center front) -->
+    <path d="M0,-25 Q0,20 0,75" fill="none" stroke="#6b7280" stroke-width="1" stroke-dasharray="3,2"/>
+    <!-- Arms connecting hub to petals -->
+    <line x1="-8" y1="-18" x2="-30" y2="10" stroke="#333" stroke-width="1"/>
+    <line x1="8" y1="-18" x2="30" y2="10" stroke="#333" stroke-width="1"/>
+  </g>
+  <!-- Labels -->
+  <text x="140" y="42" text-anchor="middle" font-size="8" fill="#333">吊りワイヤ</text>
+  <text x="75" y="115" font-size="8" fill="#dc2626">シェル</text>
+  <!-- Features note -->
+  <text x="200" y="85" font-size="8" fill="#6b7280">オレンジピール型</text>
+  <text x="200" y="97" font-size="8" fill="#6b7280">大塊の石材等の</text>
+  <text x="200" y="109" font-size="8" fill="#6b7280">掴み取りに適する</text>
+  <!-- Shape description -->
+  <text x="140" y="195" text-anchor="middle" font-size="9" fill="#6b7280">花弁状の複数シェルで掴む構造</text>
+</svg>

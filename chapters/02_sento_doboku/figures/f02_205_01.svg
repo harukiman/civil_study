@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">営業線近接工事の適用範囲図</text>
+
+  <!-- 軌道中心 -->
+  <line x1="140" y1="40" x2="140" y2="180" stroke="#333" stroke-width="1.5"/>
+  <text x="140" y="36" text-anchor="middle" font-size="9" fill="#333">軌道中心</text>
+
+  <!-- レール -->
+  <rect x="125" y="90" width="30" height="4" fill="#333"/>
+  <text x="140" y="85" text-anchor="middle" font-size="8" fill="#333">レール</text>
+
+  <!-- 左側：営業線に近接する範囲 -->
+  <rect x="20" y="50" width="110" height="120" fill="#fee2e2" fill-opacity="0.4" stroke="#dc2626" stroke-width="1" stroke-dasharray="4,2"/>
+  <text x="75" y="68" text-anchor="middle" font-size="8" fill="#dc2626" font-weight="bold">営業線に近接する範囲</text>
+
+  <!-- 右側：営業線に近接する範囲 -->
+  <rect x="150" y="50" width="110" height="120" fill="#fee2e2" fill-opacity="0.4" stroke="#dc2626" stroke-width="1" stroke-dasharray="4,2"/>
+  <text x="205" y="68" text-anchor="middle" font-size="8" fill="#dc2626" font-weight="bold">営業線に近接する範囲</text>
+
+  <!-- 施工基面 -->
+  <line x1="50" y1="130" x2="230" y2="130" stroke="#059669" stroke-width="1"/>
+  <text x="240" y="133" font-size="7" fill="#059669">施工基面</text>
+
+  <!-- 左の距離 5.0m -->
+  <line x1="20" y1="95" x2="140" y2="95" stroke="#2563eb" stroke-width="0.8"/>
+  <line x1="20" y1="92" x2="20" y2="98" stroke="#2563eb" stroke-width="0.8"/>
+  <text x="80" y="92" text-anchor="middle" font-size="8" fill="#2563eb">5.0m</text>
+
+  <!-- 右の距離 -->
+  <line x1="140" y1="95" x2="260" y2="95" stroke="#2563eb" stroke-width="0.8"/>
+  <line x1="260" y1="92" x2="260" y2="98" stroke="#2563eb" stroke-width="0.8"/>
+  <text x="200" y="92" text-anchor="middle" font-size="8" fill="#2563eb">5.0m</text>
+
+  <!-- 施工基面からの高さ -->
+  <line x1="30" y1="130" x2="30" y2="50" stroke="#f59e0b" stroke-width="0.8"/>
+  <line x1="27" y1="50" x2="33" y2="50" stroke="#f59e0b" stroke-width="0.8"/>
+  <line x1="27" y1="130" x2="33" y2="130" stroke="#f59e0b" stroke-width="0.8"/>
+  <text x="24" y="90" text-anchor="middle" font-size="7" fill="#f59e0b" transform="rotate(-90,24,90)">施工基面より高い側</text>
+
+  <!-- 施工基面より下 -->
+  <line x1="30" y1="130" x2="30" y2="170" stroke="#f59e0b" stroke-width="0.8"/>
+  <line x1="27" y1="170" x2="33" y2="170" stroke="#f59e0b" stroke-width="0.8"/>
+
+  <!-- 注記 -->
+  <rect x="15" y="188" width="250" height="28" rx="3" fill="#f0f4ff" stroke="#2563eb" stroke-width="0.5"/>
+  <text x="140" y="200" text-anchor="middle" font-size="8" fill="#333">JRの場合：軌道中心から左右5.0m以内、</text>
+  <text x="140" y="212" text-anchor="middle" font-size="8" fill="#333">施工基面より上方の範囲が適用範囲</text>
+</svg>

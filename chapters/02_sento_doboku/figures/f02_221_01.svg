@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" font-family="sans-serif">
+  <text x="140" y="16" text-anchor="middle" font-size="10" font-weight="bold" fill="#333">エアレススプレーの施行条件の例（上から見たところ）</text>
+
+  <!-- 被塗装物（中央） -->
+  <rect x="100" y="60" width="80" height="80" fill="#e5e7eb" stroke="#333" stroke-width="1"/>
+  <text x="140" y="105" text-anchor="middle" font-size="9" fill="#333">被塗装物</text>
+
+  <!-- 左側スプレーガン -->
+  <rect x="30" y="85" width="30" height="30" fill="#2563eb" stroke="#333" stroke-width="0.5" rx="3"/>
+  <text x="45" y="103" text-anchor="middle" font-size="7" fill="#fff">スプレー</text>
+
+  <!-- 右側スプレーガン -->
+  <rect x="220" y="85" width="30" height="30" fill="#2563eb" stroke="#333" stroke-width="0.5" rx="3"/>
+  <text x="235" y="103" text-anchor="middle" font-size="7" fill="#fff">スプレー</text>
+
+  <!-- 噴射パターン（左） -->
+  <polygon points="60,90 100,70 100,130 60,110" fill="#dc2626" fill-opacity="0.15" stroke="#dc2626" stroke-width="0.5"/>
+  <!-- X marks for no-go zones -->
+  <text x="75" y="78" text-anchor="middle" font-size="10" fill="#dc2626">X</text>
+  <text x="75" y="130" text-anchor="middle" font-size="10" fill="#dc2626">X</text>
+
+  <!-- 噴射パターン（右） -->
+  <polygon points="220,90 180,70 180,130 220,110" fill="#dc2626" fill-opacity="0.15" stroke="#dc2626" stroke-width="0.5"/>
+  <text x="205" y="78" text-anchor="middle" font-size="10" fill="#dc2626">X</text>
+  <text x="205" y="130" text-anchor="middle" font-size="10" fill="#dc2626">X</text>
+
+  <!-- 平行移動の矢印 -->
+  <line x1="45" y1="70" x2="45" y2="55" stroke="#059669" stroke-width="1.5"/>
+  <polygon points="45,55 42,61 48,61" fill="#059669"/>
+  <line x1="45" y1="130" x2="45" y2="145" stroke="#059669" stroke-width="1.5"/>
+  <polygon points="45,145 42,139 48,139" fill="#059669"/>
+  <text x="45" y="155" text-anchor="middle" font-size="8" fill="#059669">平行移動</text>
+
+  <!-- 距離表示 -->
+  <line x1="60" y1="155" x2="100" y2="155" stroke="#f59e0b" stroke-width="0.8"/>
+  <line x1="60" y1="152" x2="60" y2="158" stroke="#f59e0b" stroke-width="0.8"/>
+  <line x1="100" y1="152" x2="100" y2="158" stroke="#f59e0b" stroke-width="0.8"/>
+  <text x="80" y="165" text-anchor="middle" font-size="8" fill="#f59e0b">30~40cm</text>
+
+  <!-- 注記 -->
+  <rect x="30" y="175" width="220" height="20" rx="3" fill="#fef3c7" stroke="#f59e0b" stroke-width="0.5"/>
+  <text x="140" y="189" text-anchor="middle" font-size="8" fill="#333">被塗装物との距離30~40cmを保ち平行移動で塗装</text>
+</svg>

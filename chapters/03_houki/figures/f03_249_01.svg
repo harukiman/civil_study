@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" font-family="sans-serif">
+  <!-- 休業補償イラスト -->
+  <text x="140" y="20" text-anchor="middle" font-size="13" fill="#333" font-weight="bold">災害補償</text>
+
+  <!-- 療養補償 -->
+  <rect x="10" y="35" width="125" height="38" rx="5" fill="#2563eb"/>
+  <text x="72" y="52" text-anchor="middle" font-size="11" fill="#fff" font-weight="bold">療養補償</text>
+  <text x="72" y="66" text-anchor="middle" font-size="10" fill="#fff">必要な療養の費用</text>
+
+  <!-- 休業補償 -->
+  <rect x="145" y="35" width="125" height="38" rx="5" fill="#dc2626"/>
+  <text x="207" y="52" text-anchor="middle" font-size="11" fill="#fff" font-weight="bold">休業補償</text>
+  <text x="207" y="66" text-anchor="middle" font-size="10" fill="#fff">平均賃金の60%</text>
+
+  <!-- 障害補償 -->
+  <rect x="10" y="80" width="125" height="38" rx="5" fill="#059669"/>
+  <text x="72" y="97" text-anchor="middle" font-size="11" fill="#fff" font-weight="bold">障害補償</text>
+  <text x="72" y="111" text-anchor="middle" font-size="10" fill="#fff">障害等級に応じ</text>
+
+  <!-- 遺族補償 -->
+  <rect x="145" y="80" width="125" height="38" rx="5" fill="#f59e0b"/>
+  <text x="207" y="97" text-anchor="middle" font-size="11" fill="#fff" font-weight="bold">遺族補償</text>
+  <text x="207" y="111" text-anchor="middle" font-size="10" fill="#fff">1,000日分</text>
+
+  <!-- 葬祭料 -->
+  <rect x="10" y="125" width="125" height="38" rx="5" fill="#6b7280"/>
+  <text x="72" y="142" text-anchor="middle" font-size="11" fill="#fff" font-weight="bold">葬祭料</text>
+  <text x="72" y="156" text-anchor="middle" font-size="10" fill="#fff">60日分の平均賃金</text>
+
+  <!-- 打切補償 -->
+  <rect x="145" y="125" width="125" height="38" rx="5" fill="#7c3aed"/>
+  <text x="207" y="142" text-anchor="middle" font-size="11" fill="#fff" font-weight="bold">打切補償</text>
+  <text x="207" y="156" text-anchor="middle" font-size="10" fill="#fff">1,200日分</text>
+
+  <!-- ベッドに寝ている人 -->
+  <!-- ベッド -->
+  <rect x="80" y="178" width="120" height="8" rx="2" fill="#6b7280"/>
+  <rect x="78" y="170" width="8" height="20" rx="2" fill="#6b7280"/>
+  <!-- 人 -->
+  <ellipse cx="100" cy="174" rx="8" ry="7" fill="#f59e0b" stroke="#333" stroke-width="1"/>
+  <rect x="108" y="170" width="80" height="8" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="0.5"/>
+  <!-- 顔 -->
+  <circle cx="97" cy="172" r="1" fill="#333"/>
+  <circle cx="103" cy="172" r="1" fill="#333"/>
+
+  <!-- 100分の60 表示 -->
+  <rect x="10" y="188" width="70" height="28" rx="5" fill="#fff" stroke="#dc2626" stroke-width="2"/>
+  <text x="45" y="200" text-anchor="middle" font-size="10" fill="#333">平均賃金の</text>
+  <text x="45" y="212" text-anchor="middle" font-size="12" fill="#dc2626" font-weight="bold">100分の60</text>
+
+  <text x="200" y="205" text-anchor="middle" font-size="10" fill="#6b7280">（労基法 第75~82条）</text>
+</svg>

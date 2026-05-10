@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 250" font-family="sans-serif">
+  <!-- 河川保全区域の断面図 -->
+  <text x="140" y="18" text-anchor="middle" font-size="12" fill="#333" font-weight="bold">河川保全区域の断面図</text>
+
+  <!-- 河川区域（中央の水面） -->
+  <rect x="85" y="130" width="110" height="50" fill="#dbeafe"/>
+  <!-- 水の波模様 -->
+  <path d="M85 145 Q100 140 115 145 Q130 150 145 145 Q160 140 175 145 Q190 150 195 145" fill="none" stroke="#2563eb" stroke-width="1"/>
+  <path d="M85 155 Q100 150 115 155 Q130 160 145 155 Q160 150 175 155 Q190 160 195 155" fill="none" stroke="#2563eb" stroke-width="1"/>
+  <text x="140" y="172" text-anchor="middle" font-size="10" fill="#2563eb" font-weight="bold">河川区域</text>
+
+  <!-- 左堤防 -->
+  <polygon points="30,180 85,130 85,180" fill="#059669" opacity="0.3" stroke="#059669" stroke-width="1.5"/>
+  <text x="55" y="165" text-anchor="middle" font-size="8" fill="#059669">堤防</text>
+
+  <!-- 右堤防 -->
+  <polygon points="195,130 195,180 250,180" fill="#059669" opacity="0.3" stroke="#059669" stroke-width="1.5"/>
+  <text x="225" y="165" text-anchor="middle" font-size="8" fill="#059669">堤防</text>
+
+  <!-- 地面 -->
+  <rect x="0" y="180" width="280" height="20" fill="#e5e7eb"/>
+  <line x1="0" y1="180" x2="280" y2="180" stroke="#333" stroke-width="1"/>
+
+  <!-- 河川保全区域（左） -->
+  <rect x="5" y="120" width="25" height="60" fill="#f59e0b" opacity="0.2" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4,2"/>
+
+  <!-- 河川保全区域（右） -->
+  <rect x="250" y="120" width="25" height="60" fill="#f59e0b" opacity="0.2" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4,2"/>
+
+  <!-- ラベル：河川保全区域 -->
+  <text x="17" y="112" text-anchor="middle" font-size="7" fill="#f59e0b" font-weight="bold">河川</text>
+  <text x="17" y="120" text-anchor="middle" font-size="7" fill="#f59e0b" font-weight="bold">保全区域</text>
+  <text x="262" y="112" text-anchor="middle" font-size="7" fill="#f59e0b" font-weight="bold">河川</text>
+  <text x="262" y="120" text-anchor="middle" font-size="7" fill="#f59e0b" font-weight="bold">保全区域</text>
+
+  <!-- 寸法線：50m -->
+  <line x1="30" y1="95" x2="85" y2="95" stroke="#dc2626" stroke-width="1"/>
+  <line x1="30" y1="90" x2="30" y2="100" stroke="#dc2626" stroke-width="1"/>
+  <line x1="85" y1="90" x2="85" y2="100" stroke="#dc2626" stroke-width="1"/>
+  <text x="57" y="92" text-anchor="middle" font-size="8" fill="#dc2626">50m以内</text>
+
+  <line x1="195" y1="95" x2="250" y2="95" stroke="#dc2626" stroke-width="1"/>
+  <line x1="195" y1="90" x2="195" y2="100" stroke="#dc2626" stroke-width="1"/>
+  <line x1="250" y1="90" x2="250" y2="100" stroke="#dc2626" stroke-width="1"/>
+  <text x="222" y="92" text-anchor="middle" font-size="8" fill="#dc2626">50m以内</text>
+
+  <!-- 河川区域の寸法 -->
+  <text x="140" y="42" text-anchor="middle" font-size="9" fill="#6b7280">河川管理者が指定</text>
+
+  <!-- 制限事項ボックス -->
+  <rect x="15" y="205" width="250" height="40" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+  <text x="140" y="220" text-anchor="middle" font-size="9" fill="#dc2626" font-weight="bold">河川保全区域内の行為制限（河川法第55条）</text>
+  <text x="140" y="235" text-anchor="middle" font-size="8" fill="#333">土地の掘削、盛土、切土、工作物の新築等は河川管理者の許可が必要</text>
+
+  <!-- 制限の補足 -->
+  <rect x="60" y="52" width="160" height="35" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="140" y="65" text-anchor="middle" font-size="8" fill="#333">高さ3m以内の盛土（堤防沿い土地）</text>
+  <text x="140" y="77" text-anchor="middle" font-size="8" fill="#333">深さ3m/20m以上 → 高さ1m以内の切土</text>
+</svg>

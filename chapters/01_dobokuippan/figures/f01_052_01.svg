@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" font-family="sans-serif">
+  <!-- Title -->
+  <text x="140" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">ニューマチックケーソンの構造断面図</text>
+
+  <!-- Ground surface -->
+  <line x1="20" y1="70" x2="260" y2="70" stroke="#059669" stroke-width="1.5"/>
+  <text x="265" y="68" font-size="8" fill="#059669">GL</text>
+
+  <!-- Ground fill -->
+  <rect x="20" y="70" width="240" height="170" fill="#f0fdf4" opacity="0.3"/>
+
+  <!-- Caisson outer walls -->
+  <rect x="70" y="40" width="140" height="200" fill="none" stroke="#374151" stroke-width="2"/>
+
+  <!-- Internal divisions -->
+  <!-- Top slab -->
+  <rect x="70" y="40" width="140" height="15" fill="#d1d5db" stroke="#374151" stroke-width="1"/>
+  <text x="140" y="51" text-anchor="middle" font-size="8" fill="#374151">頂版</text>
+
+  <!-- Shaft (作業シャフト) -->
+  <rect x="125" y="55" width="30" height="120" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="140" y="100" text-anchor="middle" font-size="7" fill="#2563eb">マテリアル</text>
+  <text x="140" y="110" text-anchor="middle" font-size="7" fill="#2563eb">シャフト</text>
+
+  <!-- Side shaft -->
+  <rect x="80" y="55" width="20" height="120" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+  <text x="90" y="100" text-anchor="middle" font-size="7" fill="#92400e" transform="rotate(-90,90,100)">マンシャフト</text>
+
+  <!-- Concrete fill areas -->
+  <rect x="100" y="55" width="25" height="120" fill="#e5e7eb" stroke="#6b7280" stroke-width="0.5"/>
+  <rect x="155" y="55" width="55" height="120" fill="#e5e7eb" stroke="#6b7280" stroke-width="0.5"/>
+
+  <!-- Air lock -->
+  <rect x="120" y="42" width="40" height="15" fill="#fef2f2" stroke="#dc2626" stroke-width="1" rx="2"/>
+  <text x="140" y="53" text-anchor="middle" font-size="7" fill="#dc2626">エアロック</text>
+
+  <!-- Working chamber (作業室) -->
+  <rect x="75" y="175" width="130" height="30" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="140" y="194" text-anchor="middle" font-size="10" font-weight="bold" fill="#2563eb">作業室</text>
+
+  <!-- Bottom slab -->
+  <rect x="70" y="205" width="140" height="8" fill="#374151"/>
+
+  <!-- Cutting edge -->
+  <polygon points="70,213 75,225 75,213" fill="#dc2626"/>
+  <polygon points="210,213 205,225 205,213" fill="#dc2626"/>
+  <text x="140" y="222" text-anchor="middle" font-size="8" fill="#dc2626">刃口(カッティングエッジ)</text>
+
+  <!-- Compressed air arrows -->
+  <text x="230" y="185" font-size="7" fill="#f59e0b">圧縮空気</text>
+  <line x1="215" y1="188" x2="205" y2="188" stroke="#f59e0b" stroke-width="1"/>
+  <polygon points="207,186 207,190 205,188" fill="#f59e0b"/>
+
+  <!-- Depth label -->
+  <line x1="55" y1="70" x2="55" y2="225" stroke="#6b7280" stroke-width="0.5"/>
+  <line x1="52" y1="70" x2="58" y2="70" stroke="#6b7280" stroke-width="0.5"/>
+  <line x1="52" y1="225" x2="58" y2="225" stroke="#6b7280" stroke-width="0.5"/>
+  <text x="50" y="150" text-anchor="middle" font-size="8" fill="#6b7280" transform="rotate(-90,50,150)">沈設深さ</text>
+
+  <!-- Notes -->
+  <rect x="15" y="238" width="250" height="38" fill="#f0f9ff" stroke="#2563eb" stroke-width="1" rx="3"/>
+  <text x="140" y="252" text-anchor="middle" font-size="9" fill="#1e40af">作業室に圧縮空気を送り地下水の浸入を防止</text>
+  <text x="140" y="264" text-anchor="middle" font-size="9" fill="#1e40af">1回の沈下量: 0.5m程度 / 余掘り: 50mm程度</text>
+</svg>

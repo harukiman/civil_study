@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" font-family="sans-serif">
+  <!-- Title -->
+  <text x="140" y="15" text-anchor="middle" font-size="11" font-weight="bold" fill="#2563eb">軽量鋼矢板引き抜き</text>
+
+  <defs>
+    <marker id="arr2" markerWidth="6" markerHeight="4" refX="5" refY="2" orient="auto">
+      <path d="M0,0 L6,2 L0,4" fill="#333"/>
+    </marker>
+    <marker id="arr2r" markerWidth="6" markerHeight="4" refX="1" refY="2" orient="auto">
+      <path d="M6,0 L0,2 L6,4" fill="#333"/>
+    </marker>
+    <marker id="arr2up" markerWidth="4" markerHeight="6" refX="2" refY="0" orient="auto">
+      <path d="M0,6 L2,0 L4,6" fill="#dc2626"/>
+    </marker>
+    <pattern id="soil2" patternUnits="userSpaceOnUse" width="6" height="6">
+      <circle cx="3" cy="3" r="0.8" fill="#6b7280"/>
+    </pattern>
+    <pattern id="ground2" patternUnits="userSpaceOnUse" width="8" height="8">
+      <line x1="0" y1="8" x2="8" y2="0" stroke="#6b7280" stroke-width="0.5"/>
+    </pattern>
+    <pattern id="backfill" patternUnits="userSpaceOnUse" width="5" height="5">
+      <circle cx="2.5" cy="2.5" r="1" fill="#059669" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- === Left side: Before extraction === -->
+  <text x="70" y="32" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">引抜き前</text>
+
+  <!-- Ground surface left -->
+  <line x1="10" y1="60" x2="130" y2="60" stroke="#6b7280" stroke-width="1.2"/>
+  <rect x="10" y="52" width="120" height="8" fill="url(#ground2)" opacity="0.4"/>
+
+  <!-- Left soil -->
+  <rect x="10" y="60" width="25" height="90" fill="url(#soil2)" opacity="0.3"/>
+  <!-- Right soil -->
+  <rect x="105" y="60" width="25" height="90" fill="url(#soil2)" opacity="0.3"/>
+
+  <!-- Trench -->
+  <rect x="35" y="60" width="70" height="90" fill="#fff" stroke="none"/>
+
+  <!-- Left sheet pile -->
+  <rect x="33" y="40" width="4" height="120" fill="#2563eb" stroke="#1d4ed8" stroke-width="0.5"/>
+  <!-- Right sheet pile -->
+  <rect x="103" y="40" width="4" height="120" fill="#2563eb" stroke="#1d4ed8" stroke-width="0.5"/>
+
+  <!-- Struts -->
+  <rect x="37" y="80" width="66" height="4" fill="#dc2626" stroke="#991b1b" stroke-width="0.5"/>
+  <rect x="37" y="110" width="66" height="4" fill="#dc2626" stroke="#991b1b" stroke-width="0.5"/>
+
+  <!-- Labels -->
+  <text x="70" y="77" text-anchor="middle" font-size="7" fill="#2563eb">土留め板</text>
+  <text x="70" y="98" text-anchor="middle" font-size="7" fill="#dc2626">切ばり</text>
+
+  <!-- Pipe at bottom -->
+  <rect x="50" y="140" width="40" height="8" rx="2" fill="#6b7280" stroke="#333" stroke-width="0.5"/>
+  <text x="70" y="157" text-anchor="middle" font-size="7" fill="#6b7280">埋設管</text>
+
+  <!-- === Right side: During extraction === -->
+  <text x="210" y="32" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">引抜き時</text>
+
+  <!-- Ground surface right -->
+  <line x1="150" y1="60" x2="270" y2="60" stroke="#6b7280" stroke-width="1.2"/>
+  <rect x="150" y="52" width="120" height="8" fill="url(#ground2)" opacity="0.4"/>
+
+  <!-- Left soil -->
+  <rect x="150" y="60" width="25" height="90" fill="url(#soil2)" opacity="0.3"/>
+  <!-- Right soil -->
+  <rect x="245" y="60" width="25" height="90" fill="url(#soil2)" opacity="0.3"/>
+
+  <!-- Backfilled trench -->
+  <rect x="175" y="60" width="70" height="90" fill="url(#backfill)" opacity="0.4"/>
+
+  <!-- Left sheet pile (being extracted - raised) -->
+  <rect x="173" y="25" width="4" height="100" fill="#2563eb" stroke="#1d4ed8" stroke-width="0.5" opacity="0.6"/>
+  <!-- Upward arrow for extraction -->
+  <line x1="175" y1="42" x2="175" y2="22" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr2up)"/>
+  <text x="175" y="18" text-anchor="middle" font-size="7" fill="#dc2626">引抜き</text>
+
+  <!-- Right sheet pile (already extracted) -->
+  <rect x="243" y="40" width="4" height="120" fill="#2563eb" stroke="#1d4ed8" stroke-width="0.5"/>
+
+  <!-- Pipe at bottom (protected) -->
+  <rect x="190" y="140" width="40" height="8" rx="2" fill="#6b7280" stroke="#333" stroke-width="0.5"/>
+  <text x="210" y="157" text-anchor="middle" font-size="7" fill="#6b7280">埋設管</text>
+
+  <!-- Backfill label -->
+  <text x="210" y="100" text-anchor="middle" font-size="8" fill="#059669">埋戻し</text>
+  <text x="210" y="112" text-anchor="middle" font-size="7" fill="#059669">（良質土）</text>
+
+  <!-- Wire rope / extraction equipment -->
+  <line x1="175" y1="25" x2="175" y2="15" stroke="#333" stroke-width="1"/>
+  <text x="175" y="12" text-anchor="middle" font-size="6" fill="#333">ワイヤロープ</text>
+
+  <!-- Separator line -->
+  <line x1="140" y1="28" x2="140" y2="165" stroke="#6b7280" stroke-width="0.5" stroke-dasharray="3,3"/>
+
+  <!-- Procedure note -->
+  <text x="140" y="180" text-anchor="middle" font-size="8" fill="#333">手順：①埋戻し → ②切ばり撤去 → ③矢板引抜き</text>
+  <text x="140" y="195" text-anchor="middle" font-size="8" fill="#6b7280">※下段から順に切ばりを外し、埋戻しながら引き抜く</text>
+</svg>
